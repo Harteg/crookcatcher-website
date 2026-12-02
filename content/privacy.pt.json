@@ -32,8 +32,8 @@
     },
     {
       "icon": "insights",
-      "title": "Estatísticas de uso e relatórios de falhas",
-      "body": "<p>A menos que você desative, o CrookCatcher envia estatísticas de uso e relatórios de falhas ao Google (Firebase Analytics e Crashlytics) para melhorar o desempenho e corrigir erros. Isso inclui eventos como quando um e-mail é enviado ou qual tela você abre, o modelo do aparelho, a versão do Android, a versão do app, a região aproximada e um ID de instalação aleatório. Não inclui suas fotos, vídeos, localização nem seu endereço de e-mail. Você pode desativar desmarcando uma opção no final do menu de configurações do CrookCatcher.</p>"
+      "title": "Estatísticas de uso, relatórios de falhas e medição de anúncios",
+      "body": "<p>A menos que você desative, o CrookCatcher envia estatísticas de uso e relatórios de falhas ao Google (Firebase Analytics e Crashlytics) para melhorar o desempenho e corrigir erros. Isso inclui eventos como quando um e-mail é enviado ou qual tela você abre, o modelo do aparelho, a versão do Android, a versão do app, a região aproximada e um ID de instalação aleatório. Não inclui suas fotos, vídeos, localização nem seu endereço de e-mail. Você pode desativar desmarcando uma opção no final do menu de configurações do CrookCatcher.</p><p>Os dados do Firebase Analytics do CrookCatcher estão vinculados à nossa conta do Google Ads para que possamos ver quais dos nossos próprios anúncios levaram a instalações e compras. Para isso, o Google Ads pode usar os dados de uso descritos acima, incluindo eventos de compra e seu endereço IP. Desativamos a publicidade personalizada para esses dados. Leia <a href=\"https://policies.google.com/technologies/partner-sites?hl=pt-BR\" target=\"_blank\" rel=\"noopener noreferrer\">como o Google usa as informações de sites ou apps que usam os serviços do Google</a> e <a href=\"https://business.safety.google/privacy/?hl=pt-BR\" target=\"_blank\" rel=\"noopener noreferrer\">a página do Google sobre responsabilidade pelos dados empresariais</a>.</p>"
     },
     {
       "icon": "ads_click",
@@ -61,5 +61,5 @@
       "body": "<p>Esta política de privacidade se aplica à versão mais recente do CrookCatcher. Podemos atualizar nossa Política de privacidade de tempos em tempos. Recomendamos que você consulte esta página periodicamente para ver se houve alterações. As alterações entram em vigor assim que são publicadas nesta página.</p>"
     }
   ],
-  "note": "<p>Os dados são usados apenas para o CrookCatcher funcionar e melhorar, para exibir anúncios na versão gratuita e para processar compras. Não vendemos seus dados.</p><p>O CrookCatcher está em conformidade com a <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Política oficial de dados do usuário dos serviços de API do Google</a>.</p>"
+  "note": "<p>Os dados são usados apenas para o CrookCatcher funcionar e melhorar, para exibir anúncios na versão gratuita, para medir nossos próprios anúncios e para processar compras. Não vendemos seus dados.</p><p>O CrookCatcher está em conformidade com a <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Política oficial de dados do usuário dos serviços de API do Google</a>.</p>"
 }

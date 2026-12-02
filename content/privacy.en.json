@@ -32,8 +32,8 @@
     },
     {
       "icon": "insights",
-      "title": "Usage Statistics and Crash Reports",
-      "body": "<p>Unless you opt out, CrookCatcher sends usage statistics and crash reports to Google (Firebase Analytics and Crashlytics) to improve performance and fix bugs. This includes events such as when an email is sent or which screen you open, your device model, Android version, app version, approximate region, and a random installation ID. It does not include your photos, videos, location or email address. You can opt out by unticking an option at the bottom of the settings menu in CrookCatcher.</p>"
+      "title": "Usage Statistics, Crash Reports and Ad Measurement",
+      "body": "<p>Unless you opt out, CrookCatcher sends usage statistics and crash reports to Google (Firebase Analytics and Crashlytics) to improve performance and fix bugs. This includes events such as when an email is sent, which screen you open or when you buy Pro, your device model, Android version, app version, approximate region, and a random installation ID. It does not include your photos, videos, location or email address. You can opt out by unticking an option at the bottom of the settings menu in CrookCatcher.</p><p>CrookCatcher's Firebase Analytics data is linked to our Google Ads account so we can see which of our own ads led to installs and purchases. For this, Google Ads may use the usage data described above, including purchase events and your IP address. We have turned off personalized advertising for this data. Read <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener noreferrer\">how Google uses information from sites or apps that use our services</a> and <a href=\"https://business.safety.google/privacy/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's business data responsibility page</a>.</p>"
     },
     {
       "icon": "ads_click",
@@ -61,5 +61,5 @@
       "body": "<p>This privacy policy applies to the most recent version of CrookCatcher. We may update our Privacy Policy from time to time. You're advised to review this page periodically for any changes. Changes are effective immediately after they're posted on this page.</p>"
     }
   ],
-  "note": "<p>Data is used solely to enable CrookCatcher to function and improve, to show ads in the free version and to process purchases. We do not sell your data.</p><p>CrookCatcher complies with the <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Official User Data Policy for Google API Services</a>.</p>"
+  "note": "<p>Data is used solely to enable CrookCatcher to function and improve, to show ads in the free version, to measure our own ads and to process purchases. We do not sell your data.</p><p>CrookCatcher complies with the <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Official User Data Policy for Google API Services</a>.</p>"
 }

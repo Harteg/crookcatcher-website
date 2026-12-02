@@ -32,8 +32,8 @@
     },
     {
       "icon": "insights",
-      "title": "利用統計とクラッシュレポート",
-      "body": "<p>オプトアウトしない限り、CrookCatcher はパフォーマンスの改善とバグ修正のために、利用統計とクラッシュレポートを Google（Firebase Analytics と Crashlytics）に送信します。これには、メールの送信や開いた画面などのイベント、端末のモデル、Android のバージョン、アプリのバージョン、おおよその地域、ランダムなインストール ID が含まれます。写真、動画、位置情報、メールアドレスは含まれません。CrookCatcher の設定メニューのいちばん下にあるオプションのチェックを外すと、オプトアウトできます。</p>"
+      "title": "利用統計、クラッシュレポート、広告の効果測定",
+      "body": "<p>オプトアウトしない限り、CrookCatcher はパフォーマンスの改善とバグ修正のために、利用統計とクラッシュレポートを Google（Firebase Analytics と Crashlytics）に送信します。これには、メールの送信や開いた画面などのイベント、端末のモデル、Android のバージョン、アプリのバージョン、おおよその地域、ランダムなインストール ID が含まれます。写真、動画、位置情報、メールアドレスは含まれません。CrookCatcher の設定メニューのいちばん下にあるオプションのチェックを外すと、オプトアウトできます。</p><p>CrookCatcher の Firebase Analytics データは、私たち自身の広告がどのインストールや購入につながったかを確認するため、私たちの Google 広告アカウントにリンクされています。そのために、Google 広告は上記の利用データ（購入イベントや IP アドレスを含む）を使用することがあります。このデータについては、パーソナライズド広告をオフにしています。<a href=\"https://policies.google.com/technologies/partner-sites?hl=ja\" target=\"_blank\" rel=\"noopener noreferrer\">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>と<a href=\"https://business.safety.google/privacy/?hl=ja\" target=\"_blank\" rel=\"noopener noreferrer\">Google のビジネスデータに関する責任についてのページ</a>をご覧ください。</p>"
     },
     {
       "icon": "ads_click",
@@ -61,5 +61,5 @@
       "body": "<p>このプライバシーポリシーは CrookCatcher の最新版に適用されます。プライバシーポリシーは随時更新することがあります。変更がないか、定期的にこのページをご確認ください。変更はこのページに掲載された時点で有効になります。</p>"
     }
   ],
-  "note": "<p>データは、CrookCatcher の動作と改善、無料版での広告表示、購入の処理のためだけに使われます。私たちがあなたのデータを販売することはありません。</p><p>CrookCatcher は <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Google API サービスのユーザーデータに関するポリシー</a>（英語）に準拠しています。</p>"
+  "note": "<p>データは、CrookCatcher の動作と改善、無料版での広告表示、私たち自身の広告の効果測定、購入の処理のためだけに使われます。私たちがあなたのデータを販売することはありません。</p><p>CrookCatcher は <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Google API サービスのユーザーデータに関するポリシー</a>（英語）に準拠しています。</p>"
 }

@@ -32,8 +32,8 @@
     },
     {
       "icon": "insights",
-      "title": "Statistik Penggunaan dan Laporan Error",
-      "body": "<p>Kecuali kamu menolaknya, CrookCatcher mengirim statistik penggunaan dan laporan error ke Google (Firebase Analytics dan Crashlytics) untuk meningkatkan kinerja dan memperbaiki bug. Ini mencakup peristiwa seperti kapan email dikirim atau layar mana yang kamu buka, model perangkat, versi Android, versi aplikasi, perkiraan wilayah, dan ID instalasi acak. Foto, video, lokasi, dan alamat emailmu tidak termasuk. Kamu bisa menolaknya dengan menghapus centang sebuah opsi di bagian bawah menu pengaturan CrookCatcher.</p>"
+      "title": "Statistik Penggunaan, Laporan Error, dan Pengukuran Iklan",
+      "body": "<p>Kecuali kamu menolaknya, CrookCatcher mengirim statistik penggunaan dan laporan error ke Google (Firebase Analytics dan Crashlytics) untuk meningkatkan kinerja dan memperbaiki bug. Ini mencakup peristiwa seperti kapan email dikirim atau layar mana yang kamu buka, model perangkat, versi Android, versi aplikasi, perkiraan wilayah, dan ID instalasi acak. Foto, video, lokasi, dan alamat emailmu tidak termasuk. Kamu bisa menolaknya dengan menghapus centang sebuah opsi di bagian bawah menu pengaturan CrookCatcher.</p><p>Data Firebase Analytics CrookCatcher ditautkan ke akun Google Ads kami agar kami bisa melihat iklan kami sendiri mana yang menghasilkan pemasangan dan pembelian. Untuk itu, Google Ads dapat menggunakan data penggunaan yang dijelaskan di atas, termasuk peristiwa pembelian dan alamat IP-mu. Kami telah menonaktifkan iklan yang dipersonalisasi untuk data ini. Baca <a href=\"https://policies.google.com/technologies/partner-sites?hl=id\" target=\"_blank\" rel=\"noopener noreferrer\">cara Google menggunakan informasi dari situs atau aplikasi yang menggunakan layanan Google</a> dan <a href=\"https://business.safety.google/privacy/?hl=id\" target=\"_blank\" rel=\"noopener noreferrer\">halaman tanggung jawab data bisnis Google</a>.</p>"
     },
     {
       "icon": "ads_click",
@@ -61,5 +61,5 @@
       "body": "<p>Kebijakan privasi ini berlaku untuk versi CrookCatcher terbaru. Kami dapat memperbarui Kebijakan Privasi dari waktu ke waktu. Kamu disarankan meninjau halaman ini secara berkala untuk melihat perubahan. Perubahan berlaku segera setelah dipublikasikan di halaman ini.</p>"
     }
   ],
-  "note": "<p>Data digunakan semata-mata agar CrookCatcher dapat berfungsi dan berkembang, untuk menampilkan iklan di versi gratis, dan untuk memproses pembelian. Kami tidak menjual datamu.</p><p>CrookCatcher mematuhi <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Kebijakan Data Pengguna Resmi untuk Layanan Google API</a>.</p>"
+  "note": "<p>Data digunakan semata-mata agar CrookCatcher dapat berfungsi dan berkembang, untuk menampilkan iklan di versi gratis, untuk mengukur iklan kami sendiri, dan untuk memproses pembelian. Kami tidak menjual datamu.</p><p>CrookCatcher mematuhi <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Kebijakan Data Pengguna Resmi untuk Layanan Google API</a>.</p>"
 }
