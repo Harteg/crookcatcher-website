@@ -23,7 +23,7 @@ Se qualcuno è riuscito a entrare, restano delle tracce: Benessere digitale (Dig
 
 ## Come ottenere una foto di chi ha toccato il tuo telefono
 
-Chi prende in mano un telefono non suo di solito prova un PIN o due. È il momento in cui CrookCatcher interviene. Ogni volta che un tentativo di sblocco fallisce:
+CrookCatcher agisce sulla schermata di blocco. Ogni volta che un tentativo di sblocco fallisce:
 
 - scatta una foto con la fotocamera frontale a chi ha in mano il telefono;
 - registra la posizione GPS e un indirizzo approssimativo;
@@ -38,7 +38,7 @@ Ogni tentativo viene anche salvato nell'app con l'ora e la posizione. La foto, l
 
 **CrookCatcher Pro** aggiunge il **rilevamento effrazione**, che scatta una foto anche quando qualcuno sbaglia il PIN e poi lo indovina, oltre al video con audio, a una foto dalla fotocamera posteriore, al backup su Google Drive, a un allarme e a un messaggio sulla schermata di blocco.
 
-CrookCatcher è su Google Play dal 2014, è stata scaricata più di 12 milioni di volte e scatta circa 1,2 milioni di foto di intrusi al giorno. La configurazione richiede pochi minuti e non serve nessun account: trovi i passaggi in [come fare una foto a chi prova a sbloccare il tuo telefono Android](/it/blog/see-who-tried-to-unlock-your-phone).
+CrookCatcher è su Google Play dal 2014, è stata scaricata più di 12 milioni di volte e scatta circa 1,2 milioni di foto di intrusi al giorno. La configurazione richiede pochi minuti e non devi creare nessun account CrookCatcher: trovi i passaggi in [come fare una foto a chi prova a sbloccare il tuo telefono Android](/it/blog/see-who-tried-to-unlock-your-phone).
 
 <AppCta position="guide_mid" />
 
@@ -76,7 +76,7 @@ R: Sì, puoi continuare a usarli entrambi. CrookCatcher reagisce a un PIN, una s
 R: Non con una foto, a meno che prima non abbia sbagliato: in quel caso il rilevamento effrazione di CrookCatcher Pro lo fotografa quando entra. Cambia il PIN, così chiunque provi quello vecchio viene scoperto.
 
 ### D: Perché l'app non ha scattato la foto?
-R: Di solito perché il risparmio energetico del telefono ha chiuso l'app in background, oppure il telefono era appena stato riavviato. Dopo un riavvio, Android lascia usare la fotocamera alle app solo dopo il primo sblocco.
+R: Di solito perché il risparmio energetico del telefono ha chiuso l'app in background, oppure il telefono era appena stato riavviato. Dopo un riavvio, Android avvia le app come CrookCatcher solo dopo il primo sblocco.
 
 ## Fonti
 

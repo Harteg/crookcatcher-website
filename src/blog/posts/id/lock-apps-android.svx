@@ -51,7 +51,7 @@ Ruang privasi membutuhkan Android 15 atau yang lebih baru, dan beberapa produsen
 
 ### Kunci aplikasi dari Google sedang dalam perjalanan
 
-Kunci aplikasi yang sebenarnya, yaitu aplikasi tetap di tempatnya tetapi meminta PIN atau sidik jari saat dibuka, sedang diuji di ponsel Pixel. Android Authority menemukannya di versi uji Android pada Agustus 2026, di `Settings > Security & privacy > App lock`. Google belum mengumumkan kapan fitur itu hadir di ponsel biasa, dan belum menerbitkan halaman bantuannya. Kalau Pixel-mu punya menu itu setelah pembaruan, itulah pilihan paling sederhana.
+Kunci aplikasi yang sebenarnya, yaitu aplikasi tetap di tempatnya tetapi meminta PIN atau sidik jari saat dibuka, sedang diuji di ponsel Pixel. Fitur ini muncul di versi beta Android 17 pada Agustus 2026, sempat dihapus, lalu kembali di versi beta akhir Oktober, di `Settings > Security & privacy > App lock`. Google belum mengumumkan tanggalnya atau menerbitkan halaman bantuan; situs teknologi memperkirakan fitur ini hadir di Pixel lewat pembaruan biasa pada awal 2027. Kalau Pixel-mu punya menu itu setelah pembaruan, itulah pilihan paling sederhana.
 
 ## Xiaomi, Redmi, dan POCO: kunci aplikasi
 
@@ -83,8 +83,6 @@ Beberapa aplikasi punya kunci sendiri, yang berfungsi di ponsel apa pun:
 - **Google Foto:** pindahkan foto pribadi ke **Folder Terkunci** (`Koleksi > Terkunci`). Folder ini terbuka dengan kunci layar ponselmu.
 - **Aplikasi bank dan pembayaran** biasanya meminta PIN atau sidik jari setiap kali dibuka. Periksa setelan keamanan aplikasinya.
 
-Aplikasi pengunci dari Google Play adalah jalan lain. Sebelum memasangnya, lihat kapan terakhir diperbarui dan izin apa yang dimintanya.
-
 ## Yang tidak dilakukan kunci aplikasi
 
 - **Tidak memberi tahu bahwa seseorang mencoba.** Seseorang bisa mengambil ponselmu dan mencoba kode Folder Aman atau Ruang privasi, dan kamu tidak akan pernah tahu. Tidak ada yang disimpan dan tidak ada peringatan yang dikirim.
@@ -96,7 +94,7 @@ Kunci aplikasi melindungi beberapa aplikasi. Layar kunci melindungi seluruh pons
 
 ## Cara melihat siapa yang mencoba masuk ke ponselmu
 
-CrookCatcher mengawasi layar kunci, pintu menuju semua isi ponsel. Saat seseorang memasukkan PIN, pola, atau sandi yang salah, aplikasi ini mengambil foto dengan kamera depan, mencatat lokasi GPS, dan mengirim keduanya ke emailmu.
+CrookCatcher bekerja di layar kunci, yang melindungi seluruh isi ponsel. Saat seseorang memasukkan PIN, pola, atau sandi yang salah, aplikasi ini mengambil foto dengan kamera depan, mencatat lokasi GPS, dan mengirim keduanya ke emailmu.
 
 <figure class="blog-figure" style="max-width: 540px;">
   <img src="/images/blog/email-alert-id.webp" width="990" height="1024" loading="lazy" alt="Email peringatan CrookCatcher dengan foto penyusup, waktu percobaan, dan peta lokasi" />
@@ -136,6 +134,7 @@ A: Kunci aplikasi Android dan Samsung tidak menyimpan catatan dan tidak mengambi
 - Pusat Bantuan WhatsApp: [How to use app lock](https://faq.whatsapp.com/1726618467788240/)
 - Bantuan Google Foto: [Menyembunyikan foto & video sensitif di Folder Terkunci](https://support.google.com/photos/answer/10694388?hl=id)
 - Android Authority: [Google is bringing back native app lock for Android, but not for everyone yet](https://www.androidauthority.com/google-android-pixel-app-lock-3695632/) (Agustus 2026, bahasa Inggris)
+- Android Central: [Google brings back app lock in Android 17 QPR3 Beta 3](https://www.androidcentral.com/apps-software/android-os/google-brings-back-app-lock-in-android-17-qpr3-beta-3) (Oktober 2026, bahasa Inggris)
 
 ## Panduan terkait
 

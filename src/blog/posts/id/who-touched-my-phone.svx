@@ -23,7 +23,7 @@ Kalau seseorang berhasil masuk, ada jejaknya: Kesejahteraan Digital (Digital Wel
 
 ## Cara mendapatkan foto orang yang membuka HP-mu
 
-Orang yang memegang ponsel milik orang lain biasanya mencoba satu atau dua PIN. Saat itulah CrookCatcher bereaksi. Setiap kali percobaan buka kunci gagal, aplikasi ini:
+CrookCatcher bekerja di layar kunci. Setiap kali percobaan buka kunci gagal, aplikasi ini:
 
 - memotret orang yang memegang ponsel dengan kamera depan;
 - mencatat lokasi GPS dan perkiraan alamat;
@@ -38,7 +38,7 @@ Setiap percobaan juga disimpan di aplikasi beserta waktu dan lokasinya. Foto, lo
 
 **CrookCatcher Pro** menambahkan **deteksi pembobolan**, yang juga mengambil foto saat seseorang salah memasukkan PIN lalu menebaknya dengan benar, ditambah video dengan suara, foto dari kamera belakang, pencadangan ke Google Drive, alarm, dan pesan di layar kunci.
 
-CrookCatcher ada di Google Play sejak 2014, sudah diunduh lebih dari 12 juta kali, dan mengambil sekitar 1,2 juta foto penyusup per hari. Pemasangannya hanya beberapa menit dan tidak perlu akun: lihat langkahnya di [cara mengetahui orang yang membuka HP kita](/id/blog/see-who-tried-to-unlock-your-phone).
+CrookCatcher ada di Google Play sejak 2014, sudah diunduh lebih dari 12 juta kali, dan mengambil sekitar 1,2 juta foto penyusup per hari. Pemasangannya hanya beberapa menit dan tidak perlu membuat akun CrookCatcher: lihat langkahnya di [cara mengetahui orang yang membuka HP kita](/id/blog/see-who-tried-to-unlock-your-phone).
 
 <AppCta position="guide_mid" />
 
@@ -76,7 +76,7 @@ A: Ya, kamu tetap bisa memakai keduanya. CrookCatcher bereaksi terhadap PIN, pol
 A: Tidak dengan foto, kecuali dia salah dulu: dalam hal itu, deteksi pembobolan CrookCatcher Pro memotretnya saat dia berhasil masuk. Ganti PIN-mu, supaya siapa pun yang mencoba PIN lama tertangkap.
 
 ### Q: Mengapa aplikasinya tidak mengambil foto?
-A: Paling sering karena penghemat baterai ponsel menghentikan aplikasi di latar belakang, atau ponsel baru saja dimulai ulang. Setelah dimulai ulang, Android baru mengizinkan aplikasi memakai kamera setelah ponsel dibuka kuncinya satu kali.
+A: Paling sering karena penghemat baterai ponsel menghentikan aplikasi di latar belakang, atau ponsel baru saja dimulai ulang. Setelah dimulai ulang, Android baru menjalankan aplikasi seperti CrookCatcher setelah ponsel dibuka kuncinya satu kali.
 
 ## Sumber
 

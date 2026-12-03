@@ -51,7 +51,7 @@ Galaxy には、アプリをその場でロックするスイッチはありま�
 
 ### Google 純正のアプリロックも準備中
 
-アプリはそのままの場所に残り、開くときに PIN や指紋を求める本来のアプリロックが、Pixel でテストされています。Android Authority は 2026 年 8 月に、Android のテスト版で `Settings > Security & privacy > App lock` という項目を確認しています。Google は一般の端末への提供時期を発表しておらず、ヘルプページもありません。アップデート後に Pixel にこのメニューが出てきたら、それがいちばん簡単な方法です。
+アプリはそのままの場所に残り、開くときに PIN や指紋を求める本来のアプリロックが、Pixel でテストされています。2026 年 8 月に Android 17 のベータ版で `Settings > Security & privacy > App lock` として登場し、いったん削除されたあと、10 月下旬のベータ版で復活しました。Google は提供時期を発表しておらず、ヘルプページもありません。テック系メディアは、2027 年初めの通常のアップデートで Pixel に届くと見ています。アップデート後に Pixel にこのメニューが出てきたら、それがいちばん簡単な方法です。
 
 ## Xiaomi、Redmi、POCO: アプリロック
 
@@ -84,8 +84,6 @@ Galaxy には、アプリをその場でロックするスイッチはありま�
 - **Google フォト:** 見られたくない写真を**ロックされたフォルダ**（`コレクション > ロック中`）に移します。スマホの画面ロックで開きます。
 - **銀行や決済のアプリ**は、たいてい開くたびに PIN か指紋を求めます。各アプリのセキュリティ設定を確認してください。
 
-Google Play のアプリロック用アプリを使う方法もあります。入れる前に、最後に更新された日と、求められる権限を確認しましょう。
-
 ## アプリにロックをかけてもできないこと
 
 - **誰かが試したことは知らせてくれません。** 誰かがスマホを手に取り、セキュリティフォルダやプライベート スペースのコードを試しても、あなたにはわかりません。記録は残らず、通知も送られません。
@@ -97,7 +95,7 @@ Google Play のアプリロック用アプリを使う方法もあります。�
 
 ## 誰がスマホに入ろうとしたかを確認する方法
 
-CrookCatcher は、スマホのすべてへの入口であるロック画面を見張ります。誰かが間違った PIN、パターン、パスワードを入力すると、前面カメラで写真を撮り、GPS の位置情報を記録して、両方をメールで送ります。
+CrookCatcher は、スマホ全体を守るロック画面で動作します。誰かが間違った PIN、パターン、パスワードを入力すると、前面カメラで写真を撮り、GPS の位置情報を記録して、両方をメールで送ります。
 
 <figure class="blog-figure" style="max-width: 540px;">
   <img src="/images/blog/email-alert-ja.webp" width="990" height="1024" loading="lazy" alt="侵入者の写真、試行時刻、位置の地図が載った CrookCatcher の通知メール" />
@@ -138,6 +136,7 @@ A: Android や Galaxy のアプリロックは、記録を残さず、写真も�
 - WhatsApp ヘルプセンター: [How to use app lock](https://faq.whatsapp.com/1726618467788240/)
 - Google フォト ヘルプ: [プライベートな写真や動画をロックされたフォルダで非表示にする](https://support.google.com/photos/answer/10694388?hl=ja)
 - Android Authority: [Google is bringing back native app lock for Android, but not for everyone yet](https://www.androidauthority.com/google-android-pixel-app-lock-3695632/)（2026 年 8 月、英語）
+- Android Central: [Google brings back app lock in Android 17 QPR3 Beta 3](https://www.androidcentral.com/apps-software/android-os/google-brings-back-app-lock-in-android-17-qpr3-beta-3)（2026 年 10 月、英語）
 
 ## 関連ガイド
 

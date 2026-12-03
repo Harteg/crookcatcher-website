@@ -70,13 +70,13 @@ Seu Galaxy também tem o Localizador do Google (Find Hub), que funciona separado
 - **Mostrar quem está com o celular.** Você recebe um ponto no mapa. Sem foto, sem nome.
 - **Avisar que alguém está tentando entrar.** Não há alerta quando um estranho digita PINs errados na sua tela de bloqueio.
 
-A primeira coisa que um ladrão faz costuma ser desligar o celular ou ativar o modo avião. Veja [como impedir que desliguem seu celular na tela de bloqueio](/pt/blog/block-power-menu).
+Desligar o celular ou ativar o modo avião deixa o aparelho offline, o que limita o que o Samsung Find consegue fazer. Veja [como impedir que desliguem seu celular na tela de bloqueio](/pt/blog/block-power-menu).
 
 ## Como conseguir uma foto de quem está com seu celular
 
 Uma localização no mapa ajuda. Uma foto da pessoa segurando seu celular, tirada naquele local, dá à polícia muito mais com o que trabalhar.
 
-É isso que o CrookCatcher acrescenta. Quem pega um celular bloqueado costuma tentar um ou dois PINs. A cada tentativa de desbloqueio com falha, o CrookCatcher tira uma foto com a câmera frontal, registra a localização por GPS e um endereço aproximado e envia tudo para o seu e-mail. O e-mail fica na sua caixa de entrada mesmo que o celular seja desligado um minuto depois. Se o celular estiver sem conexão nesse momento, o e-mail sai assim que ele se reconectar.
+É isso que o CrookCatcher acrescenta. A cada tentativa de desbloqueio com falha, o CrookCatcher tira uma foto com a câmera frontal, registra a localização por GPS e um endereço aproximado e envia tudo para o seu e-mail. O e-mail fica na sua caixa de entrada mesmo que o celular seja desligado um minuto depois. Se o celular estiver sem conexão nesse momento, o e-mail sai assim que ele se reconectar.
 
 <figure class="blog-figure" style="max-width: 540px;">
   <img src="/images/blog/email-alert-pt.webp" width="990" height="1051" loading="lazy" alt="E-mail de alerta do CrookCatcher com a foto do intruso, o horário da tentativa e um mapa com a localização" />

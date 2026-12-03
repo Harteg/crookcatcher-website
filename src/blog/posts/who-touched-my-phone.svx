@@ -23,7 +23,7 @@ If someone got in, there are traces: Digital Wellbeing counts how often the phon
 
 ## How to get a photo of whoever touched your phone
 
-Someone who picks up a phone that isn't theirs usually tries a PIN or two. CrookCatcher reacts at that moment. Each time an unlock attempt fails, it:
+CrookCatcher works at the lock screen. Each time an unlock attempt fails, it:
 
 - takes a photo with the front camera of whoever is holding the phone;
 - records the GPS location and an approximate address;
@@ -38,7 +38,7 @@ Every attempt is also saved in the app with its time and location. The photo, lo
 
 **CrookCatcher Pro** adds **break-in detection**, which also takes a photo when someone gets the PIN wrong and then guesses it right, plus video with sound, a photo from the back camera, Google Drive backup, an alarm and a message on the lock screen.
 
-CrookCatcher has been on Google Play since 2014, has been downloaded more than 12 million times and takes around 1.2 million intruder photos a day. Setup takes a few minutes and needs no account: see [how to see who tried to unlock your Android phone](/blog/see-who-tried-to-unlock-your-phone) for the steps.
+CrookCatcher has been on Google Play since 2014, has been downloaded more than 12 million times and takes around 1.2 million intruder photos a day. Setup takes a few minutes, and there's no CrookCatcher account to create: see [how to see who tried to unlock your Android phone](/blog/see-who-tried-to-unlock-your-phone) for the steps.
 
 <AppCta position="guide_mid" />
 
@@ -76,7 +76,7 @@ A: Yes, you can keep using both. CrookCatcher reacts to a wrong PIN, pattern or 
 A: Not with a photo, unless they got it wrong first: then CrookCatcher Pro's break-in detection photographs them when they get in. Change your PIN, so anyone who tries the old one is caught.
 
 ### Q: Why didn't the app take a photo?
-A: Most often the phone's battery saver stopped the app in the background, or the phone was just restarted. After a restart, Android only lets apps use the camera once the phone has been unlocked one time.
+A: Most often the phone's battery saver stopped the app in the background, or the phone was just restarted. After a restart, Android doesn't start apps like CrookCatcher until the phone has been unlocked once.
 
 ## Sources
 

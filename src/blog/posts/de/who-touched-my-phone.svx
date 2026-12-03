@@ -23,7 +23,7 @@ Ist jemand hineingekommen, gibt es Spuren: Digital Wellbeing zählt, wie oft das
 
 ## So bekommst du ein Foto von dem, der an deinem Handy war
 
-Wer ein fremdes Handy in die Hand nimmt, probiert meist ein oder zwei PINs aus. In diesem Moment reagiert CrookCatcher. Bei jedem fehlgeschlagenen Entsperrversuch:
+CrookCatcher arbeitet auf dem Sperrbildschirm. Bei jedem fehlgeschlagenen Entsperrversuch:
 
 - macht es mit der Frontkamera ein Foto von der Person, die das Handy hält;
 - erfasst es den GPS-Standort und eine ungefähre Adresse;
@@ -38,7 +38,7 @@ Jeder Versuch wird außerdem mit Uhrzeit und Standort in der App gespeichert. Fo
 
 **CrookCatcher Pro** ergänzt die **Einbruchserkennung**, die auch dann ein Foto macht, wenn jemand die PIN erst falsch und dann richtig eingibt, außerdem Video mit Ton, ein Foto mit der Rückkamera, ein Backup auf Google Drive, einen Alarm und eine Nachricht auf dem Sperrbildschirm.
 
-CrookCatcher gibt es seit 2014 bei Google Play, es wurde mehr als 12 Millionen Mal heruntergeladen und macht rund 1,2 Millionen Fotos von Eindringlingen pro Tag. Die Einrichtung dauert ein paar Minuten und braucht kein Konto. Die Schritte findest du unter [So siehst du, wer dein Android-Handy entsperren wollte](/de/blog/see-who-tried-to-unlock-your-phone).
+CrookCatcher gibt es seit 2014 bei Google Play, es wurde mehr als 12 Millionen Mal heruntergeladen und macht rund 1,2 Millionen Fotos von Eindringlingen pro Tag. Die Einrichtung dauert ein paar Minuten und du musst kein CrookCatcher-Konto anlegen. Die Schritte findest du unter [So siehst du, wer dein Android-Handy entsperren wollte](/de/blog/see-who-tried-to-unlock-your-phone).
 
 <AppCta position="guide_mid" />
 
@@ -76,7 +76,7 @@ A: Ja, du kannst beides weiter nutzen. CrookCatcher reagiert auf eine falsche PI
 A: Mit Foto nicht, außer sie hat sich zuerst vertippt: Dann fotografiert die Einbruchserkennung von CrookCatcher Pro sie, wenn sie hineinkommt. Ändere deine PIN, damit jeder erwischt wird, der die alte ausprobiert.
 
 ### Q: Warum hat die App kein Foto gemacht?
-A: Meist hat der Energiesparmodus des Handys die App im Hintergrund beendet, oder das Handy wurde gerade neu gestartet. Nach einem Neustart lässt Android Apps die Kamera erst nutzen, wenn das Handy einmal entsperrt wurde.
+A: Meist hat der Energiesparmodus des Handys die App im Hintergrund beendet, oder das Handy wurde gerade neu gestartet. Nach einem Neustart startet Android Apps wie CrookCatcher erst, wenn das Handy einmal entsperrt wurde.
 
 ## Quellen
 

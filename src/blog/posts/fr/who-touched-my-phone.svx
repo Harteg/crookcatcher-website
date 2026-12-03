@@ -23,7 +23,7 @@ Si quelqu'un est entré, il reste des traces : le Bien-être numérique (Digita
 
 ## Comment obtenir une photo de la personne qui a touché à votre téléphone
 
-Quelqu'un qui prend un téléphone qui n'est pas le sien essaie généralement un code ou deux. CrookCatcher réagit à ce moment-là. À chaque tentative de déverrouillage ratée, il :
+CrookCatcher agit sur l'écran de verrouillage. À chaque tentative de déverrouillage ratée, il :
 
 - prend une photo avec la caméra frontale de la personne qui tient le téléphone ;
 - enregistre la position GPS et une adresse approximative ;
@@ -38,7 +38,7 @@ Chaque tentative est aussi enregistrée dans l'application, avec son heure et sa
 
 **CrookCatcher Pro** ajoute la **détection d'intrusion**, qui prend aussi une photo quand quelqu'un se trompe de code puis trouve le bon, ainsi que la vidéo avec le son, une photo de la caméra arrière, la sauvegarde sur Google Drive, une alarme et un message sur l'écran de verrouillage.
 
-CrookCatcher est sur Google Play depuis 2014, a été téléchargé plus de 12 millions de fois et prend environ 1,2 million de photos d'intrus par jour. La configuration prend quelques minutes et ne demande aucun compte : les étapes sont dans [comment savoir qui a essayé de déverrouiller votre téléphone Android](/fr/blog/see-who-tried-to-unlock-your-phone).
+CrookCatcher est sur Google Play depuis 2014, a été téléchargé plus de 12 millions de fois et prend environ 1,2 million de photos d'intrus par jour. La configuration prend quelques minutes et il n'y a aucun compte CrookCatcher à créer : les étapes sont dans [comment savoir qui a essayé de déverrouiller votre téléphone Android](/fr/blog/see-who-tried-to-unlock-your-phone).
 
 <AppCta position="guide_mid" />
 
@@ -76,7 +76,7 @@ R : Oui, vous pouvez continuer à utiliser les deux. CrookCatcher réagit à un
 R : Pas avec une photo, sauf si elle s'est d'abord trompée : dans ce cas, la détection d'intrusion de CrookCatcher Pro la photographie quand elle entre. Changez votre code, pour que quiconque essaie l'ancien soit pris.
 
 ### Q : Pourquoi l'application n'a-t-elle pas pris de photo ?
-R : Le plus souvent, l'économiseur de batterie du téléphone a arrêté l'application en arrière-plan, ou le téléphone venait de redémarrer. Après un redémarrage, Android ne laisse les applications utiliser la caméra qu'une fois le téléphone déverrouillé une première fois.
+R : Le plus souvent, l'économiseur de batterie du téléphone a arrêté l'application en arrière-plan, ou le téléphone venait de redémarrer. Après un redémarrage, Android ne lance les applications comme CrookCatcher qu'une fois le téléphone déverrouillé une première fois.
 
 ## Sources
 

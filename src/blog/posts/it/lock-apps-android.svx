@@ -51,7 +51,7 @@ Lo Spazio privato richiede Android 15 o versioni successive, e alcuni produttori
 
 ### Il blocco app di Google è in arrivo
 
-Un vero blocco app, in cui l'app resta al suo posto ma chiede il PIN o l'impronta all'apertura, è in fase di test sui telefoni Pixel. Android Authority l'ha trovato nelle versioni di prova di Android ad agosto 2026, in `Settings > Security & privacy > App lock`. Google non ha detto quando arriverà sui telefoni normali e non ha pubblicato una pagina di assistenza. Se dopo un aggiornamento il tuo Pixel ha quel menu, è l'opzione più semplice.
+Un vero blocco app, in cui l'app resta al suo posto ma chiede il PIN o l'impronta all'apertura, è in fase di test sui telefoni Pixel. È comparso nelle versioni beta di Android 17 ad agosto 2026, è stato tolto ed è tornato in una beta a fine ottobre, in `Settings > Security & privacy > App lock`. Google non ha annunciato una data né pubblicato una pagina di assistenza; i siti di tecnologia lo aspettano sui Pixel con un normale aggiornamento all'inizio del 2027. Se dopo un aggiornamento il tuo Pixel ha quel menu, è l'opzione più semplice.
 
 ## Xiaomi, Redmi e POCO: blocco app
 
@@ -83,8 +83,6 @@ Alcune app hanno un blocco proprio, che funziona su qualsiasi telefono:
 - **Google Foto:** sposta le foto private nella **Cartella protetta** (`Raccolte > Bloccato`). Si apre con il blocco schermo del telefono.
 - **Le app bancarie e di pagamento** di solito chiedono un PIN o l'impronta a ogni apertura. Controlla le impostazioni di sicurezza dell'app.
 
-Le app di blocco su Google Play sono un'altra strada. Prima di installarne una, guarda quando è stata aggiornata l'ultima volta e quali autorizzazioni chiede.
-
 ## Cosa non fa il blocco di un'app
 
 - **Non ti dice che qualcuno ci ha provato.** Una persona può prendere il tuo telefono e provare il codice dell'Area personale o dello Spazio privato, e non lo saprai mai. Non viene salvato nulla e non parte nessun avviso.
@@ -96,7 +94,7 @@ Il blocco app protegge alcune app. La schermata di blocco protegge tutto il tele
 
 ## Come vedere chi prova a entrare nel tuo telefono
 
-CrookCatcher sorveglia la schermata di blocco, la porta d'accesso a tutto il resto del telefono. Quando qualcuno inserisce un PIN, una sequenza o una password sbagliati, scatta una foto con la fotocamera frontale, registra la posizione GPS e ti invia entrambe via email.
+CrookCatcher agisce sulla schermata di blocco, che protegge tutto il telefono. Quando qualcuno inserisce un PIN, una sequenza o una password sbagliati, scatta una foto con la fotocamera frontale, registra la posizione GPS e ti invia entrambe via email.
 
 <figure class="blog-figure" style="max-width: 540px;">
   <img src="/images/blog/email-alert-it.webp" width="990" height="1024" loading="lazy" alt="Email di avviso di CrookCatcher con la foto dell'intruso, l'ora del tentativo e una mappa della posizione" />
@@ -136,6 +134,7 @@ R: I blocchi app di Android e di Samsung non tengono un registro e non scattano 
 - Centro assistenza WhatsApp: [How to use app lock](https://faq.whatsapp.com/1726618467788240/)
 - Guida di Google Foto: [Nascondi foto e video sensibili nella Cartella protetta](https://support.google.com/photos/answer/10694388?hl=it)
 - Android Authority: [Google is bringing back native app lock for Android, but not for everyone yet](https://www.androidauthority.com/google-android-pixel-app-lock-3695632/) (agosto 2026, in inglese)
+- Android Central: [Google brings back app lock in Android 17 QPR3 Beta 3](https://www.androidcentral.com/apps-software/android-os/google-brings-back-app-lock-in-android-17-qpr3-beta-3) (ottobre 2026, in inglese)
 
 ## Guide correlate
 

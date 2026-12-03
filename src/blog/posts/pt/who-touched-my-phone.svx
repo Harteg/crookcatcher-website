@@ -23,7 +23,7 @@ Se alguém conseguiu entrar, ficam rastros: o Bem-estar digital (Digital Wellbei
 
 ## Como conseguir uma foto de quem mexeu no seu celular
 
-Quem pega um celular que não é seu costuma tentar um ou dois PINs. O CrookCatcher reage nesse momento. A cada tentativa de desbloqueio com falha, ele:
+O CrookCatcher age na tela de bloqueio. A cada tentativa de desbloqueio com falha, ele:
 
 - tira uma foto com a câmera frontal de quem está segurando o celular;
 - registra a localização por GPS e um endereço aproximado;
@@ -38,7 +38,7 @@ Cada tentativa também fica salva no aplicativo, com horário e localização. A
 
 O **CrookCatcher Pro** acrescenta a **detecção de invasão**, que também tira uma foto quando alguém erra o PIN e depois acerta, além de vídeo com som, foto da câmera traseira, backup no Google Drive, alarme e uma mensagem na tela de bloqueio.
 
-O CrookCatcher está no Google Play desde 2014, tem mais de 12 milhões de downloads e tira cerca de 1,2 milhão de fotos de intrusos por dia. A configuração leva poucos minutos e não exige conta: veja os passos em [como descobrir quem tentou desbloquear seu celular Android](/pt/blog/see-who-tried-to-unlock-your-phone).
+O CrookCatcher está no Google Play desde 2014, tem mais de 12 milhões de downloads e tira cerca de 1,2 milhão de fotos de intrusos por dia. A configuração leva poucos minutos e não é preciso criar uma conta no CrookCatcher: veja os passos em [como descobrir quem tentou desbloquear seu celular Android](/pt/blog/see-who-tried-to-unlock-your-phone).
 
 <AppCta position="guide_mid" />
 
@@ -76,7 +76,7 @@ R: Sim, você pode continuar usando os dois. O CrookCatcher reage a um PIN, padr
 R: Com foto, não, a menos que ela tenha errado primeiro: aí a detecção de invasão do CrookCatcher Pro fotografa a pessoa quando ela entra. Troque o seu PIN, para que quem tentar o antigo seja pego.
 
 ### P: Por que o aplicativo não tirou a foto?
-R: Na maioria das vezes, a economia de bateria do celular encerrou o aplicativo em segundo plano, ou o celular tinha acabado de reiniciar. Depois de reiniciar, o Android só deixa os aplicativos usarem a câmera depois que o celular é desbloqueado uma vez.
+R: Na maioria das vezes, a economia de bateria do celular encerrou o aplicativo em segundo plano, ou o celular tinha acabado de reiniciar. Depois de reiniciar, o Android só inicia aplicativos como o CrookCatcher depois que o celular é desbloqueado uma vez.
 
 ## Fontes
 

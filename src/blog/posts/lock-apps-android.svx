@@ -49,7 +49,7 @@ Private space needs Android 15 or later, and some phone makers have turned it of
 
 ### Google's own App lock is on the way
 
-A real app lock, where an app stays in place but asks for your PIN or fingerprint when opened, is being tested on Pixel phones. Android Authority found it in Android's test builds in August 2026 under `Settings > Security & privacy > App lock`. Google hasn't said when it will reach regular phones, and has published no help page for it. If your Pixel has that menu after an update, it's the simplest option.
+A real app lock, where an app stays in place but asks for your PIN or fingerprint when opened, is being tested on Pixel phones. It appeared in Android 17 beta builds in August 2026, was taken out again, and came back in a beta in late October, under `Settings > Security & privacy > App lock`. Google hasn't announced a date or published a help page; tech sites expect it to reach Pixels in a regular update in early 2027. If your Pixel has that menu after an update, it's the simplest option.
 
 ## Xiaomi, Redmi and POCO: App lock
 
@@ -81,8 +81,6 @@ Some apps bring their own lock, which works on every phone:
 - **Google Photos:** move private photos to the **Locked Folder** (`Collections > Locked`). It opens with your phone's screen lock.
 - **Banking and payment apps** usually ask for a PIN or fingerprint each time. Check the app's own security settings.
 
-App lock apps from Google Play are another route. Before you install one, look at when it was last updated and what permissions it asks for.
-
 ## What locking an app doesn't do
 
 - **It doesn't tell you someone tried.** A person can pick up your phone and try your Secure Folder or Private space passcode, and you'll never know. Nothing is saved, and no alert is sent.
@@ -94,7 +92,7 @@ An app lock protects a few apps. Your lock screen protects the whole phone, and 
 
 ## How to see who tries to get into your phone
 
-CrookCatcher watches the lock screen, the door to everything else on the phone. When someone enters a wrong PIN, pattern or password, it takes a photo with the front camera, records the GPS location, and emails both to you.
+CrookCatcher works at the lock screen, which protects everything on the phone. When someone enters a wrong PIN, pattern or password, it takes a photo with the front camera, records the GPS location, and emails both to you.
 
 <figure class="blog-figure" style="max-width: 540px;">
   <img src="/images/hero-alert-800.webp" srcset="/images/hero-alert-480.webp 480w, /images/hero-alert-800.webp 800w, /images/hero-alert-990.webp 990w" sizes="(min-width: 600px) 540px, 100vw" width="990" height="1024" loading="lazy" alt="CrookCatcher email alert with the intruder's photo, the time of the attempt and a map of the location" />
@@ -134,6 +132,7 @@ A: Android's and Samsung's app locks keep no record and take no photo. To see wh
 - WhatsApp Help Center: [How to use app lock](https://faq.whatsapp.com/1726618467788240/)
 - Google Photos Help: [Hide sensitive photos & videos in Locked Folders](https://support.google.com/photos/answer/10694388?hl=en)
 - Android Authority: [Google is bringing back native app lock for Android, but not for everyone yet](https://www.androidauthority.com/google-android-pixel-app-lock-3695632/) (August 2026)
+- Android Central: [Google brings back app lock in Android 17 QPR3 Beta 3](https://www.androidcentral.com/apps-software/android-os/google-brings-back-app-lock-in-android-17-qpr3-beta-3) (October 2026)
 
 ## Related guides
 

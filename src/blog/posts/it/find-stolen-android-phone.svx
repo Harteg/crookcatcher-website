@@ -75,9 +75,9 @@ I nomi dei menu cambiano un po' da una marca all'altra. Se non ne trovi uno, cer
 
 ## Come ottenere una foto di chi ha il tuo telefono
 
-Un punto su una mappa ti dice dov'è il telefono. Non ti dice quale delle persone lì presenti ce l'ha, e la sola posizione spesso non basta alla polizia per intervenire.
+Un punto su una mappa ti dice dov'è il telefono. Non ti dice quale delle persone lì presenti ce l'ha.
 
-È il vuoto che colma CrookCatcher. Chi prende in mano un telefono bloccato di solito prova un PIN o due. A ogni tentativo di sblocco fallito, CrookCatcher scatta una foto con la fotocamera frontale, registra la posizione GPS e un indirizzo approssimativo e ti invia tutto via email. L'email resta nella tua casella anche se il telefono viene spento un minuto dopo. Se in quel momento il telefono non ha connessione, l'email parte appena si riconnette.
+È il vuoto che colma CrookCatcher. A ogni tentativo di sblocco fallito, CrookCatcher scatta una foto con la fotocamera frontale, registra la posizione GPS e un indirizzo approssimativo e ti invia tutto via email. L'email resta nella tua casella anche se il telefono viene spento un minuto dopo. Se in quel momento il telefono non ha connessione, l'email parte appena si riconnette.
 
 <figure class="blog-figure" style="max-width: 540px;">
   <img src="/images/blog/email-alert-it.webp" width="990" height="1024" loading="lazy" alt="Email di avviso di CrookCatcher con la foto dell'intruso, l'ora del tentativo e una mappa della posizione" />

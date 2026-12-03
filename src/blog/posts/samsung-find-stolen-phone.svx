@@ -70,13 +70,13 @@ Your Galaxy phone also has Google's Find Hub, which works separately from Samsun
 - **Show you who has the phone.** You get a dot on a map. No photo, no name.
 - **Tell you that someone is trying to get in.** There's no alert when a stranger enters wrong PINs on your lock screen.
 
-A thief's first move is usually to switch the phone off or turn on airplane mode. See [how to stop power off and airplane mode from the lock screen](/blog/block-power-menu) to make that harder on a Galaxy.
+Switching the phone off or turning on airplane mode takes it offline, which limits what Samsung Find can do. See [how to stop power off and airplane mode from the lock screen](/blog/block-power-menu) to make that harder on a Galaxy.
 
 ## How to get a photo of the person who has your phone
 
 A location on a map is useful. A photo of the person holding your phone, taken at that location, gives the police far more to go on.
 
-That's what CrookCatcher adds. Someone who picks up a locked phone usually tries a PIN or two. Each time an unlock attempt fails, CrookCatcher takes a photo with the front camera, records the GPS location and an approximate address, and emails both to you. The email is in your inbox even if the phone is switched off a minute later. If the phone has no connection at that moment, the email goes out as soon as it reconnects.
+That's what CrookCatcher adds. Each time an unlock attempt fails, CrookCatcher takes a photo with the front camera, records the GPS location and an approximate address, and emails both to you. The email is in your inbox even if the phone is switched off a minute later. If the phone has no connection at that moment, the email goes out as soon as it reconnects.
 
 <figure class="blog-figure" style="max-width: 540px;">
   <img src="/images/hero-alert-800.webp" srcset="/images/hero-alert-480.webp 480w, /images/hero-alert-800.webp 800w, /images/hero-alert-990.webp 990w" sizes="(min-width: 600px) 540px, 100vw" width="990" height="1024" loading="lazy" alt="CrookCatcher email alert with the intruder's photo, the time of the attempt and a map of the location" />
