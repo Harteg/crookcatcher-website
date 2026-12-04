@@ -1,7 +1,7 @@
 ---
 title: How to Disable Airplane Mode and Power Off on the Android Lock Screen (2026)
 subtitle: The settings that stop a thief turning off your locked phone, and how to catch them on camera
-dateUpdated: '2026-11-13'
+dateUpdated: '2026-12-04'
 datePublished: '2025-01-19'
 description: "On Samsung, turn on Lock network and security, so the lock screen asks for your PIN before the phone can be turned off or taken offline. Here are the steps, what other Android phones offer, and how to get a photo of whoever tries."
 image: /images/blog/Digital_Solitude_Urban_Shadows.jpeg
@@ -35,6 +35,8 @@ Many Samsung Galaxy phones have a setting that stops people from turning off the
 `Settings > Lock screen > Secure lock settings > Lock network and security`
 
 Turn it on. From now on, anyone trying to power off your phone from the lock screen has to unlock it first.
+
+The same goes for airplane mode and mobile data: with this setting on, they can't be switched from the lock screen, not even by you. If you can't turn off airplane mode on your locked Samsung, unlock it first.
 
 > Note: this protects the lock screen. If a thief grabs your phone while it's *unlocked*, they can still turn it off, which is why step 2 matters too. Samsung is testing an update that requires your PIN to power off in every situation, and we'll update this post once it's released.
 

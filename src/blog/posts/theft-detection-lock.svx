@@ -1,9 +1,9 @@
 ---
-title: "Android Theft Detection Lock: What It Is, How to Turn It On or Off (2026)"
+title: "Theft Detection Lock: How It Works and Why It Locked Your Phone (2026)"
 subtitle: How Android locks a snatched phone, when it won't trigger, and what it can't tell you afterwards
-dateUpdated: '2026-11-14'
+dateUpdated: '2026-12-04'
 datePublished: '2026-11-14'
-description: "Theft Detection Lock locks your Android screen when it senses that someone grabbed the phone and ran. What it is, how to turn it on or off, when Google says it won't trigger, and what it can't do: show you who took the phone."
+description: "Saw \"Possible theft was detected\" on your Android phone? Theft Detection Lock locked the screen because the phone moved like it was being snatched. Unlock it as usual. How it works, why it locks by mistake, how to turn it on or off, and what it can't do."
 image: '/images/blog/theft-detection-lock-header.png'
 imageAlt: 'Android Theft Detection Lock: it locks a snatched phone. It does not show you who took it. CrookCatcher takes their photo.'
 published: true
@@ -14,6 +14,10 @@ published: true
 </script>
 
 **Theft Detection Lock is a free Android setting that locks your screen when the phone senses that someone grabbed it out of your hand and ran, biked or drove away.** Turn it on under `Settings > Google > All services > Theft protection`. It protects what's on the phone, but it doesn't help you get the phone back, and it never shows you who took it. Google also lists situations where it may not trigger at all.
+
+## "Possible theft was detected": why your phone locked
+
+If your phone showed **Screen was auto locked. Possible theft was detected by Theft Detection Lock**, the feature locked the screen because the phone moved the way it does when someone grabs it and runs off. Running for a bus, cycling with the phone in your hand or a sudden jerk can look like that. Unlock it the way you always do, with your PIN, pattern or password, and carry on. If it happens often, you can turn the feature off (see the FAQ below), but most people are better off leaving it on.
 
 ## What Theft Detection Lock does
 
