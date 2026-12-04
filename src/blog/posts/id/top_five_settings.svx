@@ -139,5 +139,6 @@ A: Pengaturan melindungi datamu dan membantu menemukan ponsel. Pengaturan tidak 
 - [Bisakah melihat percobaan buka kunci yang gagal di Android?](/id/blog/failed-unlock-attempts-android)
 - [Cara mencegah pencuri mematikan ponselmu](/id/blog/block-power-menu)
 - [Cara melihat siapa yang mencoba membuka ponselmu (dan mendapatkan fotonya)](/id/blog/see-who-tried-to-unlock-your-phone)
+- [Cara Melacak HP yang Hilang atau Dicuri dengan Hub Pencari (Temukan Perangkat Saya) (2026)](/id/blog/find-stolen-android-phone)
 
 <AppCta position="guide_end" />

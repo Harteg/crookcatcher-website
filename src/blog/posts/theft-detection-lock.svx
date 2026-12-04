@@ -73,7 +73,7 @@ Even when it works perfectly, the result is a locked phone in someone else's han
 
 For the phone itself, pair it with the other built-in settings:
 
-- **Find Hub** shows the phone on a map and lets you ring, lock or erase it.
+- **Find Hub** shows the phone on a map and lets you ring, lock or erase it. See [how to find a stolen Android phone with Find Hub](/blog/find-stolen-android-phone).
 - **Remote Lock** lets you lock the phone from any browser at [android.com/lock](https://www.android.com/lock) with just your phone number. It needs an active SIM, a verified phone number, Find Hub turned on and an internet connection.
 
 All five are explained in [5 Android anti-theft settings to turn on today](/blog/top_five_settings).

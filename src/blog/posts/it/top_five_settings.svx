@@ -142,5 +142,6 @@ R: Le impostazioni proteggono i tuoi dati e ti aiutano a localizzare il telefono
 - [Tentativi di sblocco falliti su Android: si possono vedere?](/it/blog/failed-unlock-attempts-android)
 - [Come impedire lo spegnimento del telefono dalla schermata di blocco](/it/blog/block-power-menu)
 - [Come fare una foto a chi prova a sbloccare il tuo telefono Android](/it/blog/see-who-tried-to-unlock-your-phone)
+- [Trova il mio dispositivo: come localizzare un telefono Android smarrito o rubato con Find Hub (2026)](/it/blog/find-stolen-android-phone)
 
 <AppCta position="guide_end" />

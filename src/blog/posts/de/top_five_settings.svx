@@ -142,5 +142,6 @@ A: Die Einstellungen schützen deine Daten und helfen dir, das Handy zu orten. S
 - [Kann man fehlgeschlagene Entsperrversuche unter Android sehen?](/de/blog/failed-unlock-attempts-android)
 - [So hinderst du Diebe daran, dein Handy auszuschalten](/de/blog/block-power-menu)
 - [So siehst du, wer dein Handy entsperren wollte (und bekommst sein Foto)](/de/blog/see-who-tried-to-unlock-your-phone)
+- [Handy orten: verlorenes oder gestohlenes Android-Handy mit „Mein Gerät finden“ (Find Hub) finden (2026)](/de/blog/find-stolen-android-phone)
 
 <AppCta position="guide_end" />

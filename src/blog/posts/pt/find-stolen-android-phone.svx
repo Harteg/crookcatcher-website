@@ -1,12 +1,12 @@
 ---
 title: "Como rastrear um celular roubado com o Localizador do Google (Encontrar Meu Dispositivo) (2026)"
 subtitle: "Como localizar, bloquear ou apagar seu celular Android de outro aparelho, o que acontece quando ele está off-line ou desligado e o que o Localizador não mostra"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-04'
+datePublished: '2026-12-04'
 description: "Para rastrear um celular Android perdido ou roubado, entre no Localizador do Google (Find Hub, antes Encontrar Meu Dispositivo) em google.com/android/find com a conta do Google do celular. Veja o passo a passo, as opções para localizar o celular off-line ou desligado e o que o Localizador não mostra: quem está com o aparelho."
 image: '/images/blog/find-stolen-android-phone-header-pt.png'
 imageAlt: 'Como rastrear um celular Android roubado. O Localizador do Google mostra o celular no mapa, toca um som, bloqueia e apaga. Não mostra quem está com ele nem avisa sobre PINs errados.'
-published: false
+published: true
 ---
 
 <script>

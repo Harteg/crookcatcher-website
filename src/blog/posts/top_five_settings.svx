@@ -72,7 +72,7 @@ Turn it on, and add the optional **Security question** so nobody else can lock y
 
 Find Hub (formerly Find My Device) shows where your phone is on a map and lets you ring, lock or erase it from another device at [google.com/android/find](https://www.google.com/android/find).
 
-It's usually on by default when you sign in with a Google account, but check: open Settings and search for "Find Hub". Make sure it's on and that location is allowed.
+It's usually on by default when you sign in with a Google account, but check: open Settings and search for "Find Hub". Make sure it's on and that location is allowed. If your phone is ever lost or stolen, here's [how to find it with Find Hub](/blog/find-stolen-android-phone).
 
 <figure class="blog-figure">
   <img src="/images/blog/find_hub.png" alt="Find Hub showing a phone's location on a map" />

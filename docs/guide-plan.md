@@ -102,7 +102,7 @@ People search for Google's and Samsung's own features. Explain them honestly, th
 | # | Guide title | Main search | Slug | Status |
 | --- | --- | --- | --- | --- |
 | 10 | Theft Detection Lock: How It Works and Why It Locked Your Phone (2026) | theft detection lock android | theft-detection-lock | Published 2026-11-14 |
-| 11 | How to Find a Stolen Android Phone with Find Hub (2026) | how to find a stolen android phone | find-stolen-android-phone | Drafted Nov 14, 2026 (awaiting review); draft translations in pt, fr, es, de, ar, id, it, ja |
+| 11 | How to Find a Stolen Android Phone with Find Hub (2026) | how to find a stolen android phone | find-stolen-android-phone | Published 2026-12-04 (en, pt, fr, es, de, ar, id, it, ja) |
 | 12 | Samsung Find My Phone: How to Locate, Lock or Erase a Lost or Stolen Galaxy (2026) | samsung find my phone | samsung-find-stolen-phone | Drafted Nov 14, 2026 (awaiting review); draft translations in pt, fr, es, de, ar, id, it, ja |
 | 13 | Android Phone Stolen in the US? What to Do in the First 10 Minutes | android phone stolen what to do | phone-stolen-us | Planned |
 | 14 | How to Disable Airplane Mode and Power Off on the Android Lock Screen (2026) | disable airplane mode from lock screen | block-power-menu | Published (retitled Nov 13, 2026) |

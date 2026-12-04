@@ -138,5 +138,6 @@ R: As configurações protegem seus dados e ajudam a localizar o celular. Elas n
 - [Dá para ver as tentativas de desbloqueio com falha no Android?](/pt/blog/failed-unlock-attempts-android)
 - [Como impedir que ladrões desliguem seu celular](/pt/blog/block-power-menu)
 - [Como descobrir quem tentou desbloquear seu celular (e ver a foto da pessoa)](/pt/blog/see-who-tried-to-unlock-your-phone)
+- [Como rastrear um celular roubado com o Localizador do Google (Encontrar Meu Dispositivo) (2026)](/pt/blog/find-stolen-android-phone)
 
 <AppCta position="guide_end" />

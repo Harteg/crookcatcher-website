@@ -138,5 +138,6 @@ R : Les réglages protègent vos données et aident à localiser le téléphone
 - [Peut-on voir les tentatives de déverrouillage ratées sur Android ?](/fr/blog/failed-unlock-attempts-android)
 - [Comment empêcher les voleurs d'éteindre votre téléphone](/fr/blog/block-power-menu)
 - [Comment savoir qui a essayé de déverrouiller votre téléphone (et obtenir sa photo)](/fr/blog/see-who-tried-to-unlock-your-phone)
+- [Localiser un téléphone Android perdu ou volé avec Localiser mon appareil (Find Hub) (2026)](/fr/blog/find-stolen-android-phone)
 
 <AppCta position="guide_end" />

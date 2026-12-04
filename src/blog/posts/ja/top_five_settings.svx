@@ -142,5 +142,6 @@ A: 設定はデータを守り、スマホの位置を探すのに役立ちま�
 - [Android のロック解除の履歴は見られる？何回まで失敗できる？](/ja/blog/failed-unlock-attempts-android)
 - [スマホを盗まれても電源を切られないようにする方法](/ja/blog/block-power-menu)
 - [スマホを勝手に見られた？ロックを解除しようとした人を写真で確認する方法](/ja/blog/see-who-tried-to-unlock-your-phone)
+- [Android のスマホを探す方法｜紛失・盗難時に Find Hub（デバイスを探す）で位置を確認（2026 年版）](/ja/blog/find-stolen-android-phone)
 
 <AppCta position="guide_end" />

@@ -1,12 +1,12 @@
 ---
 title: "Trova il mio dispositivo: come localizzare un telefono Android smarrito o rubato con Find Hub (2026)"
 subtitle: "Come localizzare, bloccare o resettare il telefono da un altro dispositivo, cosa succede quando è offline o spento e cosa Find Hub non mostra"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-04'
+datePublished: '2026-12-04'
 description: "Per localizzare un telefono Android smarrito o rubato, accedi a Find Hub (prima Trova il mio dispositivo) su google.com/android/find con l'account Google del telefono. Ecco i passaggi, le impostazioni per trovarlo offline o spento e cosa Find Hub non mostra: chi ha il telefono."
 image: '/images/blog/find-stolen-android-phone-header-it.png'
 imageAlt: "Trova il mio dispositivo: come localizzare un telefono Android rubato. Find Hub lo mostra su una mappa, riproduce un suono, lo blocca e lo resetta. Non mostra chi ce l'ha e non avvisa dei PIN sbagliati."
-published: false
+published: true
 ---
 
 <script>

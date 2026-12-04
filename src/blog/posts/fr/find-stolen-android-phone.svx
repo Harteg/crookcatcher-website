@@ -1,12 +1,12 @@
 ---
 title: "Localiser un téléphone Android perdu ou volé avec Localiser mon appareil (Find Hub) (2026)"
 subtitle: "Comment localiser, verrouiller ou effacer votre téléphone depuis un autre appareil, ce qui se passe quand il est hors connexion ou éteint, et ce que le service ne montre pas"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-04'
+datePublished: '2026-12-04'
 description: "Pour localiser un téléphone Android perdu ou volé, connectez-vous à Localiser (Find Hub, ex-Localiser mon appareil) sur google.com/android/find avec le compte Google du téléphone. Voici les étapes, les réglages pour le retrouver hors connexion ou éteint, et ce que le service ne montre pas : qui a le téléphone."
 image: '/images/blog/find-stolen-android-phone-header-fr.png'
 imageAlt: "Comment localiser un téléphone Android volé. Localiser (Find Hub) le montre sur une carte, le fait sonner, le verrouille et l'efface. Il ne montre pas qui l'a et n'alerte pas en cas de mauvais code."
-published: false
+published: true
 ---
 
 <script>

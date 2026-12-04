@@ -139,5 +139,6 @@ A: تحمي الإعدادات بياناتك وتساعدك على تحديد �
 - [هل يمكنك رؤية محاولات فتح القفل الفاشلة على Android؟](/ar/blog/failed-unlock-attempts-android)
 - [كيف تمنع اللصوص من إيقاف تشغيل هاتفك](/ar/blog/block-power-menu)
 - [كيف تعرف من حاول فتح هاتفك (وتحصل على صورته)](/ar/blog/see-who-tried-to-unlock-your-phone)
+- [العثور على جهازي: كيف تعثر على هاتف Android مسروق أو مفقود عبر «مركز العثور» (Find Hub) (2026)](/ar/blog/find-stolen-android-phone)
 
 <AppCta position="guide_end" />

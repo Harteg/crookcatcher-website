@@ -1,12 +1,12 @@
 ---
 title: "Handy orten: verlorenes oder gestohlenes Android-Handy mit „Mein Gerät finden“ (Find Hub) finden (2026)"
 subtitle: "Wie du dein Handy von einem anderen Gerät aus kostenlos ortest, sperrst oder löschst, was passiert, wenn es offline oder ausgeschaltet ist, und was Find Hub nicht zeigt"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-04'
+datePublished: '2026-12-04'
 description: "Um ein verlorenes oder gestohlenes Android-Handy zu orten, melde dich unter google.com/android/find bei „Mein Gerät finden“ (Find Hub) mit dem Google-Konto des Handys an. Das ist kostenlos. Hier stehen die Schritte, die Einstellungen für ausgeschaltete und Offline-Handys und was Find Hub nicht zeigt: wer das Handy hat."
 image: '/images/blog/find-stolen-android-phone-header-de.png'
 imageAlt: 'Handy orten: So findest du ein gestohlenes Android-Handy. „Mein Gerät finden“ zeigt es auf einer Karte, spielt einen Ton ab, sperrt und löscht es. Es zeigt nicht, wer es hat, und warnt nicht bei falschen PINs.'
-published: false
+published: true
 ---
 
 <script>

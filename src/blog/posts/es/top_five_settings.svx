@@ -147,5 +147,6 @@ R: Los ajustes protegen tus datos y te ayudan a ubicar el teléfono. No pueden m
 - [¿Se pueden ver los intentos fallidos de desbloqueo en Android?](/es/blog/failed-unlock-attempts-android)
 - [Cómo saber quién intentó desbloquear tu Samsung](/es/blog/samsung-who-tried-to-unlock)
 - [Cómo saber quién intentó desbloquear tu teléfono (y obtener su foto)](/es/blog/see-who-tried-to-unlock-your-phone)
+- [Cómo rastrear un celular robado con Encontrar mi dispositivo (Localizador de Google) (2026)](/es/blog/find-stolen-android-phone)
 
 <AppCta position="guide_end" />
