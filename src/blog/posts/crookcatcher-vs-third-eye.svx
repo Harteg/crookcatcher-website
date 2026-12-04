@@ -1,0 +1,99 @@
+---
+title: "Third Eye vs CrookCatcher: Which Intruder Detection App for Android? (2026)"
+subtitle: Both photograph whoever gets your PIN wrong. The difference is where the photo goes
+dateUpdated: '2026-12-04'
+datePublished: '2026-12-04'
+description: "Third Eye and CrookCatcher both take a photo when someone enters a wrong PIN on your Android phone. Third Eye keeps the photos in the app on the phone. CrookCatcher emails them to you with the location, so you still have them if the phone is stolen. Here's the full comparison."
+image: '/images/blog/crookcatcher-vs-third-eye-header.png'
+imageAlt: 'Third Eye vs CrookCatcher. Both take a photo after a wrong PIN. Third Eye keeps it on the phone. CrookCatcher emails it to you with the location.'
+published: false
+---
+
+<script>
+  import AppCta from '$lib/components/AppCta.svelte';
+</script>
+
+**Third Eye and CrookCatcher both take a photo with the front camera when someone enters a wrong PIN, pattern or password on your Android phone. The difference is where the photo goes.** Third Eye saves it in a photo log inside the app and tells you about the wrong attempts the next time you unlock. CrookCatcher emails the photo to you with the phone's GPS location and an estimated address, for free, so you see it even if the phone is gone.
+
+The Third Eye details below are from its Google Play listing on December 4, 2026. Android itself never takes a photo of a wrong attempt: here's [what Android does with failed unlock attempts](/blog/failed-unlock-attempts-android).
+
+## Third Eye vs CrookCatcher at a glance
+
+| | CrookCatcher | Third Eye |
+| --- | --- | --- |
+| Photo on wrong PIN, pattern or password | Yes, free | Yes, free |
+| Where the photo goes | Your email, with GPS and estimated address | A photo log in the app |
+| Shown to you | In your inbox, right away | When you next unlock the phone |
+| Downloads | 10M+ | 5M+ |
+| Rating | 4.7 | 4.4 |
+
+## What they have in common
+
+Both apps use Android's device administrator permission to be told about wrong unlock attempts, so they work with your normal lock screen. Both take the photo with the front camera, both are free to install, and both react only to a PIN, pattern or password: a failed fingerprint or face attempt doesn't trigger a photo.
+
+## Where the photo goes, and why it matters
+
+A photo that's saved only on the phone is fine as long as you get the phone back. If it's stolen, the photo is gone with it.
+
+That's the main difference. Third Eye keeps its photo log on the phone, and you see it when you next unlock. CrookCatcher sends every photo to your inbox as soon as the phone is online, with the GPS location and an estimated address. If the phone has no connection at that moment, the email goes out as soon as it reconnects. The photo and location reach you even if the phone is switched off a minute later.
+
+The email comes from your own Gmail account, with permission to send email only. The photo and location go from your phone to your inbox, without passing through a CrookCatcher server.
+
+<figure class="blog-figure" style="max-width: 540px;">
+  <img src="/images/hero-alert-800.webp" srcset="/images/hero-alert-480.webp 480w, /images/hero-alert-800.webp 800w, /images/hero-alert-990.webp 990w" sizes="(min-width: 600px) 540px, 100vw" width="990" height="1024" loading="lazy" alt="CrookCatcher email alert with the intruder's photo, the time of the attempt and a map of the location" />
+  <figcaption>The email CrookCatcher sends after a failed unlock attempt.</figcaption>
+</figure>
+
+<AppCta position="guide_mid" />
+
+## What CrookCatcher Pro adds
+
+- **Break-in detection:** a photo and an email when someone gets your PIN wrong and then guesses it right.
+- **Video with sound** and a **back camera photo**.
+- **Google Drive backup** of every photo and video.
+- **An alarm** at full volume after a wrong attempt.
+- [A message on the lock screen](/blog/lock-screen-message-android) and [a fake home screen](/blog/fake-home-screen-android).
+- **A pattern lock on CrookCatcher itself**, so nobody else can switch it off.
+
+You also choose whether CrookCatcher reacts after 1, 2, 3, 4 or 5 failed attempts, so your own mistype doesn't have to set it off. That's in the free version.
+
+CrookCatcher has been on Google Play since 2014, has more than 12 million downloads and takes around 1.2 million intruder photos a day.
+
+## Which one should you pick?
+
+Pick CrookCatcher. Both take the photo, but a photo only helps if you can still see it when the phone is gone. CrookCatcher emails it to you with the location for free, and Pro adds video, break-in detection and Drive backup.
+
+Whichever you use, test it: lock your phone, enter a wrong PIN on purpose, unlock it and check that your own photo is there. With CrookCatcher, check that the email arrived. Test again a week later, because some phones stop background apps after a few days. CrookCatcher's setup shows you the battery settings to change on those phones.
+
+## Frequently Asked Questions
+
+### Q: Is Third Eye free?
+A: Yes, Third Eye is free to install. Its listing shows ads and an in-app purchase. CrookCatcher's photo, location and email alert are free, and CrookCatcher Pro removes the free version's ads.
+
+### Q: Does Third Eye send the photo by email?
+A: Its Google Play listing describes a photo log in the app and a notification about wrong attempts when you unlock the phone. CrookCatcher emails the photo to you with the location.
+
+### Q: What is a good alternative to Third Eye?
+A: CrookCatcher works the same way at the lock screen, takes a photo on a wrong PIN, pattern or password, and emails it to you with the GPS location and an estimated address, for free.
+
+### Q: Can I use Third Eye and CrookCatcher at the same time?
+A: There's no need, since both react to the same wrong attempts. Pick one, and test it.
+
+### Q: Do these apps work after the phone restarts?
+A: After a restart, Android doesn't start apps like these until the phone has been unlocked once.
+
+### Q: Why didn't the app take a photo?
+A: Most often the phone's battery saver stopped the app in the background. On a Samsung, add the app to **Never sleeping apps**: see [how to see who tried to unlock your Samsung phone](/blog/samsung-who-tried-to-unlock).
+
+## Sources
+
+- Google Play listings of [Third Eye - Intruder Detection](https://play.google.com/store/apps/details?id=com.miragestacks.thirdeye) and CrookCatcher: Anti-Theft, as shown in the US store on December 4, 2026
+- Android Developers: [DeviceAdminReceiver](https://developer.android.com/reference/android/app/admin/DeviceAdminReceiver) (how apps are notified of failed unlock attempts)
+
+## Related guides
+
+- [Best intruder selfie apps for Android](/blog/best-intruder-selfie-apps-android)
+- [Lockwatch vs CrookCatcher](/blog/crookcatcher-vs-lockwatch)
+- [How to see who tried to unlock your Android phone (and get their photo)](/blog/see-who-tried-to-unlock-your-phone)
+
+<AppCta position="guide_end" />

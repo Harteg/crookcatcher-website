@@ -135,8 +135,8 @@ Comparison searches have the highest purchase intent. Keep them fair and factual
 | 26 | Best Intruder Selfie Apps for Android (2026) | best intruder selfie app | best-intruder-selfie-apps-android | Published 2026-11-17 (en) |
 | 27 | CrookCatcher vs Find Hub | find my device alternative | crookcatcher-vs-find-hub | Dropped (no search volume, Nov 14, 2026) |
 | 28 | CrookCatcher vs Samsung Find | samsung find alternative | crookcatcher-vs-samsung-find | Dropped (no search volume, Nov 14, 2026) |
-| 29 | CrookCatcher vs Lockwatch | lockwatch alternative | crookcatcher-vs-lockwatch | Planned |
-| 30 | CrookCatcher vs Third Eye | third eye app alternative | crookcatcher-vs-third-eye | Planned |
+| 29 | Lockwatch vs CrookCatcher: Which Thief Catcher App for Android? (2026) | lockwatch alternative | crookcatcher-vs-lockwatch | Drafted Dec 4, 2026 (awaiting review) |
+| 30 | Third Eye vs CrookCatcher: Which Intruder Detection App for Android? (2026) | third eye app alternative | crookcatcher-vs-third-eye | Drafted Dec 4, 2026 (awaiting review) |
 | 33 | Who Touched My Phone? How to Find Out on Android (2026) | who touched my phone app | who-touched-my-phone | Drafted Nov 14, 2026 (awaiting review); draft translations in pt, fr, es, de, ar, id, it, ja |
 
 ## Priority 5: Pro feature guides
