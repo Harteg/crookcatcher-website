@@ -1,9 +1,9 @@
 ---
 title: Best Intruder Selfie Apps for Android (2026)
 subtitle: Five apps that photograph whoever enters a wrong PIN, compared on what happens to the photo
-dateUpdated: '2026-11-27'
+dateUpdated: '2026-12-04'
 datePublished: '2026-11-17'
-description: "An intruder selfie app takes a photo when someone enters a wrong PIN on your Android phone. We compared CrookCatcher, Lockwatch, WTMP, Third Eye and Hidden Eye on where the photo goes, downloads, ratings and how recently they were updated."
+description: "An intruder selfie app takes a photo when someone enters a wrong PIN on your Android phone. We compared CrookCatcher, Lockwatch, WTMP, Third Eye and Hidden Eye on where the photo goes, downloads and ratings."
 image: '/images/blog/best-intruder-selfie-apps-android-header.png'
 imageAlt: 'Best intruder selfie apps for Android in 2026: five apps compared on what happens to the photo.'
 published: true
@@ -25,7 +25,6 @@ The figures below are from each app's Google Play listing on November 27, 2026. 
 | Where the photo goes | Email, with GPS and address | Email, with GPS | In-app report | In-app photo log | Phone folder |
 | Downloads | 10M+ | 5M+ | 10M+ | 5M+ | 5M+ |
 | Rating | 4.7 | 4.4 | 4.7 | 4.4 | 3.4 |
-| Last updated | Nov 2026 | Jun 2026 | Oct 2026 | Aug 2026 | Oct 2019 |
 
 All five are free to install.
 
@@ -57,29 +56,29 @@ Pro adds video with sound, a photo from the back camera, Google Drive backup, an
 
 Lockwatch, by BlokeTech, takes a front camera photo after a wrong PIN, pattern or password and emails it with the GPS location. Its listing says the alert is cancelled if the correct code is entered within 10 seconds.
 
-The free version keeps a history of 5 alerts. Premium raises that to 50 and adds a 20-second video with sound, a back camera photo, and alerts when the SIM card is changed or the phone is switched on. It has 5M+ downloads and was last updated in June 2026.
+The free version keeps a history of 5 alerts. Premium raises that to 50 and adds a 20-second video with sound, a back camera photo, and alerts when the SIM card is changed or the phone is switched on. It has 5M+ downloads.
 
 ## 3. WTMP – Who Touched My Phone?
 
 WTMP, by Mindfulness Devs, saves a report in the app each time the phone is unlocked or an unlock fails. The report includes a front camera photo. You read the reports in the app, and they can sync with a cloud account.
 
-Because the report is saved in the app, you read it when you have the phone in your hand. It has 10M+ downloads and was last updated in October 2026.
+Because the report is saved in the app, you read it when you have the phone in your hand. It has 10M+ downloads.
 
 ## 4. Third Eye – Intruder Detection
 
 Third Eye, by Mirage Stacks, takes a photo on a wrong PIN, pattern or password and shows a notification about wrong attempts the next time you unlock. It also shows the last unlock time and keeps a photo log in the app.
 
-Like WTMP, it shows you the photos once you have the phone back in your hand. It has 5M+ downloads and was last updated in August 2026.
+Like WTMP, it shows you the photos once you have the phone back in your hand. It has 5M+ downloads.
 
 ## 5. Hidden Eye
 
 Hidden Eye photographs the person who tries to unlock your phone and can play your ringtone on wrong attempts. Photos are saved to a folder on the phone.
 
-It was last updated in October 2019, its rating is 3.4, and its own listing says it may not work on all devices.
+It hasn't been updated since 2019, its rating is 3.4, and its own listing says it may not work on all devices.
 
 ## Which one should you pick?
 
-Pick CrookCatcher. A photo only helps if you can still see it after the phone is gone, and CrookCatcher emails it to you with the location for free. It's the most downloaded of the apps that email the photo, and the most recently updated of the five.
+Pick CrookCatcher. A photo only helps if you can still see it after the phone is gone, and CrookCatcher emails it to you with the location for free. It's the most downloaded of the apps that email the photo.
 
 Of the other maintained apps, Lockwatch also emails the photo, and WTMP and Third Eye keep it on the phone.
 
