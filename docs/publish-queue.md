@@ -22,7 +22,6 @@ How to use it:
 | who-touched-my-phone | yes | Draft | signs-someone-went-through-your-phone, best-intruder-selfie-apps-android | That WTMP is described fairly; its listing details against Google Play |
 | lock-apps-android | yes | Draft | fake-home-screen-android, signs-someone-went-through-your-phone | Whether Android 17's App lock has reached regular Pixels yet; the app pinning path; whether this topic is close enough to the app |
 | crookcatcher-vs-lockwatch | no | Draft | best-intruder-selfie-apps-android | Lockwatch facts checked against its Play listing and the app on a Pixel 9a (Dec 6, 2026) |
-| crookcatcher-vs-third-eye | no | Draft | best-intruder-selfie-apps-android, crookcatcher-vs-lockwatch | Third Eye facts against its Play listing (Dec 4, 2026) |
 
 ## Links to add once a guide is published
 
@@ -33,7 +32,6 @@ A published guide can't link to a draft, so these links are added on the day the
 - `who-touched-my-phone`: link to it from `best-intruder-selfie-apps-android` (the WTMP section) and from `see-who-tried-to-unlock-your-phone`.
 - `lock-apps-android`: link to it from `fake-home-screen-android` (Private space and Secure Folder) and from `signs-someone-went-through-your-phone`.
 - `crookcatcher-vs-lockwatch`: link to it from `best-intruder-selfie-apps-android` (the Lockwatch section).
-- `crookcatcher-vs-third-eye`: link to it from `best-intruder-selfie-apps-android` (the Third Eye section).
 
 ## Translations
 
