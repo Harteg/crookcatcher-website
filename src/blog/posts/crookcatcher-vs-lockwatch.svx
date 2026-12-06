@@ -15,7 +15,7 @@ published: false
 
 **Lockwatch and CrookCatcher do the same main job: when someone enters a wrong PIN, pattern or password on your Android phone, they take a photo with the front camera and email it to you with the phone's GPS location, for free.** The differences are in the details. CrookCatcher's email also gives an estimated street address, it's sent from your own Gmail account, and CrookCatcher Pro also takes a photo when someone gets the PIN wrong and then guesses it right. Lockwatch Premium adds alerts when the SIM card is changed or the phone is switched on.
 
-The Lockwatch details below are from its Google Play listing on December 4, 2026. Android itself never takes a photo of a wrong attempt: here's [what Android does with failed unlock attempts](/blog/failed-unlock-attempts-android).
+The Lockwatch details below are from its Google Play listing and from the app itself (version 9.2.0), checked on a Pixel on December 6, 2026. Android itself never takes a photo of a wrong attempt: here's [what Android does with failed unlock attempts](/blog/failed-unlock-attempts-android).
 
 ## Lockwatch vs CrookCatcher at a glance
 
@@ -28,6 +28,10 @@ The Lockwatch details below are from its Google Play listing on December 4, 2026
 | Photo when someone guesses the PIN after a wrong try | Yes, with Pro | No |
 | Video with sound | Pro | Premium (20 seconds) |
 | Back camera photo | Pro | Premium |
+| Google Drive backup | Pro | No |
+| Alarm | Pro | No |
+| Message on the lock screen | Pro | No |
+| Lock so nobody else can switch the app off | Pro | No |
 | SIM change and power-on alerts | No | Premium |
 | Downloads | 10M+ | 5M+ |
 | Rating | 4.7 | 4.4 |
@@ -42,11 +46,11 @@ Both react only to a PIN, pattern or password. A failed fingerprint or face atte
 
 **The estimated address.** CrookCatcher's email shows the GPS location on a map and an estimated street address, so you can read where the phone was without opening a map.
 
-**The email comes from your own Gmail.** CrookCatcher sends the alert from your Gmail account, with permission to send email only. The photo and location go from your phone to your inbox; they aren't passed through a CrookCatcher server. Every alert is also in your Gmail's Sent folder.
+**The email comes from your own Gmail.** CrookCatcher sends the alert from your Gmail account, with permission to send email only. The photo and location go from your phone to your inbox; they aren't passed through a CrookCatcher server. Every alert is also in your Gmail's Sent folder. In Lockwatch, you type in the address the alerts go to, and Lockwatch sends them; its help screen tells you to check your Spam folder for them.
 
-**Someone who guesses your PIN.** Lockwatch cancels the alert when the correct code is entered within 10 seconds, so a mistype by you doesn't send an email. The trade-off: someone who gets it wrong and then right within 10 seconds sends no alert either. CrookCatcher handles mistypes differently: you choose whether it reacts after 1, 2, 3, 4 or 5 failed attempts. With Pro, **break-in detection** also takes a photo and sends an email when someone gets your PIN wrong and then guesses it right.
+**Someone who guesses your PIN.** Both apps let you choose how many wrong attempts it takes before they react: 1 to 3 in Lockwatch, 1 to 5 in CrookCatcher. Lockwatch also discards the alert when the correct code is entered within 10 seconds, so a mistype by you doesn't send an email. The trade-off: someone who gets it wrong and then right within 10 seconds sends no alert either. CrookCatcher never discards the alert, and with Pro, **break-in detection** also takes a photo and sends an email when someone gets your PIN wrong and then guesses it right.
 
-**More for a stolen phone.** CrookCatcher Pro adds video with sound, a back camera photo, Google Drive backup, an alarm at full volume, [a message on the lock screen](/blog/lock-screen-message-android), [a fake home screen](/blog/fake-home-screen-android) and a pattern lock on CrookCatcher itself, so nobody else can switch it off.
+**More for a stolen phone.** Lockwatch's settings stop at the photo, the email and the SIM and power-on alerts,. CrookCatcher Pro adds video with sound, a back camera photo, Google Drive backup, an alarm at full volume, [a message on the lock screen](/blog/lock-screen-message-android), [a fake home screen](/blog/fake-home-screen-android) and a pattern lock on CrookCatcher itself, so nobody else can switch it off.
 
 **History.** CrookCatcher has been on Google Play since 2014, has more than 12 million downloads and takes around 1.2 million intruder photos a day.
 
@@ -59,7 +63,7 @@ Both react only to a PIN, pattern or password. A failed fingerprint or face atte
 
 ## Where Lockwatch is different
 
-Lockwatch Premium has two alerts CrookCatcher doesn't: a location alert with the new SIM details when the SIM card is changed, and a location alert when the phone is switched on or restarted, before it's unlocked. Lockwatch's free version keeps 5 alerts in its history, and Premium keeps 50. Lockwatch needs Android 10 or later; CrookCatcher runs on Android 8 and later.
+Lockwatch Premium has two alerts CrookCatcher doesn't, and it can take three photos a second apart: a location alert with the new SIM details when the SIM card is changed, and a location alert when the phone is switched on or restarted, before it's unlocked. Lockwatch's free version keeps 5 alerts in its history, and Premium keeps 50. Lockwatch needs Android 10 or later; CrookCatcher runs on Android 8 and later.
 
 ## Which one should you pick?
 
@@ -90,6 +94,7 @@ A: Yes, both work on Samsung Galaxy phones. Samsung's battery settings can stop 
 ## Sources
 
 - Google Play listings of [Lockwatch – Thief Catcher](https://play.google.com/store/apps/details?id=com.bloketech.lockwatch) and CrookCatcher: Anti-Theft, as shown in the US store on December 4, 2026
+- The Lockwatch app, version 9.2.0, free plan and Premium screen, checked on a Pixel 9a on December 6, 2026
 - Android Developers: [DeviceAdminReceiver](https://developer.android.com/reference/android/app/admin/DeviceAdminReceiver) (how apps are notified of failed unlock attempts)
 
 ## Related guides
