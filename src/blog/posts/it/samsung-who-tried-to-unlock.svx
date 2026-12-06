@@ -128,5 +128,6 @@ R: Di solito perché Samsung ha sospeso l'app per risparmiare batteria. Aggiungi
 - [Come fare una foto a chi prova a sbloccare il tuo telefono Android](/it/blog/see-who-tried-to-unlock-your-phone)
 - [Come impedire lo spegnimento del telefono dalla schermata di blocco](/it/blog/block-power-menu)
 - [Antifurto Android: 5 impostazioni da attivare subito](/it/blog/top_five_settings)
+- [Trova il mio Samsung: come localizzare, bloccare o resettare un Galaxy smarrito o rubato con Samsung Find (2026)](/it/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

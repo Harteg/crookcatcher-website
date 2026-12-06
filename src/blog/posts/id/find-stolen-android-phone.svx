@@ -120,5 +120,6 @@ A: Tidak. Hub Pencari menampilkan lokasi dan memungkinkan kamu membunyikan, meng
 - [5 setelan anti-maling Android untuk diaktifkan hari ini](/id/blog/top_five_settings)
 - [Cara mencegah pencuri mematikan ponselmu](/id/blog/block-power-menu)
 - [Cara melihat siapa yang mencoba membuka ponselmu (dan mendapatkan fotonya)](/id/blog/see-who-tried-to-unlock-your-phone)
+- [Cara Melacak HP Samsung yang Hilang atau Dicuri dengan Samsung Find (Find My Mobile) (2026)](/id/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

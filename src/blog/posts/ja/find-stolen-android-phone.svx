@@ -120,5 +120,6 @@ A: いいえ。Find Hub は位置を表示し、音を鳴らす、ロックす�
 - [Android のスマホ盗難対策：今すぐオンにしたい設定 5 選](/ja/blog/top_five_settings)
 - [スマホを盗まれても電源を切られないようにする方法](/ja/blog/block-power-menu)
 - [スマホを勝手に見られた？ロックを解除しようとした人を写真で確認する方法](/ja/blog/see-who-tried-to-unlock-your-phone)
+- [Galaxy を紛失・盗難されたら｜Samsung Find（端末リモート追跡）で探す・ロックする・消去する方法（2026 年版）](/ja/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

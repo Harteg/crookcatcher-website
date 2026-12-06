@@ -128,5 +128,6 @@ A: Meist, weil Samsung die App in den Ruhezustand versetzt hat, um Akku zu spare
 - [So siehst du, wer dein Handy entsperren wollte (und bekommst sein Foto)](/de/blog/see-who-tried-to-unlock-your-phone)
 - [So hinderst du Diebe daran, dein Handy auszuschalten](/de/blog/block-power-menu)
 - [5 Android-Einstellungen, die dein Handy vor Diebstahl schützen](/de/blog/top_five_settings)
+- [Samsung-Handy orten: verlorenes oder gestohlenes Galaxy mit Samsung Find finden, sperren oder löschen (2026)](/de/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

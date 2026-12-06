@@ -571,6 +571,168 @@
 			"src": "/images/blog/pixel-who-tried-to-unlock-header-1600.webp"
 		}
 	],
+	"/images/blog/samsung-find-stolen-phone-header-ar.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/samsung-find-stolen-phone-header-ar-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/samsung-find-stolen-phone-header-ar-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/samsung-find-stolen-phone-header-ar-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/samsung-find-stolen-phone-header-ar-1600.webp"
+		}
+	],
+	"/images/blog/samsung-find-stolen-phone-header-de.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/samsung-find-stolen-phone-header-de-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/samsung-find-stolen-phone-header-de-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/samsung-find-stolen-phone-header-de-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/samsung-find-stolen-phone-header-de-1600.webp"
+		}
+	],
+	"/images/blog/samsung-find-stolen-phone-header-es.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/samsung-find-stolen-phone-header-es-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/samsung-find-stolen-phone-header-es-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/samsung-find-stolen-phone-header-es-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/samsung-find-stolen-phone-header-es-1600.webp"
+		}
+	],
+	"/images/blog/samsung-find-stolen-phone-header-fr.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/samsung-find-stolen-phone-header-fr-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/samsung-find-stolen-phone-header-fr-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/samsung-find-stolen-phone-header-fr-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/samsung-find-stolen-phone-header-fr-1600.webp"
+		}
+	],
+	"/images/blog/samsung-find-stolen-phone-header-id.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/samsung-find-stolen-phone-header-id-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/samsung-find-stolen-phone-header-id-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/samsung-find-stolen-phone-header-id-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/samsung-find-stolen-phone-header-id-1600.webp"
+		}
+	],
+	"/images/blog/samsung-find-stolen-phone-header-it.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/samsung-find-stolen-phone-header-it-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/samsung-find-stolen-phone-header-it-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/samsung-find-stolen-phone-header-it-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/samsung-find-stolen-phone-header-it-1600.webp"
+		}
+	],
+	"/images/blog/samsung-find-stolen-phone-header-ja.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/samsung-find-stolen-phone-header-ja-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/samsung-find-stolen-phone-header-ja-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/samsung-find-stolen-phone-header-ja-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/samsung-find-stolen-phone-header-ja-1600.webp"
+		}
+	],
+	"/images/blog/samsung-find-stolen-phone-header-pt.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/samsung-find-stolen-phone-header-pt-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/samsung-find-stolen-phone-header-pt-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/samsung-find-stolen-phone-header-pt-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/samsung-find-stolen-phone-header-pt-1600.webp"
+		}
+	],
+	"/images/blog/samsung-find-stolen-phone-header.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/samsung-find-stolen-phone-header-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/samsung-find-stolen-phone-header-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/samsung-find-stolen-phone-header-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/samsung-find-stolen-phone-header-1600.webp"
+		}
+	],
 	"/images/blog/samsung-who-tried-to-unlock-header-ar.png": [
 		{
 			"width": 480,

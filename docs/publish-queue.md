@@ -18,7 +18,7 @@ How to use it:
 | lock-screen-message-android | yes | Published 2026-11-18 | — | Setup steps and wording against the app |
 | fake-home-screen-android | yes | Published 2026-11-19 | lock-screen-message-android, signs-someone-went-through-your-phone | Setup steps and wording against the app |
 | find-stolen-android-phone | yes | Published 2026-12-04 | — | Menu paths on a real phone: `Settings > Security > Find Hub` and `Find your offline devices` |
-| samsung-find-stolen-phone | yes | Draft | find-stolen-android-phone | The three Lost device protection switches on a Galaxy; that Lock and Lost mode are the same action |
+| samsung-find-stolen-phone | yes | Published 2026-12-05 | find-stolen-android-phone | The three Lost device protection switches on a Galaxy; that Lock and Lost mode are the same action |
 | who-touched-my-phone | yes | Draft | signs-someone-went-through-your-phone, best-intruder-selfie-apps-android | That WTMP is described fairly; its listing details against Google Play |
 | lock-apps-android | yes | Draft | fake-home-screen-android, signs-someone-went-through-your-phone | Whether Android 17's App lock has reached regular Pixels yet; the app pinning path; whether this topic is close enough to the app |
 | crookcatcher-vs-lockwatch | no | Draft | best-intruder-selfie-apps-android | Lockwatch facts against its Play listing (Dec 4, 2026); that CrookCatcher doesn't cancel the alert when the right code follows a wrong one |

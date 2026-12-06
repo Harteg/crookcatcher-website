@@ -1,12 +1,12 @@
 ---
 title: "Trova il mio Samsung: come localizzare, bloccare o resettare un Galaxy smarrito o rubato con Samsung Find (2026)"
 subtitle: "Come usare Samsung Find (ex Find My Mobile) da qualsiasi browser, cosa attivare prima che serva e cosa non può dirti"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-05'
+datePublished: '2026-12-05'
 description: "Per trovare un telefono Samsung smarrito o rubato, accedi a Samsung Find con il tuo account Samsung. Puoi vederlo su una mappa, farlo squillare, bloccarlo, seguirne la posizione ed eliminare i dati. Ecco i passaggi, le impostazioni da attivare prima e cosa Samsung Find non mostra: chi ha il telefono."
 image: '/images/blog/samsung-find-stolen-phone-header-it.png'
 imageAlt: "Trova il mio Samsung con Samsung Find: mostra il Galaxy su una mappa, lo fa squillare, lo blocca ed elimina i dati. Non mostra chi ce l'ha e non avvisa dei PIN sbagliati."
-published: false
+published: true
 ---
 
 <script>

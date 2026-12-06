@@ -132,5 +132,6 @@ R: Normalmente porque Samsung suspendió la app para ahorrar batería. Agrégala
 - [Cómo saber quién intentó desbloquear tu teléfono (y obtener su foto)](/es/blog/see-who-tried-to-unlock-your-phone)
 - [¿Se pueden ver los intentos fallidos de desbloqueo en Android?](/es/blog/failed-unlock-attempts-android)
 - [5 ajustes antirrobo de Android para activar hoy](/es/blog/top_five_settings)
+- [Samsung Find: cómo localizar o rastrear un celular Samsung perdido o robado (2026)](/es/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

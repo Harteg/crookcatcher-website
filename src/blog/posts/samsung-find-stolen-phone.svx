@@ -1,12 +1,12 @@
 ---
 title: "Samsung Find My Phone: How to Locate, Lock or Erase a Lost or Stolen Galaxy (2026)"
 subtitle: How to use Samsung Find from any browser, what to switch on before you need it, and what it can't tell you
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-05'
+datePublished: '2026-12-05'
 description: "To find a lost or stolen Samsung Galaxy phone, sign in to Samsung Find with your Samsung account. You can see the phone on a map, ring it, lock it, track it and erase it. Here are the steps, the settings to turn on first, and what Samsung Find can't do: show you who has the phone."
 image: '/images/blog/samsung-find-stolen-phone-header.png'
 imageAlt: 'Samsung Find: locate a lost or stolen Galaxy. It shows the phone on a map, rings and locks it and erases your data. It does not show who has it or alert you to wrong PINs.'
-published: false
+published: true
 ---
 
 <script>

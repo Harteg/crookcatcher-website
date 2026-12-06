@@ -120,5 +120,6 @@ R: No. Find Hub mostra una posizione e ti permette di far squillare, bloccare o 
 - [5 impostazioni antifurto Android da attivare oggi](/it/blog/top_five_settings)
 - [Come impedire lo spegnimento dalla schermata di blocco](/it/blog/block-power-menu)
 - [Come scoprire chi ha provato a sbloccare il tuo telefono (e ottenere la foto)](/it/blog/see-who-tried-to-unlock-your-phone)
+- [Trova il mio Samsung: come localizzare, bloccare o resettare un Galaxy smarrito o rubato con Samsung Find (2026)](/it/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

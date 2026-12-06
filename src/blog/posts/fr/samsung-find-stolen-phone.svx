@@ -1,12 +1,12 @@
 ---
 title: "Samsung Find : comment localiser un téléphone Samsung perdu ou volé (2026)"
 subtitle: "Comment utiliser Samsung Find depuis n'importe quel navigateur, quoi activer avant d'en avoir besoin, et ce qu'il ne peut pas vous dire"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-05'
+datePublished: '2026-12-05'
 description: "Pour localiser un téléphone Samsung perdu ou volé, connectez-vous à Samsung Find avec votre compte Samsung. Vous pouvez voir le téléphone sur une carte, le faire sonner, le verrouiller, suivre sa position et effacer ses données. Voici les étapes, les réglages à activer avant, et ce que Samsung Find ne montre pas : qui a le téléphone."
 image: '/images/blog/samsung-find-stolen-phone-header-fr.png'
 imageAlt: "Samsung Find : localiser un Galaxy perdu ou volé. Il montre le téléphone sur une carte, le fait sonner, le verrouille et efface vos données. Il ne montre pas qui l'a et n'alerte pas en cas de mauvais code."
-published: false
+published: true
 ---
 
 <script>

@@ -120,5 +120,6 @@ A: لا. يعرض موقعًا ويتيح لك جعل الهاتف يرنّ أو
 - [5 إعدادات في Android لحماية هاتفك من السرقة](/ar/blog/top_five_settings)
 - [كيف تمنع اللصوص من إيقاف تشغيل هاتفك](/ar/blog/block-power-menu)
 - [كيف تعرف من حاول فتح هاتفك (وتحصل على صورته)](/ar/blog/see-who-tried-to-unlock-your-phone)
+- [Samsung Find: كيف تعثر على هاتف سامسونج المفقود أو المسروق وتقفله أو تمحو بياناته (2026)](/ar/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

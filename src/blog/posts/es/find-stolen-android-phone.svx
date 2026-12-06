@@ -120,5 +120,6 @@ R: No. Muestra una ubicación y te permite hacer sonar, bloquear o borrar el tel
 - [5 ajustes antirrobo de Android para activar hoy](/es/blog/top_five_settings)
 - [Cómo impedir que los ladrones apaguen tu teléfono](/es/blog/block-power-menu)
 - [Cómo saber quién intentó desbloquear tu teléfono (y obtener su foto)](/es/blog/see-who-tried-to-unlock-your-phone)
+- [Samsung Find: cómo localizar o rastrear un celular Samsung perdido o robado (2026)](/es/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

@@ -120,5 +120,6 @@ R : Non. Le service affiche une position et permet de faire sonner, de verrouil
 - [5 réglages antivol Android à activer aujourd'hui](/fr/blog/top_five_settings)
 - [Comment empêcher les voleurs d'éteindre votre téléphone](/fr/blog/block-power-menu)
 - [Comment savoir qui a essayé de déverrouiller votre téléphone (et obtenir sa photo)](/fr/blog/see-who-tried-to-unlock-your-phone)
+- [Samsung Find : comment localiser un téléphone Samsung perdu ou volé (2026)](/fr/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

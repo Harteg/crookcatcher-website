@@ -1,12 +1,12 @@
 ---
 title: "Samsung Find: كيف تعثر على هاتف سامسونج المفقود أو المسروق وتقفله أو تمحو بياناته (2026)"
 subtitle: كيف تستخدم Samsung Find (سابقًا Find My Mobile) من أي متصفح، وما الذي يجب تفعيله قبل أن تحتاج إليه، وما الذي لا يخبرك به
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-05'
+datePublished: '2026-12-05'
 description: "للعثور على هاتف سامسونج (Samsung Galaxy) مفقود أو مسروق، سجّل الدخول إلى Samsung Find بحساب Samsung. يمكنك رؤية الهاتف على الخريطة وجعله يرنّ وقفله وتتبّع موقعه ومحو بياناته. إليك الخطوات، والإعدادات التي يجب تفعيلها مسبقًا، وما لا يُظهره Samsung Find: من يحمل الهاتف."
 image: '/images/blog/samsung-find-stolen-phone-header-ar.png'
 imageAlt: 'Samsung Find: العثور على هاتف سامسونج مفقود أو مسروق. يُظهره على الخريطة ويجعله يرنّ ويقفله ويمحو بياناتك. لا يُظهر من يحمله ولا ينبّهك إلى رموز PIN الخاطئة.'
-published: false
+published: true
 ---
 
 <script>

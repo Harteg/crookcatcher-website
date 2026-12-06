@@ -1,12 +1,12 @@
 ---
 title: Galaxy を紛失・盗難されたら｜Samsung Find（端末リモート追跡）で探す・ロックする・消去する方法（2026 年版）
 subtitle: どのブラウザからでも使える Samsung Find の使い方、事前にオンにしておく設定、そして Samsung Find ではわからないこと
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-05'
+datePublished: '2026-12-05'
 description: "紛失した、または盗まれた Galaxy を探すには、Samsung アカウントで Samsung Find にログインします。地図で場所を確認し、音を鳴らす、ロックする、位置を追跡する、データを消去する、といった操作ができます。手順と、事前にオンにしておく設定、そして Samsung Find ではわからないこと（誰が持っているか）を説明します。"
 image: '/images/blog/samsung-find-stolen-phone-header-ja.png'
 imageAlt: 'Samsung Find で紛失・盗難にあった Galaxy を探す: 地図に表示、音を鳴らす、ロック、データ消去ができます。誰が持っているかはわからず、間違った PIN の通知もありません。'
-published: false
+published: true
 ---
 
 <script>

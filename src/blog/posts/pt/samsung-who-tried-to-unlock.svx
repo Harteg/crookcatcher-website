@@ -129,5 +129,6 @@ R: Geralmente porque a Samsung suspendeu o app para economizar bateria. Adicione
 - [Como descobrir quem tentou desbloquear seu celular (e ver a foto da pessoa)](/pt/blog/see-who-tried-to-unlock-your-phone)
 - [Como impedir que ladrões desliguem seu celular](/pt/blog/block-power-menu)
 - [As 5 principais configurações do Android para proteger seu celular contra roubo](/pt/blog/top_five_settings)
+- [Samsung Find (Find My Mobile): como rastrear e localizar um celular Samsung perdido ou roubado (2026)](/pt/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

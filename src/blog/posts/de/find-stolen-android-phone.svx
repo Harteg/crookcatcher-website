@@ -120,5 +120,6 @@ A: Nein. Der Dienst zeigt einen Standort und lässt dich das Handy klingeln lass
 - [5 Android-Einstellungen gegen Diebstahl](/de/blog/top_five_settings)
 - [So verhinderst du, dass Diebe dein Handy ausschalten](/de/blog/block-power-menu)
 - [So siehst du, wer dein Handy entsperren wollte (mit Foto)](/de/blog/see-who-tried-to-unlock-your-phone)
+- [Samsung-Handy orten: verlorenes oder gestohlenes Galaxy mit Samsung Find finden, sperren oder löschen (2026)](/de/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

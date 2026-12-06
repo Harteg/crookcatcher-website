@@ -64,7 +64,7 @@ The network options need a PIN, pattern or password set on your phone. The locat
 - **Backup codes:** if your phone is your 2-Step Verification method, you could be locked out of your Google account when it's stolen. Create backup codes in your Google Account under **Security & sign-in > 2-Step Verification > Backup codes**, and keep them somewhere other than the phone.
 - **Test it:** open google.com/android/find and check that your phone shows up.
 
-Menu names differ a little between brands. If you can't find one, search for "Find Hub" in Settings. On a Samsung Galaxy, also set up Samsung's own service, Samsung Find, under `Settings > Security and privacy > Lost device protection`.
+Menu names differ a little between brands. If you can't find one, search for "Find Hub" in Settings. On a Samsung Galaxy, also set up Samsung's own service, [Samsung Find](/blog/samsung-find-stolen-phone), under `Settings > Security and privacy > Lost device protection`.
 
 ## What Find Hub can't do
 

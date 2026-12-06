@@ -128,5 +128,6 @@ R : En général parce que Samsung a mis l'app en veille pour économiser la ba
 - [Comment savoir qui a essayé de déverrouiller votre téléphone (et obtenir sa photo)](/fr/blog/see-who-tried-to-unlock-your-phone)
 - [Comment empêcher les voleurs d'éteindre votre téléphone](/fr/blog/block-power-menu)
 - [Les 5 réglages Android essentiels pour protéger votre téléphone contre le vol](/fr/blog/top_five_settings)
+- [Samsung Find : comment localiser un téléphone Samsung perdu ou volé (2026)](/fr/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

@@ -127,5 +127,6 @@ A: Usually because Samsung put the app to sleep to save battery. Add it to **Nev
 - [How to stop thieves from turning off your phone](/blog/block-power-menu)
 - [Top 5 Android settings to secure your phone against theft](/blog/top_five_settings)
 - [How to tell if someone went through your Android phone](/blog/signs-someone-went-through-your-phone)
+- [Samsung Find: how to locate, lock or erase a lost or stolen Galaxy](/blog/samsung-find-stolen-phone)
 
 <AppCta position="guide_end" />

@@ -1,12 +1,12 @@
 ---
 title: "Cara Melacak HP Samsung yang Hilang atau Dicuri dengan Samsung Find (Find My Mobile) (2026)"
 subtitle: Cara memakai Samsung Find dari browser mana pun, apa yang perlu diaktifkan sebelum dibutuhkan, dan apa yang tidak bisa diberitahukannya
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-05'
+datePublished: '2026-12-05'
 description: "Untuk melacak HP Samsung yang hilang atau dicuri, masuk ke Samsung Find dengan akun Samsung-mu. Kamu bisa melihat ponsel di peta, membunyikannya, menguncinya, melacak lokasinya, dan menghapus datanya. Berikut langkahnya, pengaturan yang harus aktif lebih dulu, dan yang tidak ditunjukkan Samsung Find: siapa yang memegang ponselmu."
 image: '/images/blog/samsung-find-stolen-phone-header-id.png'
 imageAlt: 'Cara melacak HP Samsung yang hilang dengan Samsung Find: menampilkan ponsel di peta, membunyikan, mengunci, dan menghapus data. Tidak menunjukkan siapa yang memegangnya dan tidak memberi tahu soal PIN yang salah.'
-published: false
+published: true
 ---
 
 <script>

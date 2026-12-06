@@ -1,12 +1,12 @@
 ---
 title: "Samsung-Handy orten: verlorenes oder gestohlenes Galaxy mit Samsung Find finden, sperren oder löschen (2026)"
 subtitle: "Wie du Samsung Find (früher Find My Mobile) in jedem Browser nutzt, was du vorher einschalten solltest und was es dir nicht verrät"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-05'
+datePublished: '2026-12-05'
 description: "Um ein verlorenes oder gestohlenes Samsung-Handy zu orten, melde dich mit deinem Samsung Account bei Samsung Find an. Du siehst das Handy auf einer Karte und kannst es klingeln lassen, sperren, verfolgen und löschen. Hier stehen die Schritte, die Einstellungen, die vorher an sein müssen, und was Samsung Find nicht zeigt: wer das Handy hat."
 image: '/images/blog/samsung-find-stolen-phone-header-de.png'
 imageAlt: 'Samsung-Handy orten mit Samsung Find: Es zeigt das Galaxy auf einer Karte, lässt es klingeln, sperrt es und löscht deine Daten. Es zeigt nicht, wer es hat, und warnt nicht bei falschen PINs.'
-published: false
+published: true
 ---
 
 <script>
