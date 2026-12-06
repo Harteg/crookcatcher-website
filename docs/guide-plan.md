@@ -119,9 +119,9 @@ First-person situations, written like Vaultaire's scenarios: open with the momen
 | --- | --- | --- | --- | --- |
 | 18 | Someone Keeps Trying to Unlock My Phone | repeated guesses, unknown person | someone-keeps-trying-to-unlock-my-phone | Dropped (no search volume, Nov 14, 2026) |
 | 19 | I Think Someone Went Through My Phone While I Was Asleep | suspicion at home | someone-used-my-phone-while-asleep | Dropped (covered by #6, Nov 14, 2026) |
-| 20 | My Roommate or Houseguest Tried to Get Into My Phone | shared home | roommate-tried-to-unlock-my-phone | Planned |
-| 21 | A Coworker Tried to Unlock My Phone at Work | phone left on desk | coworker-tried-to-unlock-phone | Planned |
-| 22 | My Kid Keeps Guessing My PIN | family, lockouts | kid-guessing-my-pin | Planned |
+| 20 | My Roommate or Houseguest Tried to Get Into My Phone | shared home | roommate-tried-to-unlock-my-phone | Dropped (Dec 6, 2026: "someone close to you" framing, against the guide quality rules) |
+| 21 | A Coworker Tried to Unlock My Phone at Work | phone left on desk | coworker-tried-to-unlock-phone | Dropped (Dec 6, 2026: "someone close to you" framing, against the guide quality rules) |
+| 22 | My Kid Keeps Guessing My PIN | family, lockouts | kid-guessing-my-pin | Dropped (Dec 6, 2026: "someone close to you" framing, against the guide quality rules) |
 | 23 | I Left My Phone in an Uber or Taxi | lost, not stolen yet | left-phone-in-uber | On hold (high volume, poor fit) |
 | 24 | My Phone Was Stolen at a Bar or Concert | crowded venue theft | phone-stolen-at-bar-or-concert | Planned |
 | 25 | How People Got Their Stolen Phones Back with CrookCatcher | real recovery stories, with permission | recovery-stories | Planned |
