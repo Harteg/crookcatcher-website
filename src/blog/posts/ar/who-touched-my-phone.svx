@@ -1,12 +1,12 @@
 ---
 title: "من لمس هاتفي؟ كيف تعرف على Android (2026)"
 subtitle: ما الذي يُظهره Android من تلقاء نفسه، وكيف تحصل على صورة من يحاول الدخول إلى هاتفك
-dateUpdated: '2026-11-26'
-datePublished: '2026-11-26'
+dateUpdated: '2026-12-06'
+datePublished: '2026-12-06'
 description: "لا يستطيع Android أن يُظهر لك من لمس هاتفك. فهو لا يحتفظ بسجلّ بمن حاول فتح قفله، ولا يلتقط أي صورة. لتعرف ذلك، ثبّت تطبيقًا يصوّر كل من يُدخل رمز PIN خاطئًا ويرسل إليك الصورة بالبريد الإلكتروني مع الموقع. إليك ما يُظهره Android، وكيف تُعدّ ذلك."
 image: '/images/blog/who-touched-my-phone-header-ar.png'
 imageAlt: 'من لمس هاتفي؟ لا يحتفظ Android بأي سجلّ ولا يلتقط أي صورة. يصوّر CrookCatcher كل من يُدخل رمز PIN خاطئًا ويرسل إليك الصورة بالبريد الإلكتروني مع الموقع.'
-published: false
+published: true
 ---
 
 <script>

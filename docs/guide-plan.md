@@ -137,7 +137,7 @@ Comparison searches have the highest purchase intent. Keep them fair and factual
 | 28 | CrookCatcher vs Samsung Find | samsung find alternative | crookcatcher-vs-samsung-find | Dropped (no search volume, Nov 14, 2026) |
 | 29 | Lockwatch vs CrookCatcher: Which Thief Catcher App for Android? (2026) | lockwatch alternative | crookcatcher-vs-lockwatch | Drafted Dec 6, 2026 (awaiting review) |
 | 30 | CrookCatcher vs Third Eye | third eye app alternative | crookcatcher-vs-third-eye | Dropped (Dec 6, 2026: about 180 searches a month, little to compare; draft in git history, commit 09370ab) |
-| 33 | Who Touched My Phone? How to Find Out on Android (2026) | who touched my phone app | who-touched-my-phone | Drafted Nov 14, 2026 (awaiting review); draft translations in pt, fr, es, de, ar, id, it, ja |
+| 33 | Who Touched My Phone? How to Find Out on Android (2026) | who touched my phone app | who-touched-my-phone | Published 2026-12-06 (en, pt, fr, es, de, ar, id, it, ja) |
 
 ## Priority 5: Pro feature guides
 

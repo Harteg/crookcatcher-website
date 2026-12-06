@@ -1,12 +1,12 @@
 ---
 title: "Siapa yang Membuka HP Saya? Cara Mengetahuinya di Android (2026)"
 subtitle: Apa yang ditunjukkan Android sendiri, dan cara mendapatkan foto siapa pun yang mencoba masuk ke ponselmu
-dateUpdated: '2026-11-26'
-datePublished: '2026-11-26'
+dateUpdated: '2026-12-06'
+datePublished: '2026-12-06'
 description: "Android tidak bisa menunjukkan siapa yang membuka ponselmu. Android tidak menyimpan catatan siapa yang mencoba membuka kuncinya dan tidak pernah mengambil foto. Untuk mengetahuinya, pasang aplikasi yang memotret siapa pun yang salah memasukkan PIN dan mengirim fotonya ke emailmu beserta lokasinya. Berikut yang ditunjukkan Android, dan cara memasangnya."
 image: '/images/blog/who-touched-my-phone-header-id.png'
 imageAlt: 'Siapa yang membuka HP saya? Android tidak menyimpan catatan dan tidak mengambil foto. CrookCatcher memotret siapa pun yang salah memasukkan PIN dan mengirim fotonya ke emailmu beserta lokasinya.'
-published: false
+published: true
 ---
 
 <script>

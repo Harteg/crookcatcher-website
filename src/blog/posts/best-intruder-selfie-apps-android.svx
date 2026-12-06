@@ -62,7 +62,7 @@ The free version keeps a history of 5 alerts. Premium raises that to 50 and adds
 
 WTMP, by Mindfulness Devs, saves a report in the app each time the phone is unlocked or an unlock fails, with a front camera photo after the number of failed attempts you set. It doesn't record the location. You read the reports in the app, and with a one-time purchase they can sync to Google Drive.
 
-Because the report is saved in the app, you read it when you have the phone in your hand. It has 10M+ downloads.
+Because the report is saved in the app, you read it when you have the phone in your hand. It has 10M+ downloads. If you searched for "who touched my phone", see [how to find out who touched your phone on Android](/blog/who-touched-my-phone).
 
 ## 4. Third Eye – Intruder Detection
 

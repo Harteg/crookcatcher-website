@@ -1,12 +1,12 @@
 ---
 title: "Qui a touché à mon téléphone ? Comment le savoir sur Android (2026)"
 subtitle: "Ce qu'Android montre de lui-même, et comment obtenir une photo de quiconque essaie d'entrer dans votre téléphone"
-dateUpdated: '2026-11-26'
-datePublished: '2026-11-26'
+dateUpdated: '2026-12-06'
+datePublished: '2026-12-06'
 description: "Android ne peut pas vous dire qui a touché à votre téléphone. Il ne garde aucune trace des personnes qui ont essayé de le déverrouiller et ne prend jamais de photo. Pour le savoir, installez une application qui photographie quiconque se trompe de code et vous envoie la photo par e-mail avec la position. Voici ce qu'Android montre, et comment la configurer."
 image: '/images/blog/who-touched-my-phone-header-fr.png'
 imageAlt: "Qui a touché à mon téléphone ? Android ne garde aucune trace et ne prend aucune photo. CrookCatcher photographie quiconque se trompe de code et vous l'envoie par e-mail avec la position."
-published: false
+published: true
 ---
 
 <script>

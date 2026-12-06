@@ -1,12 +1,12 @@
 ---
 title: スマホを勝手に触ったのは誰？Android で確認する方法（2026 年版）
 subtitle: Android だけでわかること、スマホを開こうとした人の写真を残す方法
-dateUpdated: '2026-11-26'
-datePublished: '2026-11-26'
+dateUpdated: '2026-12-06'
+datePublished: '2026-12-06'
 description: "Android では、誰がスマホを触ったかはわかりません。ロックを解除しようとした人の記録は残らず、写真も撮られません。確認するには、PIN を間違えた人を撮影し、写真と位置情報をメールで送るアプリを入れておきます。Android でわかることと、設定の方法を説明します。"
 image: '/images/blog/who-touched-my-phone-header-ja.png'
 imageAlt: 'スマホを触ったのは誰？ Android には記録も写真も残りません。CrookCatcher は PIN を間違えた人を撮影し、写真と位置情報をメールで送ります。'
-published: false
+published: true
 ---
 
 <script>

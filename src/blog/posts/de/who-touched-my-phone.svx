@@ -1,12 +1,12 @@
 ---
 title: "Wer war an meinem Handy? So findest du es auf Android heraus (2026)"
 subtitle: "Was Android von sich aus zeigt und wie du ein Foto von jedem bekommst, der in dein Handy will"
-dateUpdated: '2026-11-26'
-datePublished: '2026-11-26'
+dateUpdated: '2026-12-06'
+datePublished: '2026-12-06'
 description: "Android kann dir nicht zeigen, wer an deinem Handy war. Es speichert nicht, wer versucht hat, es zu entsperren, und macht nie ein Foto. Um es herauszufinden, installierst du eine App, die jeden fotografiert, der deine PIN falsch eingibt, und dir das Foto mit dem Standort per E-Mail schickt. Hier steht, was Android zeigt und wie du es einrichtest."
 image: '/images/blog/who-touched-my-phone-header-de.png'
 imageAlt: 'Wer war an meinem Handy? Android führt kein Protokoll und macht kein Foto. CrookCatcher fotografiert jeden, der deine PIN falsch eingibt, und schickt dir das Foto mit dem Standort per E-Mail.'
-published: false
+published: true
 ---
 
 <script>

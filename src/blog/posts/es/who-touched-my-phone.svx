@@ -1,12 +1,12 @@
 ---
 title: "¿Quién tocó mi teléfono? Cómo saberlo en Android (2026)"
 subtitle: "Lo que Android muestra por sí solo y cómo obtener una foto de quien intente entrar en tu teléfono"
-dateUpdated: '2026-11-26'
-datePublished: '2026-11-26'
+dateUpdated: '2026-12-06'
+datePublished: '2026-12-06'
 description: "Android no puede mostrarte quién tocó tu teléfono. No guarda ningún registro de quién intentó desbloquearlo y nunca toma una foto. Para saberlo, instala una app que fotografíe a quien se equivoque de PIN y te envíe la foto por correo con la ubicación. Esto es lo que Android sí muestra y cómo configurarlo."
 image: '/images/blog/who-touched-my-phone-header-es.png'
 imageAlt: '¿Quién tocó mi teléfono? Android no guarda ningún registro ni toma fotos. CrookCatcher toma una foto de quien se equivoca de PIN y te la envía por correo con la ubicación.'
-published: false
+published: true
 ---
 
 <script>

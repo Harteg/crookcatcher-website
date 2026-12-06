@@ -24,7 +24,7 @@ Not by default. When someone enters the wrong PIN, pattern or password, Android 
 
 Some phone manufacturers include a similar "intruder photo" option in their own app lock. These usually only protect individual apps, not the lock screen itself, so they won't catch someone trying to get into your phone in the first place.
 
-To see who tried to unlock your phone, you need an app that watches the lock screen and reacts to failed attempts.
+To see who tried to unlock your phone, you need an app that watches the lock screen and reacts to failed attempts. If you want to know who touched your phone while it was out of sight, see [who touched my phone? How to find out on Android](/blog/who-touched-my-phone).
 
 Have a Samsung Galaxy? See [how to see who tried to unlock your Samsung phone](/blog/samsung-who-tried-to-unlock) for Samsung's own settings and lockout rules. Using a Google Pixel? See [how to see who tried to unlock your Pixel](/blog/pixel-who-tried-to-unlock). On a Xiaomi, Redmi or POCO? See [how to see who tried to unlock your Xiaomi phone](/blog/xiaomi-who-tried-to-unlock).
 

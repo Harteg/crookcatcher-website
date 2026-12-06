@@ -1,12 +1,12 @@
 ---
 title: "Chi ha toccato il mio telefono? Come scoprirlo su Android (2026)"
 subtitle: "Cosa mostra Android da solo e come ottenere una foto di chi prova a entrare nel tuo telefono"
-dateUpdated: '2026-11-26'
-datePublished: '2026-11-26'
+dateUpdated: '2026-12-06'
+datePublished: '2026-12-06'
 description: "Android non può mostrarti chi ha toccato il tuo telefono. Non tiene un registro di chi ha provato a sbloccarlo e non scatta mai una foto. Per scoprirlo, installa un'app che fotografa chi sbaglia il PIN e ti invia la foto via email con la posizione. Ecco cosa mostra Android e come configurarla."
 image: '/images/blog/who-touched-my-phone-header-it.png'
 imageAlt: "Chi ha toccato il mio telefono? Android non tiene alcun registro e non scatta foto. CrookCatcher fotografa chi sbaglia il PIN e ti invia la foto via email con la posizione."
-published: false
+published: true
 ---
 
 <script>
