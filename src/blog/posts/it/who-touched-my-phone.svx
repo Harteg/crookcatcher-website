@@ -52,7 +52,7 @@ Un'app che scatta foto scopre chi deve tirare a indovinare. Chi conosce già il 
 
 ## Altre app con questo nome
 
-L'app più nota che si chiama "Who Touched My Phone" (chi ha toccato il mio telefono) è WTMP, di Mindfulness Devs. La sua scheda su Google Play descrive un report salvato nell'app ogni volta che il telefono viene sbloccato o qualcuno ci prova, con una foto dalla fotocamera frontale e le app aperte. I report si leggono sul telefono.
+L'app più nota che si chiama "Who Touched My Phone" (chi ha toccato il mio telefono) è WTMP, di Mindfulness Devs. La sua scheda su Google Play descrive un report salvato nell'app ogni volta che il telefono viene sbloccato o qualcuno ci prova, con una foto dalla fotocamera frontale e le app aperte. I report si leggono sul telefono. Non registra la posizione del telefono.
 
 ## Fai una prova
 

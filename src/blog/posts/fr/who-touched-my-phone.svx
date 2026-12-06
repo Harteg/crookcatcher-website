@@ -52,7 +52,7 @@ Une application photo attrape ceux qui doivent deviner. Quelqu'un qui connaît d
 
 ## Autres applications portant ce nom
 
-L'application la plus connue appelée « Who Touched My Phone » (qui a touché à mon téléphone) est WTMP, éditée par Mindfulness Devs. Sa fiche Google Play décrit un rapport enregistré dans l'application chaque fois que le téléphone est déverrouillé ou que quelqu'un essaie, avec une photo de la caméra frontale et les applications ouvertes. Vous lisez les rapports sur le téléphone.
+L'application la plus connue appelée « Who Touched My Phone » (qui a touché à mon téléphone) est WTMP, éditée par Mindfulness Devs. Sa fiche Google Play décrit un rapport enregistré dans l'application chaque fois que le téléphone est déverrouillé ou que quelqu'un essaie, avec une photo de la caméra frontale et les applications ouvertes. Vous lisez les rapports sur le téléphone. Elle n'enregistre pas la position du téléphone.
 
 ## Testez
 

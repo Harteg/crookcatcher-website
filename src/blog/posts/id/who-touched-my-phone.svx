@@ -52,7 +52,7 @@ Aplikasi foto menangkap orang yang harus menebak. Orang yang sudah tahu PIN-mu t
 
 ## Aplikasi lain dengan nama ini
 
-Aplikasi bernama "Who Touched My Phone" yang paling dikenal adalah WTMP, buatan Mindfulness Devs. Halaman Google Play-nya menjelaskan laporan yang disimpan di aplikasi setiap kali ponsel dibuka kuncinya atau ada yang mencoba, berisi foto dari kamera depan dan aplikasi yang dibuka. Kamu membaca laporannya di ponsel.
+Aplikasi bernama "Who Touched My Phone" yang paling dikenal adalah WTMP, buatan Mindfulness Devs. Halaman Google Play-nya menjelaskan laporan yang disimpan di aplikasi setiap kali ponsel dibuka kuncinya atau ada yang mencoba, berisi foto dari kamera depan dan aplikasi yang dibuka. Kamu membaca laporannya di ponsel. Aplikasi ini tidak mencatat lokasi ponsel.
 
 ## Uji dulu
 

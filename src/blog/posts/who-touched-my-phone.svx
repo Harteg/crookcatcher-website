@@ -52,7 +52,7 @@ A photo app catches people who have to guess. Someone who already knows your PIN
 
 ## Other apps with this name
 
-The best-known app called "Who Touched My Phone" is WTMP, by Mindfulness Devs. Its Google Play listing describes a report saved in the app each time the phone is unlocked or someone tries to, with a front camera photo and the apps that were opened. You read the reports on the phone. For how it compares with CrookCatcher and other apps, see [the best intruder selfie apps for Android](/blog/best-intruder-selfie-apps-android).
+The best-known app called "Who Touched My Phone" is WTMP, by Mindfulness Devs. Its Google Play listing describes a report saved in the app each time the phone is unlocked or someone tries to, with a front camera photo and the apps that were opened. You read the reports on the phone. It doesn't record the phone's location. For how it compares with CrookCatcher and other apps, see [the best intruder selfie apps for Android](/blog/best-intruder-selfie-apps-android).
 
 ## Test it
 
@@ -81,7 +81,7 @@ A: Most often the phone's battery saver stopped the app in the background, or th
 ## Sources
 
 - Android Developers: [DeviceAdminReceiver](https://developer.android.com/reference/android/app/admin/DeviceAdminReceiver) (how apps are notified of failed unlock attempts)
-- Google Play listing of [WTMP — Who touched my phone?](https://play.google.com/store/apps/details?id=com.wtmp.svdsoftware), as shown in the US store on November 26, 2026
+- Google Play listing of [WTMP — Who touched my phone?](https://play.google.com/store/apps/details?id=com.wtmp.svdsoftware), as shown in the US store on November 26, 2026, and the WTMP app (version 6.5.3), checked on a Pixel 9a on December 6, 2026
 
 ## Related guides
 

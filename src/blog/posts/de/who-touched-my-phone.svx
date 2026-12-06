@@ -52,7 +52,7 @@ Eine Foto-App erwischt Leute, die raten müssen. Wer deine PIN schon kennt, muss
 
 ## Andere Apps mit diesem Namen
 
-Die bekannteste App namens „Who Touched My Phone“ (wer hat mein Handy angefasst) ist WTMP von Mindfulness Devs. Ihr Google-Play-Eintrag beschreibt einen Bericht, der jedes Mal in der App gespeichert wird, wenn das Handy entsperrt wird oder jemand es versucht, mit einem Foto der Frontkamera und den geöffneten Apps. Die Berichte liest du auf dem Handy.
+Die bekannteste App namens „Who Touched My Phone“ (wer hat mein Handy angefasst) ist WTMP von Mindfulness Devs. Ihr Google-Play-Eintrag beschreibt einen Bericht, der jedes Mal in der App gespeichert wird, wenn das Handy entsperrt wird oder jemand es versucht, mit einem Foto der Frontkamera und den geöffneten Apps. Die Berichte liest du auf dem Handy. Den Standort des Handys erfasst sie nicht.
 
 ## Teste es
 

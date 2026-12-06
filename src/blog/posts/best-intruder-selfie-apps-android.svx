@@ -1,7 +1,7 @@
 ---
 title: Best Intruder Selfie Apps for Android (2026)
 subtitle: Five apps that photograph whoever enters a wrong PIN, compared on what happens to the photo
-dateUpdated: '2026-12-04'
+dateUpdated: '2026-12-06'
 datePublished: '2026-11-17'
 description: "An intruder selfie app takes a photo when someone enters a wrong PIN on your Android phone. We compared CrookCatcher, Lockwatch, WTMP, Third Eye and Hidden Eye on where the photo goes, downloads and ratings."
 image: '/images/blog/best-intruder-selfie-apps-android-header.png'
@@ -60,7 +60,7 @@ The free version keeps a history of 5 alerts. Premium raises that to 50 and adds
 
 ## 3. WTMP – Who Touched My Phone?
 
-WTMP, by Mindfulness Devs, saves a report in the app each time the phone is unlocked or an unlock fails. The report includes a front camera photo. You read the reports in the app, and they can sync with a cloud account.
+WTMP, by Mindfulness Devs, saves a report in the app each time the phone is unlocked or an unlock fails, with a front camera photo after the number of failed attempts you set. It doesn't record the location. You read the reports in the app, and with a one-time purchase they can sync to Google Drive.
 
 Because the report is saved in the app, you read it when you have the phone in your hand. It has 10M+ downloads.
 
@@ -106,7 +106,7 @@ A: Most often the phone's battery saver stopped the app in the background, or th
 
 ## Sources
 
-- Google Play listings of CrookCatcher: Anti-Theft, Lockwatch – Thief Catcher, WTMP — Who touched my phone?, Third Eye - Intruder Detection and Hidden Eye: Catch your friends, as shown in the US store on November 27, 2026
+- Google Play listings of CrookCatcher: Anti-Theft, Lockwatch – Thief Catcher, WTMP — Who touched my phone?, Third Eye - Intruder Detection and Hidden Eye: Catch your friends, as shown in the US store on November 27, 2026; the Lockwatch (9.2.0) and WTMP (6.5.3) apps, checked on a Pixel 9a on December 6, 2026
 - Android Developers: [DeviceAdminReceiver](https://developer.android.com/reference/android/app/admin/DeviceAdminReceiver) (how apps are notified of failed unlock attempts)
 
 ## Related guides

@@ -52,7 +52,7 @@ Um aplicativo de foto pega quem precisa adivinhar. Quem já sabe o seu PIN não 
 
 ## Outros aplicativos com esse nome
 
-O aplicativo mais conhecido chamado "Who Touched My Phone" (quem tocou no meu celular) é o WTMP, da Mindfulness Devs. A página dele no Google Play descreve um relatório salvo no aplicativo a cada vez que o celular é desbloqueado ou que alguém tenta, com uma foto da câmera frontal e os aplicativos que foram abertos. Você lê os relatórios no próprio celular.
+O aplicativo mais conhecido chamado "Who Touched My Phone" (quem tocou no meu celular) é o WTMP, da Mindfulness Devs. A página dele no Google Play descreve um relatório salvo no aplicativo a cada vez que o celular é desbloqueado ou que alguém tenta, com uma foto da câmera frontal e os aplicativos que foram abertos. Você lê os relatórios no próprio celular. Ele não registra a localização do celular.
 
 ## Teste
 
