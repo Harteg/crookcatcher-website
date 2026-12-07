@@ -1,12 +1,12 @@
 ---
 title: "Blocco app: come mettere la password alle app su Android e Samsung (2026)"
 subtitle: "Area personale, Spazio privato, blocco app e blocco app su schermo, e cosa nessuno di questi ti dice"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-07'
+datePublished: '2026-12-07'
 description: "Come mettere la password alle app su Android: Area personale sui Samsung Galaxy, Spazio privato su Android 15 e versioni successive, blocco app su Xiaomi, blocco app su schermo su qualsiasi telefono e il blocco integrato in app come WhatsApp. E cosa un blocco app non fa: mostrarti chi ha provato a entrare."
 image: '/images/blog/lock-apps-android-header-it.png'
 imageAlt: 'Come mettere la password alle app su Android. Samsung: Area personale. Android 15+: Spazio privato. Xiaomi: blocco app. Qualsiasi telefono: blocco app su schermo. Nessuno mostra chi ha provato a entrare.'
-published: false
+published: true
 ---
 
 <script>

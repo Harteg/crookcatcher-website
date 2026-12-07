@@ -1,12 +1,12 @@
 ---
 title: "How to Lock Apps on Android and Samsung (2026)"
 subtitle: Secure Folder, Private space, App lock and app pinning, and what none of them tell you
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-07'
+datePublished: '2026-12-07'
 description: "How to lock individual apps on Android: Secure Folder on Samsung Galaxy, Private space on Android 15 and later, App lock on Xiaomi, app pinning on any phone, and the locks built into apps like WhatsApp. Plus what an app lock can't do: show you who tried to get in."
 image: '/images/blog/lock-apps-android-header.png'
 imageAlt: 'How to lock apps on Android. Samsung: Secure Folder. Android 15+: Private space. Xiaomi: App lock. Any phone: app pinning. None of them show who tried to get in.'
-published: false
+published: true
 ---
 
 <script>

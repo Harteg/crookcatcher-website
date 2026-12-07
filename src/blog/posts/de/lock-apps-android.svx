@@ -1,12 +1,12 @@
 ---
 title: "Apps sperren auf Android und Samsung: So geht's (2026)"
 subtitle: "Sicherer Ordner, Vertrauliches Profil, App-Sperre und Bildschirmfixierung, und was dir keine davon verrät"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-07'
+datePublished: '2026-12-07'
 description: "So kannst du auf Android einzelne Apps sperren: Sicherer Ordner auf dem Samsung Galaxy, Vertrauliches Profil ab Android 15, App-Sperre bei Xiaomi, Bildschirmfixierung auf jedem Handy und die eingebaute Sperre in Apps wie WhatsApp. Und was eine App-Sperre nicht kann: dir zeigen, wer es versucht hat."
 image: '/images/blog/lock-apps-android-header-de.png'
 imageAlt: 'Apps sperren auf Android. Samsung: Sicherer Ordner. Android 15+: Vertrauliches Profil. Xiaomi: App-Sperre. Jedes Handy: Bildschirmfixierung. Keine zeigt, wer hineinwollte.'
-published: false
+published: true
 ---
 
 <script>

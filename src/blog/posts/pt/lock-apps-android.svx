@@ -1,12 +1,12 @@
 ---
 title: "Como colocar senha nos aplicativos no Android e no Samsung (2026)"
 subtitle: "Pasta Segura, Espaço privado, bloqueio de apps e fixação de app, e o que nenhum deles avisa"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-07'
+datePublished: '2026-12-07'
 description: "Como colocar senha nos aplicativos no Android: Pasta Segura no Samsung Galaxy, Espaço privado no Android 15 ou mais recente, bloqueio de apps na Xiaomi, fixação de app em qualquer celular e o bloqueio que já vem em apps como o WhatsApp. E o que um bloqueio de apps não faz: mostrar quem tentou entrar."
 image: '/images/blog/lock-apps-android-header-pt.png'
 imageAlt: 'Como colocar senha nos aplicativos no Android. Samsung: Pasta Segura. Android 15+: Espaço privado. Xiaomi: bloqueio de apps. Qualquer celular: fixação de app. Nenhum mostra quem tentou entrar.'
-published: false
+published: true
 ---
 
 <script>

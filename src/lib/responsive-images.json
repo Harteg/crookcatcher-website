@@ -373,6 +373,168 @@
 			"src": "/images/blog/find-stolen-android-phone-header-1600.webp"
 		}
 	],
+	"/images/blog/lock-apps-android-header-ar.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/lock-apps-android-header-ar-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/lock-apps-android-header-ar-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/lock-apps-android-header-ar-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/lock-apps-android-header-ar-1600.webp"
+		}
+	],
+	"/images/blog/lock-apps-android-header-de.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/lock-apps-android-header-de-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/lock-apps-android-header-de-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/lock-apps-android-header-de-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/lock-apps-android-header-de-1600.webp"
+		}
+	],
+	"/images/blog/lock-apps-android-header-es.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/lock-apps-android-header-es-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/lock-apps-android-header-es-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/lock-apps-android-header-es-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/lock-apps-android-header-es-1600.webp"
+		}
+	],
+	"/images/blog/lock-apps-android-header-fr.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/lock-apps-android-header-fr-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/lock-apps-android-header-fr-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/lock-apps-android-header-fr-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/lock-apps-android-header-fr-1600.webp"
+		}
+	],
+	"/images/blog/lock-apps-android-header-id.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/lock-apps-android-header-id-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/lock-apps-android-header-id-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/lock-apps-android-header-id-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/lock-apps-android-header-id-1600.webp"
+		}
+	],
+	"/images/blog/lock-apps-android-header-it.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/lock-apps-android-header-it-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/lock-apps-android-header-it-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/lock-apps-android-header-it-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/lock-apps-android-header-it-1600.webp"
+		}
+	],
+	"/images/blog/lock-apps-android-header-ja.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/lock-apps-android-header-ja-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/lock-apps-android-header-ja-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/lock-apps-android-header-ja-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/lock-apps-android-header-ja-1600.webp"
+		}
+	],
+	"/images/blog/lock-apps-android-header-pt.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/lock-apps-android-header-pt-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/lock-apps-android-header-pt-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/lock-apps-android-header-pt-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/lock-apps-android-header-pt-1600.webp"
+		}
+	],
+	"/images/blog/lock-apps-android-header.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/lock-apps-android-header-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/lock-apps-android-header-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/lock-apps-android-header-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/lock-apps-android-header-1600.webp"
+		}
+	],
 	"/images/blog/lock-screen-message-android-header.png": [
 		{
 			"width": 480,

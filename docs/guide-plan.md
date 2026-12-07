@@ -109,7 +109,7 @@ People search for Google's and Samsung's own features. Explain them honestly, th
 | 15 | How to Stop Thieves from Turning On Airplane Mode | disable airplane mode lock screen | — | Merged into #14 |
 | 16 | 5 Android Anti-Theft Settings to Turn On Today (2026) | android anti theft settings | top_five_settings | Published (rewritten Oct 23, 2026) |
 | 17 | How to Block a Stolen Phone's IMEI in the US | block stolen phone imei | block-stolen-phone-imei-us | On hold (search volume, Nov 14, 2026) |
-| 34 | How to Lock Apps on Android and Samsung (2026) | how to lock apps on android | lock-apps-android | Drafted Nov 14, 2026 (awaiting review); draft translations in pt, fr, es, de, ar, id, it, ja |
+| 34 | How to Lock Apps on Android and Samsung (2026) | how to lock apps on android | lock-apps-android | Published 2026-12-07 (en, pt, fr, es, de, ar, id, it, ja) |
 
 ## Priority 3: Scenario pages
 

@@ -91,7 +91,7 @@ On Xiaomi phones the app asks for a few extra permissions before the fake home s
 
 The built-in options and the decoy solve different problems, so use them together:
 
-- Put your most private apps in **Private space** or **Secure Folder**.
+- Put your most private apps in **Private space** or **Secure Folder**. See [how to lock apps on Android and Samsung](/blog/lock-apps-android).
 - Use **app pinning** when you hand your phone to someone.
 - Let the **fake home screen** handle whoever tries your PIN when you're not there.
 

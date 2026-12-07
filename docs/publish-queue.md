@@ -20,7 +20,7 @@ How to use it:
 | find-stolen-android-phone | yes | Published 2026-12-04 | — | Menu paths on a real phone: `Settings > Security > Find Hub` and `Find your offline devices` |
 | samsung-find-stolen-phone | yes | Published 2026-12-05 | find-stolen-android-phone | The three Lost device protection switches on a Galaxy; that Lock and Lost mode are the same action |
 | who-touched-my-phone | yes | Published 2026-12-06 | signs-someone-went-through-your-phone, best-intruder-selfie-apps-android | That WTMP is described fairly; its listing details against Google Play |
-| lock-apps-android | yes | Draft | fake-home-screen-android, signs-someone-went-through-your-phone | Whether Android 17's App lock has reached regular Pixels yet; the app pinning path; whether this topic is close enough to the app |
+| lock-apps-android | yes | Published 2026-12-07 | fake-home-screen-android, signs-someone-went-through-your-phone | Whether Android 17's App lock has reached regular Pixels yet; the app pinning path; whether this topic is close enough to the app |
 | crookcatcher-vs-lockwatch | yes | Draft | best-intruder-selfie-apps-android | Lockwatch facts checked against its Play listing and the app on a Pixel 9a (Dec 6, 2026) |
 
 ## Links to add once a guide is published

@@ -1,12 +1,12 @@
 ---
 title: "Comment verrouiller une application sur Android et Samsung (2026)"
 subtitle: "Dossier sécurisé, Espace privé, verrouillage d'applications et épinglage, et ce qu'aucun d'eux ne vous dit"
-dateUpdated: '2026-11-14'
-datePublished: '2026-11-14'
+dateUpdated: '2026-12-07'
+datePublished: '2026-12-07'
 description: "Comment verrouiller une application sur Android : Dossier sécurisé sur Samsung Galaxy, Espace privé sur Android 15 ou version ultérieure, verrouillage d'applications sur Xiaomi, épinglage d'application sur tous les téléphones, et le verrouillage intégré à des applications comme WhatsApp. Et ce qu'un verrouillage d'application ne fait pas : montrer qui a essayé d'entrer."
 image: '/images/blog/lock-apps-android-header-fr.png'
 imageAlt: "Comment verrouiller une application sur Android. Samsung : Dossier sécurisé. Android 15+ : Espace privé. Xiaomi : verrouillage d'applications. Tous les téléphones : épinglage. Aucun ne montre qui a essayé d'entrer."
-published: false
+published: true
 ---
 
 <script>
