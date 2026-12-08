@@ -31,6 +31,24 @@
 			"src": "/images/blog/best-intruder-selfie-apps-android-header-1600.webp"
 		}
 	],
+	"/images/blog/crookcatcher-vs-lockwatch-header.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/crookcatcher-vs-lockwatch-header-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/crookcatcher-vs-lockwatch-header-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/crookcatcher-vs-lockwatch-header-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/crookcatcher-vs-lockwatch-header-1600.webp"
+		}
+	],
 	"/images/blog/failed-unlock-attempts-android-header-ar.png": [
 		{
 			"width": 480,

@@ -56,7 +56,7 @@ Pro adds video with sound, a photo from the back camera, Google Drive backup, an
 
 Lockwatch, by BlokeTech, takes a front camera photo after a wrong PIN, pattern or password and emails it with the GPS location. Its listing says the alert is cancelled if the correct code is entered within 10 seconds.
 
-The free version keeps a history of 5 alerts. Premium raises that to 50 and adds a 20-second video with sound, a back camera photo, and alerts when the SIM card is changed or the phone is switched on. It has 5M+ downloads.
+The free version keeps a history of 5 alerts. Premium raises that to 50 and adds a 20-second video with sound, a back camera photo, and alerts when the SIM card is changed or the phone is switched on. It has 5M+ downloads. For a closer look, see [Lockwatch vs CrookCatcher](/blog/crookcatcher-vs-lockwatch).
 
 ## 3. WTMP – Who Touched My Phone?
 
