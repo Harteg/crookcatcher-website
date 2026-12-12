@@ -14,7 +14,7 @@
     {
       "id": "help-pictures",
       "question": "CrookCatcher macht keine Fotos",
-      "answer": "<ul><li>Wenn du CrookCatcher testest, beachte, dass Android ein Passwort oder Muster nur dann als falsch erkennt, wenn es mindestens 4 Ziffern/Zeichen oder Mustertupfer hat.</li><li>Dein Handy beendet CrookCatcher möglicherweise im Hintergrund, um Akku zu sparen. Dann wird kein Foto aufgenommen. <a href=\"/de/help/keep-running\">Folge den Schritten für dein Handy</a>, um das zu verhindern. In der App findest du dieselben Schritte unter Hilfe.</li></ul>"
+      "answer": "<ul><li>Wenn du CrookCatcher testest, beachte, dass Android ein Passwort oder Muster nur dann als falsch erkennt, wenn es mindestens 4 Ziffern/Zeichen oder Mustertupfer hat.</li><li>Dein Handy beendet CrookCatcher möglicherweise im Hintergrund, um Akku zu sparen. Dann wird kein Foto aufgenommen. <a href=\"/de/help/keep-running\">Folge den Schritten für dein Handy</a>, um das zu verhindern. In der App öffnest du Hilfe und tippst auf „Fotofunktion funktioniert nicht?“, um dieselben Schritte zu sehen.</li></ul>"
     },
     {
       "id": "help-erase",
