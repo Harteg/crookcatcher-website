@@ -14,7 +14,7 @@
     {
       "id": "help-pictures",
       "question": "CrookCatcher tidak mengambil foto",
-      "answer": "<ul><li>Jika kamu sedang menguji CrookCatcher, perlu diketahui bahwa Android hanya menganggap sandi atau pola salah jika terdiri dari minimal 4 digit/karakter atau titik pola.</li><li>Produsen ponselmu mungkin menerapkan pembatasan optimalisasi baterai tambahan pada CrookCatcher yang mencegahnya berjalan di latar belakang. Untuk mengatasinya, ikuti petunjuk untuk perangkatmu di <a href=\"https://dontkillmyapp.com\">www.dontkillmyapp.com</a>.</li></ul>"
+      "answer": "<ul><li>Jika kamu sedang menguji CrookCatcher, perlu diketahui bahwa Android hanya menganggap sandi atau pola salah jika terdiri dari minimal 4 digit/karakter atau titik pola.</li><li>Ponselmu mungkin menutup CrookCatcher di latar belakang untuk menghemat baterai, sehingga foto tidak diambil. <a href=\"/id/help/keep-running\">Ikuti langkah untuk ponselmu</a> agar ini tidak terjadi. Di aplikasi, buka Bantuan lalu ketuk “Fungsi gambar tidak berfungsi?” untuk melihat langkah yang sama.</li></ul>"
     },
     {
       "id": "help-erase",

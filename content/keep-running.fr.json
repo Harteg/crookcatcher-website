@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Garder CrookCatcher actif : réglages de batterie de votre téléphone",
+    "description": "Si CrookCatcher ne prend plus de photos, votre téléphone le ferme sans doute pour économiser la batterie. Étapes pour Samsung, Xiaomi, Tecno, vivo, OPPO, Motorola, Huawei et Pixel.",
+    "canonical": "https://www.crookcatcher.app/fr/help/keep-running",
+    "ogImage": "https://www.crookcatcher.app/images/og-share.png"
+  },
+  "hero": {
+    "eyebrow": "Aide",
+    "title": "Garder CrookCatcher actif",
+    "lead": "Beaucoup de téléphones ferment les applications en arrière-plan pour économiser la batterie. Si cela arrive à CrookCatcher, aucune photo n'est prise. Trouvez votre téléphone ci-dessous et modifiez ces réglages une fois pour toutes."
+  },
+  "inApp": {
+    "title": "Le plus rapide : laissez l'appli vous guider",
+    "text": "Dans CrookCatcher, ouvrez {help} et appuyez sur « {item} ». L'appli affiche les étapes pour votre téléphone et ouvre chaque réglage pour vous.",
+    "version": "Il faut CrookCatcher 3.0.40 ou plus récent. Si vous ne le voyez pas, mettez l'appli à jour dans Google Play."
+  },
+  "appInfo": "La plupart des étapes se font dans les infos de l'appli CrookCatcher : appuyez de manière prolongée sur l'icône de CrookCatcher et touchez Infos sur l'appli (ⓘ), ou ouvrez Paramètres > Applications > CrookCatcher. Vous pouvez aussi taper le nom d'un réglage dans la recherche des Paramètres.",
+  "nav": "Choisissez votre téléphone",
+  "webSteps": {
+    "battery": "Dans les infos de l'appli CrookCatcher, ouvrez Batterie et choisissez cette option.",
+    "autostart": "Ouvrez Paramètres, recherchez « Démarrage automatique » et activez CrookCatcher."
+  },
+  "other": {
+    "title": "Google Pixel et autres téléphones",
+    "text": "Le Pixel et la plupart des autres téléphones n'ont besoin que du réglage de batterie ci-dessus. Pour les autres marques, consultez",
+    "linkText": "dontkillmyapp.com"
+  },
+  "still": {
+    "text": "Toujours pas de photos ?",
+    "linkText": "Consultez les autres réponses de l'aide ou écrivez-moi"
+  }
+}

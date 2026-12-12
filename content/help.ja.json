@@ -14,7 +14,7 @@
     {
       "id": "help-pictures",
       "question": "CrookCatcher が写真を撮影しない",
-      "answer": "<ul><li>CrookCatcher を試している場合、Android がパスワードやパターンを「間違い」と判定するのは、4桁（4文字）以上、またはパターンの点が4つ以上の場合だけです。</li><li>スマホのメーカーが独自の電池最適化で CrookCatcher のバックグラウンド動作を制限している可能性があります。解決するには、<a href=\"https://dontkillmyapp.com\">www.dontkillmyapp.com</a> にあるお使いの端末向けの手順に従ってください（英語）。</li></ul>"
+      "answer": "<ul><li>CrookCatcher を試している場合、Android がパスワードやパターンを「間違い」と判定するのは、4桁（4文字）以上、またはパターンの点が4つ以上の場合だけです。</li><li>バッテリーを節約するため、スマートフォンがバックグラウンドのCrookCatcherを終了させることがあります。その場合、写真は撮影されません。<a href=\"/ja/help/keep-running\">お使いのスマートフォン別の手順</a>で、これを防げます。アプリでは「ヘルプ」を開き、「写真機能が機能していませんか？」をタップすると同じ手順が表示されます。</li></ul>"
     },
     {
       "id": "help-erase",

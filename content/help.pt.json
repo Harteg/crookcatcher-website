@@ -14,7 +14,7 @@
     {
       "id": "help-pictures",
       "question": "O CrookCatcher não está tirando fotos",
-      "answer": "<ul><li>Se você estiver testando o CrookCatcher, saiba que o Android só considera uma senha ou um padrão como incorreto quando ele tem pelo menos 4 dígitos/caracteres ou pontos.</li><li>A fabricante do seu celular pode ter aplicado restrições extras de economia de bateria ao CrookCatcher, impedindo que ele funcione em segundo plano. Para resolver, siga as instruções para o seu aparelho em <a href=\"https://dontkillmyapp.com\">www.dontkillmyapp.com</a>.</li></ul>"
+      "answer": "<ul><li>Se você estiver testando o CrookCatcher, saiba que o Android só considera uma senha ou um padrão como incorreto quando ele tem pelo menos 4 dígitos/caracteres ou pontos.</li><li>Seu celular pode fechar o CrookCatcher em segundo plano para economizar bateria, e aí nenhuma foto é tirada. <a href=\"/pt/help/keep-running\">Siga os passos para o seu celular</a> para evitar isso. No app, abra Ajuda e toque em “A função de imagem não está funcionando?” para ver os mesmos passos.</li></ul>"
     },
     {
       "id": "help-erase",

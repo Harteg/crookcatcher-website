@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "أبقِ CrookCatcher قيد التشغيل: إعدادات البطارية لهاتفك",
+    "description": "إذا توقف CrookCatcher عن التقاط الصور، فمن المرجح أن هاتفك يغلقه لتوفير البطارية. خطوات لهواتف Samsung وXiaomi وTecno وvivo وOPPO وMotorola وHuawei وPixel.",
+    "canonical": "https://www.crookcatcher.app/ar/help/keep-running",
+    "ogImage": "https://www.crookcatcher.app/images/og-share.png"
+  },
+  "hero": {
+    "eyebrow": "مساعدة",
+    "title": "أبقِ CrookCatcher قيد التشغيل",
+    "lead": "تغلق هواتف كثيرة التطبيقات في الخلفية لتوفير البطارية. وإذا حدث ذلك لـ CrookCatcher فلن تُلتقط أي صورة. ابحث عن هاتفك أدناه وغيّر هذه الإعدادات مرة واحدة."
+  },
+  "inApp": {
+    "title": "الطريقة الأسرع: دع التطبيق يرشدك",
+    "text": "في CrookCatcher، افتح \"{help}\" واضغط على \"{item}\". يعرض التطبيق خطوات هاتفك ويفتح لك كل إعداد.",
+    "version": "يتطلب ذلك CrookCatcher بالإصدار 3.0.40 أو أحدث. إذا لم يظهر لك، فحدّث التطبيق من Google Play."
+  },
+  "appInfo": "تتم معظم الخطوات في \"معلومات التطبيق\" الخاصة بـ CrookCatcher: المس رمز CrookCatcher مع الاستمرار ثم اضغط على \"معلومات التطبيق\" (ⓘ)، أو افتح الإعدادات > التطبيقات > CrookCatcher. ويمكنك أيضًا كتابة اسم الإعداد في شريط البحث في الإعدادات.",
+  "nav": "اختر هاتفك",
+  "webSteps": {
+    "battery": "في \"معلومات التطبيق\" الخاصة بـ CrookCatcher، افتح \"البطارية\" واختر هذا الخيار.",
+    "autostart": "افتح الإعدادات، وابحث عن \"التشغيل التلقائي\"، ثم فعّل CrookCatcher."
+  },
+  "other": {
+    "title": "Google Pixel والهواتف الأخرى",
+    "text": "يحتاج Pixel ومعظم الهواتف الأخرى إلى إعداد البطارية أعلاه فقط. وللعلامات التجارية الأخرى، راجع",
+    "linkText": "dontkillmyapp.com"
+  },
+  "still": {
+    "text": "لا تزال الصور لا تُلتقط؟",
+    "linkText": "اطّلع على الإجابات الأخرى في صفحة المساعدة أو راسلني"
+  }
+}

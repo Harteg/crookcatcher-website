@@ -47,6 +47,10 @@ so Play Console shows installs per guide. The referrer value must stay URL-encod
 
 The homepage shows Pro prices for the visitor's country: `/api/price` reads Cloudflare's country header and looks it up in `src/lib/server/play-prices.json`. After every price change (once `prices.json` is re-fetched in `crookcatcher-tools/cc-play-prices`), run `npm run update-prices` and commit the result. Countries without a price get a "price depends on your country" line instead. In dev, add `?country=KE` to the homepage URL to preview a country.
 
+## Keep-running help page
+
+`/help/keep-running` shows the per-brand steps that stop phones from closing CrookCatcher in the background. The steps and their translations come from the app (`keeprunning/BrandGuides.kt` and the `keep_running_*` strings in crookcatcher-android): `npm run update-keep-running` regenerates `content/keep-running-steps.json`. Run it whenever the app's steps change (after the quarterly `bin/check-dontkillmyapp`) and commit the result. The page's own text is in `content/keep-running.<lang>.json`. Help answers and review replies link here instead of dontkillmyapp.com.
+
 ## Languages
 
 The site is in English (root URLs), Brazilian Portuguese (`/pt`), French (`/fr`), Spanish (`/es`), German (`/de`), Arabic (`/ar`, right to left), Indonesian (`/id`), Italian (`/it`) and Japanese (`/ja`). Settings live in `src/lib/i18n.ts`. A language's blog index (`/<lang>/blog`) is `noindex` and left out of the sitemap until it has a published guide.

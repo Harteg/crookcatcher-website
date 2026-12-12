@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Jaga CrookCatcher Tetap Berjalan: Pengaturan Baterai untuk Ponselmu",
+    "description": "Jika CrookCatcher berhenti mengambil foto, kemungkinan ponselmu menutupnya untuk menghemat baterai. Langkah untuk Samsung, Xiaomi, Tecno, vivo, OPPO, Motorola, Huawei, dan Pixel.",
+    "canonical": "https://www.crookcatcher.app/id/help/keep-running",
+    "ogImage": "https://www.crookcatcher.app/images/og-share.png"
+  },
+  "hero": {
+    "eyebrow": "Bantuan",
+    "title": "Jaga CrookCatcher tetap berjalan",
+    "lead": "Banyak ponsel menutup aplikasi di latar belakang untuk menghemat baterai. Jika ini terjadi pada CrookCatcher, foto tidak diambil. Cari ponselmu di bawah dan ubah pengaturan ini sekali saja."
+  },
+  "inApp": {
+    "title": "Paling cepat: biarkan aplikasi yang memandu",
+    "text": "Di CrookCatcher, buka {help} lalu ketuk “{item}”. Aplikasi menampilkan langkah untuk ponselmu dan membuka setiap pengaturan untukmu.",
+    "version": "Ini memerlukan CrookCatcher 3.0.40 atau yang lebih baru. Jika tidak muncul, perbarui aplikasi di Google Play."
+  },
+  "appInfo": "Sebagian besar langkah ada di info aplikasi CrookCatcher: sentuh lama ikon CrookCatcher lalu ketuk Info aplikasi (ⓘ), atau buka Setelan (Pengaturan) > Aplikasi > CrookCatcher. Kamu juga bisa mengetik nama pengaturan di kolom penelusuran Setelan.",
+  "nav": "Pilih ponselmu",
+  "webSteps": {
+    "battery": "Di info aplikasi CrookCatcher, buka Baterai lalu pilih opsi ini.",
+    "autostart": "Buka Setelan (Pengaturan), cari “Mulai otomatis”, lalu aktifkan CrookCatcher."
+  },
+  "other": {
+    "title": "Google Pixel dan ponsel lain",
+    "text": "Pixel dan sebagian besar ponsel lain hanya memerlukan pengaturan baterai di atas. Untuk merek lain, lihat",
+    "linkText": "dontkillmyapp.com"
+  },
+  "still": {
+    "text": "Masih tidak ada foto?",
+    "linkText": "Lihat jawaban lain di Bantuan atau kirimi saya email"
+  }
+}

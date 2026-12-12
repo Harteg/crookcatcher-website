@@ -14,7 +14,7 @@
     {
       "id": "help-pictures",
       "question": "CrookCatcher is not taking pictures",
-      "answer": "<ul><li>If you are testing CrookCatcher, note that Android only detects a password or pattern as incorrect if it has at least 4 digits/characters or pattern dots.</li><li>Your phone manufacturer might have imposed further battery optimizing restrictions on CrookCatcher, preventing it from working in the background. To solve the issue please follow instructions for your device on <a href=\"https://dontkillmyapp.com\">www.dontkillmyapp.com</a>.</li></ul>"
+      "answer": "<ul><li>If you are testing CrookCatcher, note that Android only detects a password or pattern as incorrect if it has at least 4 digits/characters or pattern dots.</li><li>Your phone may close CrookCatcher in the background to save battery, so no photo is taken. <a href=\"/help/keep-running\">Follow the steps for your phone</a> to stop this. In the app, open Help and tap “Picture function not working?” to get the same steps.</li></ul>"
     },
     {
       "id": "help-erase",

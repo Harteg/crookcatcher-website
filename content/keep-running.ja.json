@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "CrookCatcherを動作させ続ける: スマートフォン別のバッテリー設定",
+    "description": "CrookCatcherが写真を撮らなくなった場合、スマートフォンがバッテリー節約のためにアプリを終了させている可能性があります。Samsung、Xiaomi、Tecno、vivo、OPPO、Motorola、Huawei、Pixelの手順です。",
+    "canonical": "https://www.crookcatcher.app/ja/help/keep-running",
+    "ogImage": "https://www.crookcatcher.app/images/og-share.png"
+  },
+  "hero": {
+    "eyebrow": "ヘルプ",
+    "title": "CrookCatcherを動作させ続ける",
+    "lead": "多くのスマートフォンは、バッテリーを節約するためにバックグラウンドのアプリを終了させます。CrookCatcherが終了すると、写真は撮影されません。下からお使いのスマートフォンを選び、これらの設定を一度変更してください。"
+  },
+  "inApp": {
+    "title": "いちばん簡単な方法: アプリの案内に従う",
+    "text": "CrookCatcherで「{help}」を開き、「{item}」をタップします。お使いのスマートフォン用の手順が表示され、各設定画面をアプリが開きます。",
+    "version": "CrookCatcher 3.0.40以降が必要です。表示されない場合は、Google Playでアプリを更新してください。"
+  },
+  "appInfo": "ほとんどの手順はCrookCatcherのアプリ情報で行います。CrookCatcherのアイコンを長押しして「アプリ情報」(ⓘ)をタップするか、「設定」>「アプリ」>「CrookCatcher」を開きます。「設定」の検索バーに設定名を入力して探すこともできます。",
+  "nav": "お使いのスマートフォンを選択",
+  "webSteps": {
+    "battery": "CrookCatcherのアプリ情報で「バッテリー」を開き、この項目を選択します。",
+    "autostart": "「設定」を開いて「自動起動」を検索し、CrookCatcherをオンにします。"
+  },
+  "other": {
+    "title": "Google Pixelとその他のスマートフォン",
+    "text": "Pixelやその他のほとんどのスマートフォンでは、上記のバッテリー設定だけで十分です。その他のメーカーについては、こちらをご覧ください:",
+    "linkText": "dontkillmyapp.com"
+  },
+  "still": {
+    "text": "それでも写真が撮影されない場合",
+    "linkText": "ヘルプのほかの回答を見るか、メールでお問い合わせください"
+  }
+}

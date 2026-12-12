@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "CrookCatcher am Laufen halten: Akku-Einstellungen für dein Handy",
+    "description": "Wenn CrookCatcher keine Fotos mehr aufnimmt, beendet dein Handy die App wahrscheinlich, um Akku zu sparen. Schritte für Samsung, Xiaomi, Tecno, vivo, OPPO, Motorola, Huawei und Pixel.",
+    "canonical": "https://www.crookcatcher.app/de/help/keep-running",
+    "ogImage": "https://www.crookcatcher.app/images/og-share.png"
+  },
+  "hero": {
+    "eyebrow": "Hilfe",
+    "title": "CrookCatcher am Laufen halten",
+    "lead": "Viele Handys beenden Apps im Hintergrund, um Akku zu sparen. Passiert das mit CrookCatcher, wird kein Foto aufgenommen. Such unten dein Handy und ändere diese Einstellungen einmal."
+  },
+  "inApp": {
+    "title": "Am schnellsten: Lass dir die Schritte in der App zeigen",
+    "text": "Öffne in CrookCatcher {help} und tippe auf „{item}“. Die App zeigt die Schritte für dein Handy und öffnet jede Einstellung für dich.",
+    "version": "Dafür brauchst du CrookCatcher 3.0.40 oder neuer. Falls du es nicht siehst, aktualisiere die App bei Google Play."
+  },
+  "appInfo": "Die meisten Schritte findest du in den App-Infos von CrookCatcher: Halte das CrookCatcher-Symbol gedrückt und tippe auf App-Info (ⓘ), oder öffne Einstellungen > Apps > CrookCatcher. Du kannst den Namen einer Einstellung auch in die Suche der Einstellungen eingeben.",
+  "nav": "Wähle dein Handy",
+  "webSteps": {
+    "battery": "Öffne in den App-Infos von CrookCatcher „Akku“ und wähle diese Option.",
+    "autostart": "Öffne die Einstellungen, suche nach „Autostart“ und aktiviere CrookCatcher."
+  },
+  "other": {
+    "title": "Google Pixel und andere Handys",
+    "text": "Pixel und die meisten anderen Handys brauchen nur die Akku-Einstellung oben. Für andere Marken siehe",
+    "linkText": "dontkillmyapp.com"
+  },
+  "still": {
+    "text": "Immer noch keine Fotos?",
+    "linkText": "Sieh dir die anderen Antworten in der Hilfe an oder schreib mir"
+  }
+}

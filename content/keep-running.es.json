@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Mantén CrookCatcher en funcionamiento: ajustes de batería de tu teléfono",
+    "description": "Si CrookCatcher dejó de tomar fotos, es probable que tu teléfono lo cierre para ahorrar batería. Pasos para Samsung, Xiaomi, Tecno, vivo, OPPO, Motorola, Huawei y Pixel.",
+    "canonical": "https://www.crookcatcher.app/es/help/keep-running",
+    "ogImage": "https://www.crookcatcher.app/images/og-share.png"
+  },
+  "hero": {
+    "eyebrow": "Ayuda",
+    "title": "Mantén CrookCatcher en funcionamiento",
+    "lead": "Muchos teléfonos cierran apps en segundo plano para ahorrar batería. Si le pasa a CrookCatcher, no se toma ninguna foto. Busca tu teléfono abajo y cambia estos ajustes una vez."
+  },
+  "inApp": {
+    "title": "Lo más rápido: deja que la app te guíe",
+    "text": "En CrookCatcher, abre {help} y toca «{item}». La app muestra los pasos para tu teléfono y abre cada ajuste por ti.",
+    "version": "Necesitas CrookCatcher 3.0.40 o una versión más reciente. Si no lo ves, actualiza la app en Google Play."
+  },
+  "appInfo": "La mayoría de los pasos están en la información de la app de CrookCatcher: mantén presionado el ícono de CrookCatcher y toca Información de la app (ⓘ), o abre Configuración (Ajustes) > Aplicaciones > CrookCatcher. También puedes escribir el nombre de un ajuste en el buscador de Configuración.",
+  "nav": "Elige tu teléfono",
+  "webSteps": {
+    "battery": "En la información de la app de CrookCatcher, abre Batería y selecciona esta opción.",
+    "autostart": "Abre Configuración (Ajustes), busca «Inicio automático» y activa CrookCatcher."
+  },
+  "other": {
+    "title": "Google Pixel y otros teléfonos",
+    "text": "El Pixel y la mayoría de los demás teléfonos solo necesitan el ajuste de batería de arriba. Para otras marcas, consulta",
+    "linkText": "dontkillmyapp.com"
+  },
+  "still": {
+    "text": "¿Sigues sin fotos?",
+    "linkText": "Mira las demás respuestas de Ayuda o escríbeme"
+  }
+}

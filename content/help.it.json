@@ -14,7 +14,7 @@
     {
       "id": "help-pictures",
       "question": "CrookCatcher non scatta foto",
-      "answer": "<ul><li>Se stai provando CrookCatcher, tieni presente che Android considera sbagliati una password o una sequenza solo se hanno almeno 4 cifre/caratteri o 4 punti.</li><li>Il produttore del tuo telefono potrebbe aver imposto a CrookCatcher altre restrizioni di risparmio energetico che le impediscono di funzionare in background. Per risolvere, segui le istruzioni per il tuo dispositivo su <a href=\"https://dontkillmyapp.com\">www.dontkillmyapp.com</a>.</li></ul>"
+      "answer": "<ul><li>Se stai provando CrookCatcher, tieni presente che Android considera sbagliati una password o una sequenza solo se hanno almeno 4 cifre/caratteri o 4 punti.</li><li>Il telefono può chiudere CrookCatcher in background per risparmiare batteria, e in tal caso non viene scattata nessuna foto. <a href=\"/it/help/keep-running\">Segui i passaggi per il tuo telefono</a> per evitarlo. Nell'app, apri Aiuto e tocca “La funzione immagine non funziona?” per vedere gli stessi passaggi.</li></ul>"
     },
     {
       "id": "help-erase",

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Keep CrookCatcher Running: Battery Settings for Your Phone",
+    "description": "If CrookCatcher stops taking photos, your phone is probably closing it to save battery. Steps for Samsung, Xiaomi, Tecno, vivo, OPPO, Motorola, Huawei and Pixel.",
+    "canonical": "https://www.crookcatcher.app/help/keep-running",
+    "ogImage": "https://www.crookcatcher.app/images/og-share.png"
+  },
+  "hero": {
+    "eyebrow": "Help",
+    "title": "Keep CrookCatcher running",
+    "lead": "Many phones close apps in the background to save battery. When that happens to CrookCatcher, no photo is taken. Find your phone below and change these settings once."
+  },
+  "inApp": {
+    "title": "Quickest: let the app show you",
+    "text": "In CrookCatcher, open {help} and tap “{item}”. The app shows the steps for your phone and opens each setting for you.",
+    "version": "This needs CrookCatcher 3.0.40 or newer. If you don't see it, update the app in Google Play."
+  },
+  "appInfo": "Most steps happen in CrookCatcher's app info: touch and hold the CrookCatcher icon and tap App info (ⓘ), or open Settings > Apps > CrookCatcher. You can also type a setting's name into the search bar in Settings.",
+  "nav": "Choose your phone",
+  "webSteps": {
+    "battery": "In CrookCatcher's app info, open Battery and select this option.",
+    "autostart": "Open Settings, search for Autostart and switch CrookCatcher on."
+  },
+  "other": {
+    "title": "Google Pixel and other phones",
+    "text": "Pixel and most other phones only need the battery setting above. For other brands, see",
+    "linkText": "dontkillmyapp.com"
+  },
+  "still": {
+    "text": "Still no photos?",
+    "linkText": "See the other answers in Help or email me"
+  }
+}
