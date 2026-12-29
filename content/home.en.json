@@ -26,7 +26,6 @@
       "fakeHint": "Looks unlocked, but it's a fake home screen.",
       "tapHint": "It can take another photo when they tap an app.",
       "messageHint": "This is what the person holding your phone sees.",
-      "alarmHint": "The alarm plays until the phone is unlocked.",
       "moreTitle": "See what else it can do",
       "free": "Free",
       "pro": "Pro",
@@ -34,14 +33,20 @@
       "fakeText": "They think they got in",
       "messageTitle": "Show message",
       "messageText": "Your own text, on your picture or theirs",
-      "alarmTitle": "Alarm",
-      "alarmText": "Plays a sound",
       "photoTaken": "Photo taken",
       "anotherPhoto": "Another photo taken",
       "frontCamera": "front camera",
       "toYou": "to you",
-      "alarmFull": "Alarm at full volume",
-      "message": "Give me back my phone!"
+      "message": "Give me back my phone!",
+      "moreInPro": "also includes",
+      "more": [
+        "Video with sound",
+        "Break-in detection",
+        "Back camera",
+        "Google Drive backup",
+        "Alarm",
+        "No ads"
+      ]
     }
   },
   "timeline": {

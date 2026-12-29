@@ -26,7 +26,6 @@
       "fakeHint": "Sieht entsperrt aus, ist aber ein falscher Startbildschirm.",
       "tapHint": "Beim Tippen auf eine App kann ein weiteres Foto entstehen.",
       "messageHint": "Das sieht die Person, die dein Handy in der Hand hat.",
-      "alarmHint": "Der Alarm läuft, bis das Handy entsperrt wird.",
       "moreTitle": "Was die App noch kann",
       "free": "Gratis",
       "pro": "Pro",
@@ -34,14 +33,20 @@
       "fakeText": "Sieht aus wie entsperrt",
       "messageTitle": "Nachricht anzeigen",
       "messageText": "Dein Text, auf deinem Bild oder ihrem Foto",
-      "alarmTitle": "Alarm",
-      "alarmText": "Spielt einen Ton ab",
       "photoTaken": "Foto aufgenommen",
       "anotherPhoto": "Noch ein Foto",
       "frontCamera": "Frontkamera",
       "toYou": "an dich",
-      "alarmFull": "Alarm in voller Lautstärke",
-      "message": "Gib mir mein Handy zurück!"
+      "message": "Gib mir mein Handy zurück!",
+      "moreInPro": "enthält außerdem",
+      "more": [
+        "Video mit Ton",
+        "Einbruchserkennung",
+        "Rückkamera",
+        "Google-Drive-Sicherung",
+        "Alarm",
+        "Keine Werbung"
+      ]
     }
   },
   "timeline": {

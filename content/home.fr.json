@@ -26,7 +26,6 @@
       "fakeHint": "Il semble déverrouillé, mais c'est un écran d'accueil factice.",
       "tapHint": "Une nouvelle photo peut être prise à chaque appli touchée.",
       "messageHint": "Voici ce que voit la personne qui tient votre téléphone.",
-      "alarmHint": "L'alarme sonne jusqu'au déverrouillage du téléphone.",
       "moreTitle": "Voyez ce qu'il fait d'autre",
       "free": "Gratuit",
       "pro": "Pro",
@@ -34,14 +33,20 @@
       "fakeText": "La personne croit être entrée",
       "messageTitle": "Afficher le message",
       "messageText": "Votre texte, sur votre image ou sa photo",
-      "alarmTitle": "Alarme",
-      "alarmText": "Joue un son",
       "photoTaken": "Photo prise",
       "anotherPhoto": "Nouvelle photo prise",
       "frontCamera": "caméra avant",
       "toYou": "à vous",
-      "alarmFull": "Alarme à plein volume",
-      "message": "Rends‑moi mon téléphone !"
+      "message": "Rends‑moi mon téléphone !",
+      "moreInPro": "comprend aussi",
+      "more": [
+        "Vidéo avec le son",
+        "Détection d'intrusion",
+        "Caméra arrière",
+        "Sauvegarde Google Drive",
+        "Alarme",
+        "Sans publicité"
+      ]
     }
   },
   "timeline": {

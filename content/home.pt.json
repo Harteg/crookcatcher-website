@@ -26,7 +26,6 @@
       "fakeHint": "Parece desbloqueado, mas é uma tela inicial falsa.",
       "tapHint": "Pode tirar mais uma foto quando a pessoa toca em um app.",
       "messageHint": "É isto que a pessoa com o seu celular vê.",
-      "alarmHint": "O alarme toca até o celular ser desbloqueado.",
       "moreTitle": "Veja o que mais ele faz",
       "free": "Grátis",
       "pro": "Pro",
@@ -34,14 +33,20 @@
       "fakeText": "A pessoa acha que entrou",
       "messageTitle": "Mostrar uma mensagem",
       "messageText": "Seu texto, com sua imagem ou a foto da pessoa",
-      "alarmTitle": "Alarme",
-      "alarmText": "Toca um som",
       "photoTaken": "Foto tirada",
       "anotherPhoto": "Mais uma foto tirada",
       "frontCamera": "câmera frontal",
       "toYou": "para você",
-      "alarmFull": "Alarme no volume máximo",
-      "message": "Devolva meu telefone!"
+      "message": "Devolva meu telefone!",
+      "moreInPro": "também inclui",
+      "more": [
+        "Vídeo com som",
+        "Detecção de invasão",
+        "Câmera traseira",
+        "Backup no Google Drive",
+        "Alarme",
+        "Sem anúncios"
+      ]
     }
   },
   "timeline": {

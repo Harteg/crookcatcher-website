@@ -26,7 +26,6 @@
       "fakeHint": "Sembra sbloccato, ma è una schermata iniziale falsa.",
       "tapHint": "Può scattare un'altra foto quando viene toccata un'app.",
       "messageHint": "Ecco cosa vede chi ha in mano il tuo telefono.",
-      "alarmHint": "L'allarme suona finché il telefono non viene sbloccato.",
       "moreTitle": "Scopri cos'altro può fare",
       "free": "Gratis",
       "pro": "Pro",
@@ -34,14 +33,20 @@
       "fakeText": "Crede di essere entrato",
       "messageTitle": "Mostra un messaggio",
       "messageText": "Il tuo testo, sulla tua immagine o sulla sua foto",
-      "alarmTitle": "Allarme",
-      "alarmText": "Riproduce un suono",
       "photoTaken": "Foto scattata",
       "anotherPhoto": "Altra foto scattata",
       "frontCamera": "fotocamera anteriore",
       "toYou": "a te",
-      "alarmFull": "Allarme al massimo volume",
-      "message": "Ridammi il mio telefono!"
+      "message": "Ridammi il mio telefono!",
+      "moreInPro": "include anche",
+      "more": [
+        "Video con audio",
+        "Rilevamento effrazione",
+        "Fotocamera posteriore",
+        "Backup su Google Drive",
+        "Allarme",
+        "Senza pubblicità"
+      ]
     }
   },
   "timeline": {

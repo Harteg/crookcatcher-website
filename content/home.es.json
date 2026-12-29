@@ -26,7 +26,6 @@
       "fakeHint": "Parece desbloqueado, pero es una pantalla de inicio falsa.",
       "tapHint": "Puede tomar otra foto cuando toca una app.",
       "messageHint": "Esto es lo que ve quien tiene tu teléfono.",
-      "alarmHint": "La alarma suena hasta que se desbloquea el teléfono.",
       "moreTitle": "Mira qué más puede hacer",
       "free": "Gratis",
       "pro": "Pro",
@@ -34,14 +33,20 @@
       "fakeText": "Cree que logró entrar",
       "messageTitle": "Mostrar un mensaje",
       "messageText": "Tu texto, con tu imagen o su foto",
-      "alarmTitle": "Alarma",
-      "alarmText": "Reproduce un sonido",
       "photoTaken": "Foto tomada",
       "anotherPhoto": "Otra foto tomada",
       "frontCamera": "cámara frontal",
       "toYou": "para ti",
-      "alarmFull": "Alarma a todo volumen",
-      "message": "¡Devuélveme mi teléfono!"
+      "message": "¡Devuélveme mi teléfono!",
+      "moreInPro": "también incluye",
+      "more": [
+        "Video con sonido",
+        "Detección de intrusión",
+        "Cámara trasera",
+        "Copia en Google Drive",
+        "Alarma",
+        "Sin anuncios"
+      ]
     }
   },
   "timeline": {

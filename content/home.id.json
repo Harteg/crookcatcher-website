@@ -26,7 +26,6 @@
       "fakeHint": "Terlihat terbuka, padahal ini layar beranda palsu.",
       "tapHint": "Bisa mengambil foto lagi saat aplikasi diketuk.",
       "messageHint": "Inilah yang dilihat orang yang memegang ponselmu.",
-      "alarmHint": "Alarm berbunyi sampai ponsel dibuka.",
       "moreTitle": "Lihat kemampuan lainnya",
       "free": "Gratis",
       "pro": "Pro",
@@ -34,14 +33,20 @@
       "fakeText": "Mereka mengira berhasil masuk",
       "messageTitle": "Tampilkan pesan",
       "messageText": "Teksmu, dengan gambarmu atau foto mereka",
-      "alarmTitle": "Alarm",
-      "alarmText": "Membunyikan suara",
       "photoTaken": "Foto diambil",
       "anotherPhoto": "Foto lain diambil",
       "frontCamera": "kamera depan",
       "toYou": "kepadamu",
-      "alarmFull": "Alarm dengan volume penuh",
-      "message": "Kembalikan ponselku!"
+      "message": "Kembalikan ponselku!",
+      "moreInPro": "juga mencakup",
+      "more": [
+        "Video dengan suara",
+        "Deteksi pembobolan",
+        "Kamera belakang",
+        "Cadangan Google Drive",
+        "Alarm",
+        "Tanpa iklan"
+      ]
     }
   },
   "timeline": {

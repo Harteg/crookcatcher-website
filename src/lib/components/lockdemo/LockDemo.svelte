@@ -31,7 +31,6 @@
   ];
   const TAPS = [2, 10]; // the apps that get tapped
   const PHOTOS = ['/images/demo-intruder-1.webp', '/images/demo-intruder-2.webp'];
-  const WAVE = [16, 36, 60, 28, 76, 48, 92, 64, 100, 56, 88, 44, 72, 32, 56, 24];
 
   type Step = 'lock' | 'wrong' | 'photo' | 'fake' | 'tap' | 'message' | 'mail';
 
@@ -48,7 +47,6 @@
 
   let fakeHome = false;
   let showMessage = false;
-  let alarm = false;
 
   let step: Step = 'lock';
   let round = 1;
@@ -70,14 +68,14 @@
   $: caption = {
     lock: t.lock,
     wrong: t.photo,
-    photo: alarm ? t.alarmHint : t.photo,
+    photo: t.photo,
     fake: t.fakeHint,
     tap: t.tapHint,
     message: t.messageHint,
     mail: t.mail
   }[step];
   // No FREE once a Pro feature is on: its photos and emails are part of Pro
-  $: badge = ['fake', 'tap', 'message'].includes(step) || (step === 'photo' && alarm) ? 'pro' : reacting && !(fakeHome || showMessage || alarm) ? 'free' : '';
+  $: badge = ['fake', 'tap', 'message'].includes(step) ? 'pro' : reacting && !(fakeHome || showMessage) ? 'free' : '';
 
   // --- The animation ---
   let timers: ReturnType<typeof setTimeout>[] = [];
@@ -90,7 +88,6 @@
   function show(next: Step) {
     timers.forEach(clearTimeout);
     timers = [];
-    if (next === 'lock' || next === 'mail') stopSiren();
     step = next;
     pressed = '';
     tapped = -1;
@@ -103,10 +100,7 @@
         later(() => (pressed = ''), 880 + i * 330);
       });
     }
-    if (next === 'wrong') {
-      shoot();
-      if (alarm) startSiren();
-    }
+    if (next === 'wrong') shoot();
     if (next === 'tap') {
       TAPS.forEach((app, i) => {
         later(() => ((tapped = app), taps++, shoot()), 250 + i * 1300);
@@ -126,7 +120,6 @@
     round = 1;
     if (still) {
       timers.forEach(clearTimeout);
-      stopSiren();
       step = from === 'lock' ? 'mail' : from;
     } else show(from);
   }
@@ -140,47 +133,18 @@
     shootTimer = setTimeout(() => (shooting = false), step === 'tap' ? 900 : 1300);
   }
 
-  // --- Alarm: a quiet two-tone siren, made in the browser so there is no sound file to load ---
-  let audio: AudioContext | null = null;
-  let mayPlaySound = false; // only once, right after the visitor switched the alarm on
-
-  function startSiren() {
-    if (!mayPlaySound) return;
-    mayPlaySound = false;
-    try {
-      audio = new AudioContext();
-      const osc = audio.createOscillator();
-      const gain = audio.createGain();
-      osc.type = 'square';
-      gain.gain.value = 0.06;
-      for (let i = 0; i < 8; i++) osc.frequency.setValueAtTime(i % 2 ? 660 : 880, audio.currentTime + i * 0.45);
-      osc.connect(gain).connect(audio.destination);
-      osc.start();
-    } catch {
-      // No sound available: the pulsing edge still shows the alarm.
-    }
-  }
-
-  function stopSiren() {
-    audio?.close();
-    audio = null;
-  }
-
   // --- The switches ---
-  function switched(name: 'fake_home' | 'message' | 'alarm', on: boolean) {
+  function switched(name: 'fake_home' | 'message', on: boolean) {
     // The app doesn't allow both at once either (config_message_conflict_message).
     if (on && name === 'fake_home') showMessage = false;
     if (on && name === 'message') fakeHome = false;
     if (on) trackEvent('lock_demo', name);
-    mayPlaySound = on && name === 'alarm';
-    restart(still && on ? ({ fake_home: 'fake', message: 'message', alarm: 'photo' } as const)[name] : 'lock');
+    restart(still && on ? (name === 'fake_home' ? 'fake' : 'message') : 'lock');
     // On phones the switches are below the phone: bring it back into view
     if (phoneEl.getBoundingClientRect().top < 64) {
       demoEl.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
     }
   }
-
-  const onHide = () => document.hidden && stopSiren();
 
   onMount(() => {
     still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -212,11 +176,8 @@
   onDestroy(() => {
     timers.forEach(clearTimeout);
     clearTimeout(shootTimer);
-    stopSiren();
   });
 </script>
-
-<svelte:document on:visibilitychange={onHide} />
 
 <div class="demo" bind:this={demoEl}>
   <div>
@@ -264,15 +225,6 @@
       </div>
 
       <div class="cards">
-        {#if alarm && step !== 'lock' && step !== 'mail'}
-          <div class="card alarm" in:fly={{ y: 20, duration: 250 }}>
-            <span class="material-icons">volume_up</span>
-            <b>{t.alarmFull}</b>
-            <span class="wave" dir="ltr">
-              {#each WAVE as h, i}<i style="height:{h}%;animation-delay:{(i % 5) * -0.17}s"></i>{/each}
-            </span>
-          </div>
-        {/if}
         {#if reacting && step !== 'mail'}
           <div class="card shot" in:fly={{ y: 30, duration: 350, delay: 700 }}>
             {#key taps}
@@ -316,12 +268,14 @@
         <span class="text"><b>{t.messageTitle}</b><small><i class="badge pro">{t.pro}</i>{t.messageText}</small></span>
         <input type="checkbox" role="switch" bind:checked={showMessage} on:change={() => switched('message', showMessage)} />
       </label>
-      <label class="row">
-        <span class="tile material-icons">volume_up</span>
-        <span class="text"><b>{t.alarmTitle}</b><small><i class="badge pro">{t.pro}</i>{t.alarmText}</small></span>
-        <input type="checkbox" role="switch" bind:checked={alarm} on:change={() => switched('alarm', alarm)} />
-      </label>
     </div>
+
+    <p class="more-title"><b class="badge pro">{t.pro}</b>{t.moreInPro}</p>
+    <ul class="more">
+      {#each t.more as feature}
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6" /></svg>{feature}</li>
+      {/each}
+    </ul>
   </div>
 </div>
 
@@ -632,36 +586,6 @@
     object-fit: cover;
   }
 
-  .alarm {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 14px;
-  }
-
-  .alarm .material-icons {
-    color: var(--salmon);
-  }
-
-  .wave {
-    display: flex;
-    flex: 1;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 3px;
-    height: 30px;
-    min-width: 60px;
-    overflow: hidden;
-  }
-
-  .wave i {
-    flex: none;
-    width: 4px;
-    border-radius: 2px;
-    background: var(--salmon);
-    animation: wave 0.42s ease-in-out infinite alternate;
-  }
-
   .shot {
     display: flex;
     align-items: center;
@@ -682,7 +606,8 @@
     font-size: 1.125rem;
   }
 
-  .shot b svg {
+  .shot b svg,
+  .more svg {
     flex: none;
     width: 18px;
     fill: none;
@@ -829,6 +754,31 @@
     background: #0e1310;
   }
 
+  .more-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    font-weight: 700;
+  }
+
+  .more {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 14px;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9375rem;
+    line-height: 1.3;
+    color: #c9cfca;
+  }
+
+  .more li {
+    display: flex;
+    gap: 8px;
+  }
+
   /* ---- Wide screens: phone and switches next to each other ---- */
   @media (min-width: 1200px) {
     .demo {
@@ -877,12 +827,6 @@
     }
   }
 
-  @keyframes wave {
-    to {
-      transform: scaleY(0.35);
-    }
-  }
-
   @keyframes photo {
     from {
       opacity: 0;
@@ -907,7 +851,6 @@
     .home,
     .message,
     .message img,
-    .wave i,
     .camera.shooting circle {
       animation: none;
     }
