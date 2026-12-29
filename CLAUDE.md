@@ -74,7 +74,7 @@ The site is in English (root URLs), Brazilian Portuguese (`/pt`), French (`/fr`)
 ## Images
 
 - Follow `docs/guide-images.md`. Graphics with text or info (headline headers, checklists, alert mockups) are built by Claude Code as HTML and rendered to PNG with headless Chrome. Images without any text come from ChatGPT using the prompt in that doc.
-- Headers are 1600×840 (`static/images/blog/<slug>-header.png`); in-article checklists 1080×1350.
+- Headers are 1600×840 (`static/images/blog/<slug>-header.png`), drawn by `scripts/guide-headers` in one shared style (see "Guide headers" in the doc); in-article checklists 1080×1350.
 - When the guide is published, run `npm run optimize-images` (needs `cwebp`, installed with `brew install webp`). It only processes published guides. It creates the WebP versions the site serves and updates `src/lib/responsive-images.json`; without it the image still works, but loads slower.
 - No real intruder faces in images; use the owner's own photo or pixelate/blur faces.
 - Google Play badges: `static/images/play_badges/<lang>_badge_web_generic.png`, one per language (the official badge from `https://play.google.com/intl/en_us/badges/static/images/badges/<code>_badge_web_generic.png`, e.g. `es-419`, `pt-br`). Trim the padding and resize to 565 px wide, reduce to a small PNG8 (`magick in.png -trim +repage -resize 565x -colors 48 -dither None -strip PNG8:out.png`), and add the language to `BADGES` in `PlayStoreButton.svelte`. Languages without a badge fall back to English.

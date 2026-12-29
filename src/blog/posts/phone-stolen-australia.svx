@@ -5,7 +5,7 @@ dateUpdated: '2026-09-28'
 datePublished: '2026-09-28'
 description: "Had your Android phone stolen in Australia? Lock it remotely, get it blocked on all Australian networks for free, protect your bank accounts and report it to police on 131 444. Here's what to do, step by step."
 image: '/images/blog/phone-stolen-australia-header.png'
-imageAlt: 'Android phone stolen in Australia? What to do in the first 10 minutes: get to safety, lock it remotely, call your provider, call your bank, report it to the police'
+imageAlt: 'Phone stolen in Australia? The first 10 minutes: get to safety, lock it remotely, call your provider, call your bank. Police: 131 444, or 000 in an emergency.'
 published: true
 ---
 

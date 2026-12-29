@@ -5,7 +5,7 @@ dateUpdated: '2026-11-19'
 datePublished: '2026-11-19'
 description: "Android has no fake home screen, but Private space, Samsung's Secure Folder, guest mode and app pinning can hide what's on your phone. Here's how each works, and how to show a decoy home screen after a wrong PIN that photographs whoever taps it."
 image: '/images/blog/fake-home-screen-android-header.png'
-imageAlt: 'A fake home screen for thieves: after a wrong PIN they think they are in. They are not. Every tap takes another photo.'
+imageAlt: 'Set up a fake home screen. A phone shows a home screen with app icons. A card says nothing here opens, and a tap can take a photo.'
 published: true
 ---
 

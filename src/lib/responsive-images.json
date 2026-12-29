@@ -121,6 +121,24 @@
 			"src": "/images/blog/best-intruder-selfie-apps-android-header-1600.webp"
 		}
 	],
+	"/images/blog/block-power-menu-header.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/block-power-menu-header-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/block-power-menu-header-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/block-power-menu-header-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/block-power-menu-header-1600.webp"
+		}
+	],
 	"/images/blog/crookcatcher-vs-lockwatch-header.png": [
 		{
 			"width": 480,
@@ -1165,6 +1183,24 @@
 			"src": "/images/blog/samsung-who-tried-to-unlock-header-1600.webp"
 		}
 	],
+	"/images/blog/see-who-tried-to-unlock-your-phone-header.png": [
+		{
+			"width": 480,
+			"src": "/images/blog/see-who-tried-to-unlock-your-phone-header-480.webp"
+		},
+		{
+			"width": 800,
+			"src": "/images/blog/see-who-tried-to-unlock-your-phone-header-800.webp"
+		},
+		{
+			"width": 1200,
+			"src": "/images/blog/see-who-tried-to-unlock-your-phone-header-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/see-who-tried-to-unlock-your-phone-header-1600.webp"
+		}
+	],
 	"/images/blog/signs-someone-went-through-your-phone-header.png": [
 		{
 			"width": 480,
@@ -1345,18 +1381,22 @@
 			"src": "/images/blog/theft_settings_header-pt-1600.webp"
 		}
 	],
-	"/images/blog/theft_settings_header.jpeg": [
+	"/images/blog/top_five_settings-header.png": [
 		{
 			"width": 480,
-			"src": "/images/blog/theft_settings_header-480.webp"
+			"src": "/images/blog/top_five_settings-header-480.webp"
 		},
 		{
 			"width": 800,
-			"src": "/images/blog/theft_settings_header-800.webp"
+			"src": "/images/blog/top_five_settings-header-800.webp"
 		},
 		{
-			"width": 1199,
-			"src": "/images/blog/theft_settings_header-1199.webp"
+			"width": 1200,
+			"src": "/images/blog/top_five_settings-header-1200.webp"
+		},
+		{
+			"width": 1600,
+			"src": "/images/blog/top_five_settings-header-1600.webp"
 		}
 	],
 	"/images/blog/who-touched-my-phone-header-ar.png": [
@@ -1663,20 +1703,6 @@
 		{
 			"width": 1600,
 			"src": "/images/blog/who-tried-to-unlock-header-pt-1600.webp"
-		}
-	],
-	"/images/blog/who-tried-to-unlock-header.png": [
-		{
-			"width": 480,
-			"src": "/images/blog/who-tried-to-unlock-header-480.webp"
-		},
-		{
-			"width": 800,
-			"src": "/images/blog/who-tried-to-unlock-header-800.webp"
-		},
-		{
-			"width": 1024,
-			"src": "/images/blog/who-tried-to-unlock-header-1024.webp"
 		}
 	],
 	"/images/blog/xiaomi-who-tried-to-unlock-header.png": [

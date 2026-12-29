@@ -5,7 +5,7 @@ dateUpdated: '2026-11-18'
 datePublished: '2026-11-18'
 description: "Android can show a message on your lock screen in three ways: a permanent text, Samsung's Contact information, and Find Hub's Mark as lost. Here's how to set up each, and how to show a full-screen message with the thief's own photo after a wrong PIN."
 image: '/images/blog/lock-screen-message-android-header.png'
-imageAlt: 'Show a thief their own photo: a full-screen message after a wrong PIN, with your text on top. The example screen says "Smile! You have been photographed".'
+imageAlt: 'Put a message on your lock screen. A phone shows the text: This phone is lost. Please call 555 0100. A card says you can show a thief their own photo after a wrong PIN.'
 published: true
 ---
 

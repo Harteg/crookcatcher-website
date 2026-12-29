@@ -5,7 +5,7 @@ dateUpdated: '2026-12-08'
 datePublished: '2026-12-08'
 description: "Lockwatch and CrookCatcher both photograph anyone who enters a wrong PIN on your Android phone and email you the photo with the GPS location. CrookCatcher sends the alert from your own Gmail and, with Pro, also catches someone who guesses your PIN. Here's the full comparison."
 image: '/images/blog/crookcatcher-vs-lockwatch-header.png'
-imageAlt: 'Lockwatch vs CrookCatcher. Both email a photo and the GPS location after a wrong PIN. CrookCatcher sends it from your own Gmail and, with Pro, catches someone who guesses the PIN.'
+imageAlt: 'Lockwatch vs CrookCatcher: the two app icons side by side. A photo after a wrong PIN is free in both apps.'
 published: true
 ---
 

@@ -5,7 +5,7 @@ dateUpdated: '2026-12-29'
 datePublished: '2026-12-29'
 description: "Android's free anti-theft tools can lock, find or erase a stolen phone. See what to turn on first, and what an anti-theft app adds."
 image: '/images/blog/anti-theft-apps-android-header.png'
-imageAlt: 'Anti-theft apps for Android: lock, find and erase are built in; a photo of the person needs an app.'
+imageAlt: 'Anti-theft apps for Android. A phone shows Theft Detection Lock, Offline Device Lock and Remote Lock switched on. A card says a photo of the thief is not built in.'
 published: true
 ---
 

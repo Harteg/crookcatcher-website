@@ -5,7 +5,7 @@ dateUpdated: '2026-12-04'
 datePublished: '2026-12-04'
 description: "To find a lost or stolen Android phone, sign in to Find Hub at google.com/android/find with the Google account on the phone. You can see it on a map, play a sound, mark it as lost or erase it. Here are the steps, the settings for offline finding, and what Find Hub can't do: show you who has the phone."
 image: '/images/blog/find-stolen-android-phone-header.png'
-imageAlt: 'How to find a stolen Android phone. Find Hub shows it on a map, plays a sound, locks and erases it. It does not show who has it or alert you to wrong PINs.'
+imageAlt: 'Find a stolen phone with Find Hub. A phone shows a map with a location pin. A card says Find Hub can’t tell you who has the phone.'
 published: true
 ---
 

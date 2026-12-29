@@ -5,7 +5,7 @@ dateUpdated: '2026-11-16'
 datePublished: '2026-11-16'
 description: "Android has no list of who unlocked your phone, but it leaves traces. Check Digital Wellbeing's unlock count, your Google activity, Chrome history, notification history, the Photos trash and linked devices. Here's where to look, and how to get a photo of the person next time."
 image: '/images/blog/signs-someone-went-through-your-phone-header.png'
-imageAlt: 'How to tell if someone went through your Android phone: seven places to check, from unlock counts to linked devices. CrookCatcher photographs whoever tries next time.'
+imageAlt: 'Did someone go through your phone? A phone shows how often apps were opened today. A card says: Photos opened 12 times. Was that you?'
 published: true
 ---
 

@@ -4,8 +4,8 @@ subtitle: The settings that stop a thief turning off your locked phone, and how 
 dateUpdated: '2026-12-04'
 datePublished: '2025-01-19'
 description: "On Samsung, turn on Lock network and security, so the lock screen asks for your PIN before the phone can be turned off or taken offline. Here are the steps, what other Android phones offer, and how to get a photo of whoever tries."
-image: /images/blog/Digital_Solitude_Urban_Shadows.jpeg
-imageAlt: Shadowy man with a phone
+image: '/images/blog/block-power-menu-header.png'
+imageAlt: 'Can a thief turn off your phone? A phone shows the power off and airplane mode buttons. A card says many Samsungs have a setting that asks for your PIN first.'
 published: true
 ---
 

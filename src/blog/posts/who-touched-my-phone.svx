@@ -5,7 +5,7 @@ dateUpdated: '2026-12-06'
 datePublished: '2026-12-06'
 description: "Android can't show you who touched your phone. It keeps no record of who tried to unlock it and never takes a photo. To find out, install an app that photographs anyone who gets your PIN wrong and emails you the photo with the location. Here's what Android does show, and how to set it up."
 image: '/images/blog/who-touched-my-phone-header.png'
-imageAlt: 'Who touched my phone? Android keeps no record and takes no photo. CrookCatcher takes a photo of whoever gets your PIN wrong and emails it to you with the location.'
+imageAlt: 'Who touched my phone? A phone shows a fingerprint. A card says: No list, no photo. Android can’t tell you.'
 published: true
 ---
 

@@ -5,7 +5,7 @@ dateUpdated: '2026-10-23'
 datePublished: '2026-10-23'
 description: "Android doesn't keep a list of failed unlock attempts or show who made them. It only counts wrong guesses to lock the phone for longer and longer. Here's exactly what Android does, and how to get a photo of the person instead."
 image: '/images/blog/failed-unlock-attempts-android-header.png'
-imageAlt: 'Can you see failed unlock attempts on Android? Android only counts wrong guesses. CrookCatcher shows you who made them.'
+imageAlt: 'Can you see failed unlock attempts? A phone shows a wrong PIN on the keypad. A card says Android doesn’t keep a list of attempts.'
 published: true
 ---
 

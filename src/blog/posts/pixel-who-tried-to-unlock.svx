@@ -5,7 +5,7 @@ dateUpdated: '2026-11-13'
 datePublished: '2026-11-13'
 description: "Google Pixel phones don't show who tried to unlock them or keep a record of wrong PIN attempts. Here's what your Pixel does after failed unlocks, the theft protection settings to turn on, and how to get a photo of the person by email."
 image: '/images/blog/pixel-who-tried-to-unlock-header.png'
-imageAlt: 'How to see who tried to unlock your Pixel: Pixel phones count wrong guesses but never show who made them. CrookCatcher takes their photo.'
+imageAlt: 'Who tried to unlock your Pixel? A phone shows its lock screen clock. A card says: Wrong PIN. Your Pixel won’t say who.'
 published: true
 ---
 

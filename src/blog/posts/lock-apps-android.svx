@@ -5,7 +5,7 @@ dateUpdated: '2026-12-07'
 datePublished: '2026-12-07'
 description: "How to lock individual apps on Android: Secure Folder on Samsung Galaxy, Private space on Android 15 and later, App lock on Xiaomi, app pinning on any phone, and the locks built into apps like WhatsApp. Plus what an app lock can't do: show you who tried to get in."
 image: '/images/blog/lock-apps-android-header.png'
-imageAlt: 'How to lock apps on Android. Samsung: Secure Folder. Android 15+: Private space. Xiaomi: App lock. Any phone: app pinning. None of them show who tried to get in.'
+imageAlt: 'How to lock apps on Android. A phone shows Photos, Messages and Banking locked. A card says app locks don’t tell you who tried to get in.'
 published: true
 ---
 

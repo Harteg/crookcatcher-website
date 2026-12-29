@@ -20,9 +20,35 @@ All files go in `static/images/blog/`.
 
 The post page shows the header cropped to 16:9, which cuts about 50px off each side, so keep text at least 80px from the left and right edges.
 
-## Graphics with text (Claude Code)
+## Guide headers (Claude Code)
 
-Build the graphic as a standalone HTML file at the exact pixel size, then render it with Chrome. Match the existing graphics (open the UK header and checklist as reference).
+All headers share one style, taken from the Play Store listing (chosen by Jakob, December 2026). It has three parts:
+
+1. **Left:** a short headline in Nexa, the last words in green, and one grey line below it.
+2. **Right:** a simple drawing of the phone screen that this guide is about: its settings, its map, its keypad. Never the same screen as another guide.
+3. **Across the phone:** one card with the guide's main point. Green for what works, coral (`#FFB4AB`) for what's missing or wrong.
+
+Rules:
+
+- Show the article's own topic. Don't rebuild a Play screenshot.
+- No photos needed. The owner's photo is only for guides about getting the photo.
+- No pill tags, glows, checklist cards or decorative icons: that look reads as AI-made.
+- Check every word and number against the guide. Don't present a free feature as Pro.
+- A competitor's app icon is fine in a direct comparison with that app.
+
+Each header is one `page(...)` call in `scripts/guide-headers/make.py`. Add one for a new guide, then:
+
+```bash
+bash scripts/guide-headers/render.sh <slug>
+```
+
+Look at the PNG at full size and at about 340 px wide (the blog list) before using it.
+
+## Other graphics with text (Claude Code)
+
+For checklists and other in-article graphics.
+
+Build the graphic as a standalone HTML file at the exact pixel size, then render it with Chrome. Match the existing graphics (open the UK checklist as reference).
 
 **Brand:**
 - Background `#0E1310`. Cards `#18201B` with a 1px `#243029` border and about 16px rounded corners.

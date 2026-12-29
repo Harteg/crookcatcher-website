@@ -5,7 +5,7 @@ dateUpdated: '2026-12-28'
 datePublished: '2026-11-17'
 description: "An intruder selfie app takes a photo when someone enters a wrong PIN on your Android phone. We compared CrookCatcher, Lockwatch, WTMP, Third Eye and Hidden Eye on where the photo goes, downloads and ratings."
 image: '/images/blog/best-intruder-selfie-apps-android-header.png'
-imageAlt: 'Best intruder selfie apps for Android in 2027: five apps compared on what happens to the photo.'
+imageAlt: 'Best intruder selfie apps. CrookCatcher and Lockwatch send the photo by email. WTMP, Third Eye and Hidden Eye keep it on the phone.'
 published: true
 ---
 

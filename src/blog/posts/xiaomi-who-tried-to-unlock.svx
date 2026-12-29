@@ -5,7 +5,7 @@ dateUpdated: '2026-11-15'
 datePublished: '2026-11-15'
 description: "Xiaomi, Redmi and POCO phones don't show who tried to unlock them or keep a list of wrong PIN attempts. Here's what HyperOS does after failed unlocks, the Xiaomi settings worth turning on, and how to get a photo of the person by email."
 image: '/images/blog/xiaomi-who-tried-to-unlock-header.png'
-imageAlt: 'How to see who tried to unlock your Xiaomi phone: Xiaomi phones count wrong guesses but never show who made them. CrookCatcher takes their photo.'
+imageAlt: 'Who tried to unlock your Xiaomi? A phone shows Background autostart on and the battery set to No restrictions for CrookCatcher. With these two settings on, you get a photo after a wrong PIN.'
 published: true
 ---
 

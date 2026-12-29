@@ -5,7 +5,7 @@ dateUpdated: '2026-12-04'
 datePublished: '2026-11-14'
 description: "Saw \"Possible theft was detected\" on your Android phone? Theft Detection Lock locked the screen because the phone moved like it was being snatched. Unlock it as usual. How it works, why it locks by mistake, how to turn it on or off, and what it can't do."
 image: '/images/blog/theft-detection-lock-header.png'
-imageAlt: 'Android Theft Detection Lock: it locks a snatched phone. It does not show you who took it. CrookCatcher takes their photo.'
+imageAlt: 'Theft Detection Lock. A phone shows its lock screen. A card says: Possible theft detected. Screen locked automatically.'
 published: true
 ---
 
