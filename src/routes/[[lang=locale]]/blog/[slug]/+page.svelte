@@ -298,15 +298,25 @@
     margin-bottom: 0;
   }
 
-  .post-content :global(table) {
-    width: 100%;
+  /* Added around every table in svelte.config.js. Wide tables scroll sideways; the shadow at an
+     edge shows there is more, and the card-colored layers cover it once that edge is reached. */
+  .post-content :global(.table-scroll) {
     margin: 24px 0 32px;
-    border-collapse: separate;
-    border-spacing: 0;
     border: 1px solid var(--color-card-border);
     border-radius: 12px;
-    overflow: hidden;
-    background: var(--color-card);
+    overflow-x: auto;
+    background:
+      linear-gradient(to right, var(--color-card) 40%, transparent) 0 0 / 48px 100% no-repeat local,
+      linear-gradient(to left, var(--color-card) 40%, transparent) 100% 0 / 48px 100% no-repeat local,
+      linear-gradient(to right, rgba(0, 0, 0, 0.55), transparent) 0 0 / 20px 100% no-repeat scroll,
+      linear-gradient(to left, rgba(0, 0, 0, 0.55), transparent) 100% 0 / 20px 100% no-repeat scroll,
+      var(--color-card);
+  }
+
+  .post-content :global(table) {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
     font-size: 0.95rem;
   }
 

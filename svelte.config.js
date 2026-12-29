@@ -5,6 +5,18 @@ import remarkGfm from 'remark-gfm';
 import rehypeSlug from 'rehype-slug';
 import rehypeAutolinkHeadings from 'rehype-autolink-headings';
 
+// Wraps every guide table in <div class="table-scroll">, so wide tables scroll sideways on phones.
+function rehypeTableScroll() {
+	const wrap = (node) => {
+		node.children = node.children?.map((child) => {
+			wrap(child);
+			if (child.type !== 'element' || child.tagName !== 'table') return child;
+			return { type: 'element', tagName: 'div', properties: { className: ['table-scroll'] }, children: [child] };
+		});
+	};
+	return wrap;
+}
+
 /** @type {import('@sveltejs/kit').Config} */
 const config = {
 	extensions: ['.svelte', '.md', '.svx'],
@@ -14,7 +26,7 @@ const config = {
 		mdsvex({
 			extensions: ['.md', '.svx'],
 			remarkPlugins: [remarkGfm],
-			rehypePlugins: [rehypeSlug, rehypeAutolinkHeadings],
+			rehypePlugins: [rehypeSlug, rehypeAutolinkHeadings, rehypeTableScroll],
 			layout: {
 				_: 'src/routes/[[lang=locale]]/blog/_post.svelte'
 			}
