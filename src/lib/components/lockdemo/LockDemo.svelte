@@ -360,7 +360,7 @@
       <div class="snap" in:fly={{ y: -50, duration: 400, delay: 1000 }} out:fade={{ duration: 150 }}><Crook pose={1} /></div>
     {/if}
     {#if auto && step === 'mail'}
-      <div class="toast" in:fly={{ y: -30, duration: 400 }} out:fade={{ duration: 200 }}>
+      <div class="toast" in:fly={{ y: -12, duration: 400 }} out:fade={{ duration: 200 }}>
         <div class="mail-head">
           <span class="avatar"><span class="material-icons">mail</span></span>
           <span class="from">{t.inbox}</span>
@@ -524,7 +524,7 @@
     height: 16px;
     margin: 0 auto;
     border-radius: 50%;
-    background: radial-gradient(circle at 38% 35%, #5b7f9c 0 10%, #17242e 32%, #020303 62%);
+    background: radial-gradient(circle, #5b7f9c 0 10%, #17242e 34%, #020303 62%);
     box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
     pointer-events: none;
   }
@@ -763,7 +763,7 @@
 
   .toast {
     position: absolute;
-    top: 48px;
+    top: 82px; /* just below the front camera */
     inset-inline: 0;
     z-index: 3;
     width: min(340px, 100%);

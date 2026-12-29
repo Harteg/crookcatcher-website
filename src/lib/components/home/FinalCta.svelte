@@ -89,4 +89,11 @@
       padding: 112px 48px;
     }
   }
+
+  /* Long words ("téléchargements") don't fit the narrowest phones at full size */
+  @media (max-width: 359px) {
+    .final-cta h2 {
+      font-size: 1.9rem;
+    }
+  }
 </style>
