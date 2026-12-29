@@ -6,10 +6,55 @@ Publish about 30 genuinely useful guides on crookcatcher.app over the next 6 wee
 
 ## Goal and audience
 
-- **Reader:** an Android user, mainly in the US, who worries someone is trying to get into their phone, or wants protection before a theft.
+- **Reader:** an Android user in a richer country (US first, then the UK, Canada, Australia, Germany, France, Italy and Spain) who worries someone is trying to get into their phone, or wants protection before a theft.
 - **Best searches:** pre-theft and curiosity searches ("who tried to unlock my phone"). Someone whose phone is already gone can't install the app anymore, so post-theft guides are for goodwill and next-phone installs.
 - **Platform filter:** every title says Android, Samsung, Pixel or Xiaomi. iPhone users can't install the app.
-- **Success after 8 weeks:** guides appear in Search Console for real queries, and Play Console shows installs with `utm_source=website`, broken down per guide.
+- **Success (since Dec 28, 2026):** app installs from the website in the 23 richer countries listed under "Next up", per guide. Total clicks and impressions don't count as success. Baseline: 422 installs, Nov 29 – Dec 26, 2026 (269 in the four weeks before).
+
+## Next up (Dec 28, 2026)
+
+This is the current order of work. It replaces the order of the priority tables below, which stay as the record of each topic.
+
+**Ranked by** installs from richer countries: US, Canada, UK, Ireland, Germany, Austria, Switzerland, France, Belgium, Netherlands, Luxembourg, Denmark, Sweden, Norway, Finland, Iceland, Italy, Spain, Portugal, Australia, New Zealand, Japan, South Korea.
+
+| Order | Work | Languages | Why |
+| --- | --- | --- | --- |
+| 1 | Translate #26 Best Intruder Selfie Apps | de, fr, it, es | 5 installs from 39 visitors in English, and its readers are choosing an app. English only today. |
+| 2 | New guide #35: Anti-Theft Apps for Android: What's Built In and What to Add (2026) | en first; de, fr, it, es if it brings installs | "anti theft app", "antitheft app" and "anti theft app for android" together had about 150 impressions, mostly US, UK and Canada, and no guide of their own. The homepage shows up around position 6–7. |
+| 3 | Rework #6 Signs Someone Went Through Your Phone | en, then de, fr, it, es | The most-read English guide in these countries (189 visitors), but only 8 installs. Improve the page before translating it. |
+| 4 | Separate #1, #6 and #33 | en | All three now show for "how to know if someone tried to unlock my phone", and #1 fell from about position 2 to 4. #1 keeps unlock attempts, #6 keeps signs of use, #33 keeps "who touched my phone". |
+| 5 | Translate #32 Fake Home Screen | de, fr, it, es | 5 installs from 47 visitors in English. |
+| 6 | Japanese: say "Android" early in #1; answer the lockout question first in #3 and #5 | ja | Many visitors, few installs: 29% of Japanese visitors use iPhones, and many are locked out of their own phone. |
+
+**Rules for new topics**
+
+- Pick searches from people looking for an app or a photo of the person, not for Google's or Samsung's own tool.
+- Before writing, check in Search Console that the homepage or another guide doesn't already rank for the search. Leave "app that takes a picture when password is incorrect" to the homepage.
+- English first, then German, French, Italian and Spanish. No new Arabic, Indonesian, Portuguese or Japanese translations for now. Existing ones stay online.
+- #35 must cover all theft protection and stay clear of "intruder selfie", which belongs to #26.
+
+**Don't make**
+
+- More "find my phone" guides or country stolen-phone guides. The phone is already gone, and most people want Google's tool.
+- "Photo every time the phone is unlocked". People search for it ("app that takes a picture when phone is unlocked", 99 impressions), but CrookCatcher needs a wrong attempt first, so the page would promise something the app doesn't do.
+- An anti-theft alarm guide. The search is small, and those readers may expect a pocket or charger alarm, which the app doesn't have. Reconsider if that feature is built.
+
+**The numbers behind it**, richer countries only, Nov 14 – Dec 26, 2026, all languages:
+
+| Guide | Visitors | Installs | Installs per 100 visitors |
+| --- | --- | --- | --- |
+| #1 See who tried to unlock | 547 | 78 | 14 |
+| – English / German / Italian / Spanish | 143 / 66 / 35 / 33 | 27 / 11 / 8 / 13 | 19 / 17 / 23 / 39 |
+| – French / Japanese | 35 / 222 | 3 / 10 | 9 / 5 |
+| #26 Best intruder selfie apps (en) | 39 | 5 | 13 |
+| #32 Fake home screen (en) | 47 | 5 | 11 |
+| #11 Find Hub | 329 | 27 (14 from Arabic) | 8 |
+| #2 Samsung | 327 | 20 | 6 |
+| #6 Signs (en) | 189 | 8 | 4 |
+| #5 Failed unlock attempts | 475 | 17 | 4 |
+| #10 Theft Detection Lock (en) | 78 | 0 | 0 |
+
+Many of these counts are under 10, so the order is a best guess, not proof. Visitors and installs come from two separate Analytics properties. Search volumes for the new topics weren't checked (DataForSEO was offline on Dec 28); check #35 before writing it. Review the order about four weeks after the first two items are live.
 
 ## Publishing rhythm
 
@@ -17,12 +62,12 @@ Write in batches with Claude Code once or twice a week, then publish about one g
 
 1. **Weeks 1–3:** publish Priority 1 and Priority 2 guides (about 15).
 2. **Weeks 3–6:** publish scenario and comparison pages.
-3. **Week 6 onward:** let Search Console data choose new topics, and consider automating the "find the gap, write the page" loop.
+3. **Week 6 onward (now):** follow "Next up" above.
 
 Weekly 10-minute check:
 
 - [ ] Search Console: which queries show impressions? Add new topics to the tables below.
-- [ ] Play Console acquisition report: which guides (`utm_campaign`) produced installs?
+- [ ] Analytics: which guides (`utm_campaign`) produced installs in the richer countries? Play Console only shows a small part of the website's installs.
 - [ ] Add internal links from older guides and the homepage to the newest guides.
 - [ ] Request indexing in Search Console for new guides.
 
@@ -44,7 +89,7 @@ Where possible, add something only CrookCatcher has: real numbers (12M downloads
 
 ## What the data shows (Nov 14, 2026)
 
-From Search Console and Analytics, Oct 14 – Nov 10, 2026. Use this when choosing the next topics.
+From Search Console and Analytics, Oct 14 – Nov 10, 2026. Older findings; "Next up" is the current basis for choosing topics.
 
 - **What works:** the "who tried to unlock" cluster and the settings guides. `see-who-tried-to-unlock-your-phone` got 311 search clicks and `block-power-menu` 10,750 impressions. Guide clicks grew from about 20 a week in mid-September to 160–210 a week.
 - **What doesn't:** country stolen-phone guides. `phone-stolen-uk` got 3 clicks and `phone-stolen-australia` 7. Don't write more of these (#13, #17 and the "more countries" idea) without search-volume evidence.
@@ -104,7 +149,7 @@ People search for Google's and Samsung's own features. Explain them honestly, th
 | 10 | Theft Detection Lock: How It Works and Why It Locked Your Phone (2026) | theft detection lock android | theft-detection-lock | Published 2026-11-14 |
 | 11 | How to Find a Stolen Android Phone with Find Hub (2026) | how to find a stolen android phone | find-stolen-android-phone | Published 2026-12-04 (en, pt, fr, es, de, ar, id, it, ja) |
 | 12 | Samsung Find My Phone: How to Locate, Lock or Erase a Lost or Stolen Galaxy (2026) | samsung find my phone | samsung-find-stolen-phone | Published 2026-12-05 (en, pt, fr, es, de, ar, id, it, ja) |
-| 13 | Android Phone Stolen in the US? What to Do in the First 10 Minutes | android phone stolen what to do | phone-stolen-us | Planned |
+| 13 | Android Phone Stolen in the US? What to Do in the First 10 Minutes | android phone stolen what to do | phone-stolen-us | Dropped (Dec 28, 2026: the phone is already gone, and the UK and Australia versions brought almost nothing) |
 | 14 | How to Disable Airplane Mode and Power Off on the Android Lock Screen (2026) | disable airplane mode from lock screen | block-power-menu | Published (retitled Nov 13, 2026) |
 | 15 | How to Stop Thieves from Turning On Airplane Mode | disable airplane mode lock screen | — | Merged into #14 |
 | 16 | 5 Android Anti-Theft Settings to Turn On Today (2026) | android anti theft settings | top_five_settings | Published (rewritten Oct 23, 2026) |
@@ -123,8 +168,8 @@ First-person situations, written like Vaultaire's scenarios: open with the momen
 | 21 | A Coworker Tried to Unlock My Phone at Work | phone left on desk | coworker-tried-to-unlock-phone | Dropped (Dec 6, 2026: "someone close to you" framing, against the guide quality rules) |
 | 22 | My Kid Keeps Guessing My PIN | family, lockouts | kid-guessing-my-pin | Dropped (Dec 6, 2026: "someone close to you" framing, against the guide quality rules) |
 | 23 | I Left My Phone in an Uber or Taxi | lost, not stolen yet | left-phone-in-uber | On hold (high volume, poor fit) |
-| 24 | My Phone Was Stolen at a Bar or Concert | crowded venue theft | phone-stolen-at-bar-or-concert | Planned |
-| 25 | How People Got Their Stolen Phones Back with CrookCatcher | real recovery stories, with permission | recovery-stories | Planned |
+| 24 | My Phone Was Stolen at a Bar or Concert | crowded venue theft | phone-stolen-at-bar-or-concert | Dropped (Dec 28, 2026: the phone is already gone) |
+| 25 | How People Got Their Stolen Phones Back with CrookCatcher | real recovery stories, with permission | recovery-stories | On hold (needs stories with permission) |
 
 ## Priority 4: Comparison pages
 
@@ -138,6 +183,7 @@ Comparison searches have the highest purchase intent. Keep them fair and factual
 | 29 | Lockwatch vs CrookCatcher: Which Thief Catcher App for Android? (2026) | lockwatch alternative | crookcatcher-vs-lockwatch | Published 2026-12-08 (en) |
 | 30 | CrookCatcher vs Third Eye | third eye app alternative | crookcatcher-vs-third-eye | Dropped (Dec 6, 2026: about 180 searches a month, little to compare; draft in git history, commit 09370ab) |
 | 33 | Who Touched My Phone? How to Find Out on Android (2026) | who touched my phone app | who-touched-my-phone | Published 2026-12-06 (en, pt, fr, es, de, ar, id, it, ja) |
+| 35 | Anti-Theft Apps for Android: What's Built In and What to Add (2026) | anti theft app for android | anti-theft-apps-android | Planned (order 2 in "Next up") |
 
 ## Priority 5: Pro feature guides
 
@@ -163,8 +209,6 @@ Already published:
 
 Later, once the English guides show results:
 
-- More country stolen-phone guides (Canada, Ireland, Germany, Netherlands).
-- Translations of the best-performing guides into German, Dutch and Danish.
 - One on-topic free tool, such as a stolen-phone police report template.
 - An automated weekly loop: Search Console queries with many impressions and few clicks become the next guides, drafted by Claude Code and approved by you.
 
