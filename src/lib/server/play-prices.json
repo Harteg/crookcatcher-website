@@ -1,5 +1,5 @@
 {
-	"fetchedAt": "2026-10-27T18:47:38.995407+00:00",
+	"fetchedAt": "2026-12-29T02:19:24.891439+00:00",
 	"regions": {
 		"AE": {
 			"yearly": {
@@ -88,15 +88,15 @@
 		"AT": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"AU": {
@@ -172,15 +172,15 @@
 		"BE": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"BF": {
@@ -396,15 +396,15 @@
 		"CH": {
 			"yearly": {
 				"currency": "CHF",
-				"amount": 13.99
+				"amount": 21.99
 			},
 			"monthly": {
 				"currency": "CHF",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "CHF",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"CI": {
@@ -522,15 +522,15 @@
 		"DE": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"DJ": {
@@ -550,15 +550,15 @@
 		"DK": {
 			"yearly": {
 				"currency": "DKK",
-				"amount": 79.99
+				"amount": 119.99
 			},
 			"monthly": {
 				"currency": "DKK",
-				"amount": 10
+				"amount": 20
 			},
 			"lifetime": {
 				"currency": "DKK",
-				"amount": 159.99
+				"amount": 239.99
 			}
 		},
 		"DM": {
@@ -662,15 +662,15 @@
 		"ES": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"ET": {
@@ -690,15 +690,15 @@
 		"FI": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"FJ": {
@@ -732,15 +732,15 @@
 		"FR": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"GA": {
@@ -760,15 +760,15 @@
 		"GB": {
 			"yearly": {
 				"currency": "GBP",
-				"amount": 14.99
+				"amount": 21.99
 			},
 			"monthly": {
 				"currency": "GBP",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "GBP",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"GD": {
@@ -984,15 +984,15 @@
 		"IE": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"IL": {
@@ -1054,15 +1054,15 @@
 		"IT": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"JM": {
@@ -1334,15 +1334,15 @@
 		"LU": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"LV": {
@@ -1628,29 +1628,29 @@
 		"NL": {
 			"yearly": {
 				"currency": "EUR",
-				"amount": 14.99
+				"amount": 22.99
 			},
 			"monthly": {
 				"currency": "EUR",
-				"amount": 1.99
+				"amount": 3.99
 			},
 			"lifetime": {
 				"currency": "EUR",
-				"amount": 29.99
+				"amount": 44.99
 			}
 		},
 		"NO": {
 			"yearly": {
 				"currency": "NOK",
-				"amount": 99
+				"amount": 149
 			},
 			"monthly": {
 				"currency": "NOK",
-				"amount": 15
+				"amount": 25
 			},
 			"lifetime": {
 				"currency": "NOK",
-				"amount": 199
+				"amount": 299
 			}
 		},
 		"NP": {
@@ -1922,15 +1922,15 @@
 		"SE": {
 			"yearly": {
 				"currency": "SEK",
-				"amount": 99
+				"amount": 149
 			},
 			"monthly": {
 				"currency": "SEK",
-				"amount": 15
+				"amount": 25
 			},
 			"lifetime": {
 				"currency": "SEK",
-				"amount": 199
+				"amount": 299
 			}
 		},
 		"SG": {
@@ -2258,15 +2258,15 @@
 		"US": {
 			"yearly": {
 				"currency": "USD",
-				"amount": 19.99
+				"amount": 29.99
 			},
 			"monthly": {
 				"currency": "USD",
-				"amount": 2.99
+				"amount": 4.99
 			},
 			"lifetime": {
 				"currency": "USD",
-				"amount": 49.99
+				"amount": 59.99
 			}
 		},
 		"UY": {
