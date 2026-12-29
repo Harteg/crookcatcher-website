@@ -1,0 +1,130 @@
+---
+title: "Anti-Theft Apps for Android: What's Built In and What to Add (2027)"
+subtitle: What Google and Samsung already give you for free, and the one job you still need an app for
+dateUpdated: '2026-12-28'
+datePublished: '2026-12-28'
+description: "Android's free anti-theft tools can lock, find or erase a stolen phone. See what to turn on first, and what an anti-theft app adds."
+image: '/images/blog/anti-theft-apps-android-header.png'
+imageAlt: 'Anti-theft apps for Android: lock, find and erase are built in; a photo of the person needs an app.'
+published: false
+---
+
+<script>
+  import AppCta from '$lib/components/AppCta.svelte';
+</script>
+
+**Android already has the anti-theft tools most people look for in an app, and they're free.** Theft protection locks the screen if the phone is snatched, and Find Hub lets you locate, ring, lock or erase the phone from another device. Turn those on first. What they don't do is show you who has the phone. For that, add an app like CrookCatcher, which takes a photo when someone enters a wrong PIN and emails it to you with the location.
+
+## What's built in and what isn't
+
+| What you want | What to use |
+| --- | --- |
+| Lock the phone when it's snatched | Theft protection (built in) |
+| See it on a map, ring it, lock it or erase it | Find Hub (built in), or Samsung Find on a Galaxy |
+| Lock it with only your phone number | Remote Lock (built in) |
+| Get a photo of whoever tries to unlock it | CrookCatcher |
+| Get an email when someone enters a wrong PIN | CrookCatcher |
+
+## Turn on the built-in tools first
+
+### Theft protection
+
+**Go to:**
+`Settings > Google > All services > Theft protection`
+
+- **Theft Detection Lock** locks the screen when the phone detects that someone grabbed it and ran, biked or drove away. Here's [when it triggers and when it doesn't](/blog/theft-detection-lock).
+- **Offline Device Lock** locks the screen shortly after the phone goes offline.
+- **Remote Lock** lets you lock the phone at [android.com/lock](https://www.android.com/lock) with your phone number. Turn it on now and verify your number. The phone also needs a screen lock, an active SIM, an internet connection and Find Hub turned on.
+- **Identity Check**, on supported phones, asks for your fingerprint or face before sensitive settings can be changed away from places you trust.
+
+Some of these need Android 10 or later, others Android 15 or later. Google says they aren't supported on Android Go phones or tablets. If a switch is grayed out, your phone doesn't support that feature.
+
+### Find Hub
+
+Find Hub is Google's new name for Find My Device. Google says it turns on automatically when you add a Google account to the phone. To use it, go to [google.com/android/find](https://www.google.com/android/find) in any browser and sign in with that account. You can play a sound for 5 minutes, mark the phone as lost or erase it.
+
+To be locked or erased, the phone needs power and a mobile data or Wi-Fi connection. Check the offline setting too, so Find Hub can still help when there's no connection:
+
+**Go to:**
+`Settings > Google > All services > Find Hub > Find your offline devices`
+
+The full steps are in [how to find a lost or stolen Android phone](/blog/find-stolen-android-phone).
+
+### On a Samsung Galaxy
+
+Galaxy phones have Samsung's own tools as well.
+
+**Go to:**
+`Settings > Security and privacy > Lost device protection`
+
+Turn on **Allow this phone to be found**, **Send last location** and **Offline finding**. You can then locate, ring, lock or erase the phone at [samsungfind.samsung.com](https://samsungfind.samsung.com) with your Samsung account. On One UI 7 and later, the same menu has its own **Theft protection** page. See [how to find a stolen Galaxy with Samsung Find](/blog/samsung-find-stolen-phone).
+
+## What the built-in tools don't do
+
+- **No photo.** Neither Google's nor Samsung's theft tools take a picture of the person holding the phone.
+- **No alert for a wrong PIN.** Android makes the person wait after several wrong guesses, but it doesn't tell you that someone tried. Here's [what Android does with failed unlock attempts](/blog/failed-unlock-attempts-android).
+- **You have to know the phone is gone.** Find Hub, Samsung Find and Remote Lock only help once you notice and go to them.
+
+This is the job an anti-theft app should do. If an app only offers a map and a remote lock, you already have that.
+
+## What to look for in an anti-theft app
+
+- **The evidence leaves the phone.** A photo saved only on the phone is lost with it. Look for an app that sends it to you.
+- **It watches the lock screen.** Some apps only react to a wrong password in their own app lock, which covers single apps and not the phone.
+- **It's still updated.** Android regularly changes its rules for the camera and background apps. Check the "Updated on" date on Google Play.
+- **You know what sets off the alarm.** Many apps called "anti-theft alarm" sound when the phone is moved, or when a charger is unplugged. Others sound when someone enters a wrong PIN. They solve different problems, so read the listing before you install.
+
+If you want to compare apps that take a photo, see [the best intruder selfie apps for Android](/blog/best-intruder-selfie-apps-android).
+
+## Add a photo and an email alert with CrookCatcher
+
+When someone enters a wrong PIN, pattern or password, CrookCatcher takes a photo with the front camera and emails it to you with the GPS location and an estimated address. This is free. If the phone is offline, the email goes out as soon as it reconnects.
+
+<figure class="blog-figure" style="max-width: 540px;">
+  <img src="/images/hero-alert-800.webp" srcset="/images/hero-alert-480.webp 480w, /images/hero-alert-800.webp 800w, /images/hero-alert-990.webp 990w" sizes="(min-width: 600px) 540px, 100vw" width="990" height="1024" loading="lazy" alt="CrookCatcher email alert with the intruder's photo, the time of the attempt and a map of the location" />
+  <figcaption>The email CrookCatcher sends after a failed unlock attempt.</figcaption>
+</figure>
+
+Pro adds video with sound, a back camera photo, Google Drive backup, an alarm at full volume when a wrong password is entered, and [a message on the lock screen](/blog/lock-screen-message-android).
+
+CrookCatcher works alongside Theft protection and Find Hub, so keep all three on. It has more than 12 million downloads since 2014 and takes around 1.2 million intruder photos a day.
+
+Set it up while you have the phone: it needs your permission to use the camera and location and to notice failed unlock attempts, and you connect a Gmail account for the alert emails. Then lock the phone, enter a wrong PIN on purpose and check that your own photo arrives. After a restart, unlock the phone once so CrookCatcher can work again. The steps are in [how to see who tried to unlock your phone](/blog/see-who-tried-to-unlock-your-phone).
+
+<AppCta position="guide_mid" />
+
+## Frequently Asked Questions
+
+### Q: What is the best anti-theft app for Android?
+A: Start with the free tools on your phone: Theft protection to lock it and Find Hub to locate or erase it. Then add CrookCatcher for a photo and location of whoever tries to unlock it, sent to your email.
+
+### Q: Does Android have a built-in anti-theft app?
+A: Yes. Theft protection is in `Settings > Google > All services > Theft protection`, and Find Hub is Google's tool for finding, locking or erasing a lost phone. Samsung Galaxy phones also have Samsung Find.
+
+### Q: Is there a free anti-theft app for Android?
+A: Yes. Theft protection and Find Hub are free. CrookCatcher is free to install, and the photo, the location and the email alert are all in the free version.
+
+### Q: Can I install an anti-theft app after my phone is stolen?
+A: CrookCatcher has to be set up on the phone beforehand. If your phone is already gone, use [Find Hub](/blog/find-stolen-android-phone), or [Samsung Find](/blog/samsung-find-stolen-phone) on a Galaxy, and report the theft to the police.
+
+### Q: Does an anti-theft app work without internet?
+A: Partly. CrookCatcher still takes the photo when the phone is offline, and sends the email once it reconnects. Offline Device Lock also works without a connection. Locking or erasing the phone remotely only happens when it's online.
+
+### Q: Does an anti-theft app still work after a factory reset?
+A: No. A factory reset removes installed apps, including CrookCatcher. Emails it has already sent stay in your inbox.
+
+## Sources
+
+- Google, Android Help: [Protect your personal data against theft](https://support.google.com/android/answer/15146908?hl=en)
+- Google, Android Help: [Find, secure or erase a lost Android device](https://support.google.com/android/answer/6160491?hl=en)
+- Google, Android Help: [Be ready to find a lost Android device](https://support.google.com/android/answer/3265955?hl=en)
+- Samsung US: [How to locate your lost Samsung Galaxy phone or tablet](https://www.samsung.com/us/support/answer/ANS10003600/)
+- Samsung UK: [How to use security settings on your phone](https://www.samsung.com/uk/support/mobile-devices/how-to-use-security-settings/)
+
+## Related guides
+
+- [5 Android anti-theft settings to turn on today](/blog/top_five_settings)
+- [Best intruder selfie apps for Android](/blog/best-intruder-selfie-apps-android)
+- [How to stop thieves from turning off your phone](/blog/block-power-menu)
+
+<AppCta position="guide_end" />
