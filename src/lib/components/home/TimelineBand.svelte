@@ -2,7 +2,7 @@
   /** The app's timeline, drawn in the style of the Play Store screenshots. Labels are the app's own translations. */
   export let content: (typeof import('$content/home.en.json'))['timeline'];
 
-  const ICONS = ['label', 'photo_library', 'cloud_upload']; // in the order of content.points
+  const ICONS = ['wifi_off', 'tune', 'visibility_off']; // in the order of content.points
   const PHOTOS = ['/images/demo-intruder-1.webp', '/images/demo-intruder-2.webp'];
 
   $: log = content.log;

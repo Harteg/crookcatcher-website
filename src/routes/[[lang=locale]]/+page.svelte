@@ -79,15 +79,15 @@
   <HeroSection content={home.hero} qr={data.qr.hero} />
   <TimelineBand content={home.timeline} />
   <PrivacySection content={home.privacy} />
-  <PlansSection content={home.plans} />
   <TestimonialsSection content={home.testimonials} {reviews} />
+  <PlansSection content={home.plans} />
   <FaqSection content={home.faq} />
+  <FinalCta content={home.finalCta} qr={data.qr.final} />
   {#if data.posts.length}
     <div class="container recent-wrap">
       <RecentPosts posts={data.posts} />
     </div>
   {/if}
-  <FinalCta content={home.finalCta} qr={data.qr.final} />
 </main>
 
 <Footer />
@@ -124,7 +124,7 @@
   }
 
   .recent-wrap {
-    padding-bottom: 64px;
+    padding-block: 64px;
   }
 
   @media (min-width: 900px) {

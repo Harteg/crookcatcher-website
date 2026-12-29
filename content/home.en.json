@@ -46,7 +46,9 @@
         "Google Drive backup",
         "Alarm",
         "No ads"
-      ]
+      ],
+      "pause": "Pause animation",
+      "play": "Play animation"
     }
   },
   "timeline": {
@@ -55,16 +57,16 @@
     "alt": "CrookCatcher app timeline of failed unlocks and break-ins, each with photos, time and location",
     "points": [
       {
-        "title": "Labeled events",
-        "text": "See at a glance whether it was a failed unlock or a break-in."
+        "title": "Works without internet",
+        "text": "Photos are saved on the phone. The email goes out once it's back online."
       },
       {
-        "title": "Photos + video",
-        "text": "Intruder selfies on every attempt, plus video with sound on Pro."
+        "title": "You set the limit",
+        "text": "Choose whether it reacts after 1, 2, 3, 4 or 5 wrong attempts."
       },
       {
-        "title": "Safe off-device",
-        "text": "Pro backs up evidence to Google Drive, even if the phone is gone."
+        "title": "Discreet",
+        "text": "Notifications stay hidden until the phone is unlocked."
       }
     ],
     "log": {
@@ -112,6 +114,14 @@
         "text": "An alert even if they guess the code."
       },
       {
+        "title": "Fake home screen",
+        "text": "They think they got in."
+      },
+      {
+        "title": "Show message",
+        "text": "Your own text, on your picture or theirs."
+      },
+      {
         "title": "Back camera",
         "text": "See where the phone is, not just who has it."
       },
@@ -120,12 +130,12 @@
         "text": "The evidence stays safe even if the phone is gone."
       },
       {
-        "title": "Hard to remove",
-        "text": "App lock stops anyone switching it off."
+        "title": "Alarm",
+        "text": "Scare off a thief."
       },
       {
-        "title": "Alarm and lock screen message",
-        "text": "Scare off a thief, or ask for the phone back."
+        "title": "Hard to remove",
+        "text": "App lock stops anyone switching it off."
       }
     ],
     "trial": "Try Pro free for 7 days.",
@@ -169,12 +179,36 @@
         "answer": "CrookCatcher takes an intruder selfie with the front camera, records GPS location if available, and emails these to you. With Pro, it can also record video, use the back camera, play alarms, and show a fake home screen."
       },
       {
+        "question": "Is CrookCatcher free?",
+        "answer": "Yes. The free version takes a picture on a wrong password, PIN or pattern, records the GPS location, and emails you the photo and location right away. Pro adds extras like video and Google Drive backup."
+      },
+      {
+        "question": "Does it work without internet?",
+        "answer": "Yes. CrookCatcher will take intruder selfies and store them locally, then send alerts once an internet connection is restored."
+      },
+      {
+        "question": "Will CrookCatcher drain my battery?",
+        "answer": "No. CrookCatcher only activates when a wrong PIN, pattern or password is detected, using minimal battery in standby."
+      },
+      {
+        "question": "What if I factory reset my phone?",
+        "answer": "CrookCatcher will be uninstalled with a factory reset. We recommend upgrading to Pro and enabling Google Drive backup so your evidence stays safely in the cloud."
+      },
+      {
+        "question": "How do I access the captured photos and videos?",
+        "answer": "All photos and videos are stored locally on your device and can be viewed in the app. They are also sent to your email automatically. Pro users can additionally upload files to Google Drive for access from any device."
+      },
+      {
+        "question": "How does CrookCatcher stay discreet?",
+        "answer": "Alert notifications stay hidden until the phone is unlocked. Pro also lets you customize the email subject and locks CrookCatcher itself with a pattern, so nobody can open it or switch it off."
+      },
+      {
         "question": "When does CrookCatcher take action?",
         "answer": "You can configure how many failed unlock attempts (wrong PIN, pattern or password) are required before CrookCatcher activates. Once that threshold is reached, it takes photos, records videos (Pro), and sends alerts based on your settings."
       },
       {
-        "question": "Is CrookCatcher free?",
-        "answer": "Yes. The free version takes a picture on a wrong password, PIN or pattern, records the GPS location, and emails you the photo and location right away. Pro adds extras like video and Google Drive backup."
+        "question": "How does the break-in detection work? (Pro)",
+        "answer": "If someone fails PIN, pattern or password attempts but eventually guesses correctly, break-in detection still takes photos and sends alerts so you catch thieves who manage to unlock the phone."
       },
       {
         "question": "What additional features does Pro offer?",
@@ -185,36 +219,12 @@
         "answer": "The price of CrookCatcher Pro varies depending on your country of residence. You can see the exact price for your region directly inside the app. The yearly plan comes with a 7-day free trial."
       },
       {
-        "question": "How do I access the captured photos and videos?",
-        "answer": "All photos and videos are stored locally on your device and can be viewed in the app. They are also sent to your email automatically. Pro users can additionally upload files to Google Drive for access from any device."
-      },
-      {
-        "question": "Does it work without internet?",
-        "answer": "Yes. CrookCatcher will take intruder selfies and store them locally, then send alerts once an internet connection is restored."
-      },
-      {
-        "question": "How does CrookCatcher stay discreet?",
-        "answer": "Alert notifications stay hidden until the phone is unlocked. Pro also lets you customize the email subject and locks CrookCatcher itself with a pattern, so nobody can open it or switch it off."
-      },
-      {
-        "question": "How does the break-in detection work? (Pro)",
-        "answer": "If someone fails PIN, pattern or password attempts but eventually guesses correctly, break-in detection still takes photos and sends alerts so you catch thieves who manage to unlock the phone."
-      },
-      {
         "question": "Can I customize the alert notifications?",
         "answer": "By default, alert notifications stay hidden until the phone is unlocked. Pro users can also customize email subjects and display a custom message on the lock screen when an alert is triggered."
       },
       {
-        "question": "Will CrookCatcher drain my battery?",
-        "answer": "No. CrookCatcher only activates when a wrong PIN, pattern or password is detected, using minimal battery in standby."
-      },
-      {
         "question": "Is my privacy protected?",
         "answer": "CrookCatcher only captures photos and videos during failed unlock attempts. Alerts are sent from your own Gmail account — we never see your photos. Analytics help improve the app; see the privacy policy for details."
-      },
-      {
-        "question": "What if I factory reset my phone?",
-        "answer": "CrookCatcher will be uninstalled with a factory reset. We recommend upgrading to Pro and enabling Google Drive backup so your evidence stays safely in the cloud."
       },
       {
         "question": "How does CrookCatcher handle my email permissions?",

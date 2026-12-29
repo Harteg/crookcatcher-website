@@ -46,7 +46,9 @@
         "Cadangan Google Drive",
         "Alarm",
         "Tanpa iklan"
-      ]
+      ],
+      "pause": "Jeda animasi",
+      "play": "Putar animasi"
     }
   },
   "timeline": {
@@ -55,16 +57,16 @@
     "alt": "Linimasa aplikasi CrookCatcher berisi percobaan membuka kunci yang gagal dan pembobolan, masing-masing dengan foto, waktu, dan lokasi",
     "points": [
       {
-        "title": "Peristiwa berlabel",
-        "text": "Lihat sekilas apakah itu percobaan gagal atau pembobolan."
+        "title": "Bisa tanpa internet",
+        "text": "Foto disimpan di ponsel. Email dikirim begitu ponsel kembali online."
       },
       {
-        "title": "Foto + video",
-        "text": "Selfie penyusup pada setiap percobaan, plus video dengan suara di Pro."
+        "title": "Kamu yang tentukan batasnya",
+        "text": "Pilih apakah aplikasi bereaksi setelah 1, 2, 3, 4, atau 5 percobaan gagal."
       },
       {
-        "title": "Aman di luar perangkat",
-        "text": "Pro mencadangkan bukti ke Google Drive, bahkan jika ponselnya hilang."
+        "title": "Tidak mencolok",
+        "text": "Notifikasi disembunyikan sampai ponsel dibuka."
       }
     ],
     "log": {
@@ -112,6 +114,14 @@
         "text": "Tetap ada peringatan meski kodenya berhasil ditebak."
       },
       {
+        "title": "Layar beranda palsu",
+        "text": "Mereka mengira berhasil masuk."
+      },
+      {
+        "title": "Tampilkan pesan",
+        "text": "Teksmu, dengan gambarmu atau foto mereka."
+      },
+      {
         "title": "Kamera belakang",
         "text": "Lihat di mana ponselnya berada, bukan hanya siapa yang membawanya."
       },
@@ -120,12 +130,12 @@
         "text": "Bukti tetap aman meski ponselnya hilang."
       },
       {
-        "title": "Sulit dihapus",
-        "text": "Kunci aplikasi mencegah orang lain mematikannya."
+        "title": "Alarm",
+        "text": "Menakuti pencuri."
       },
       {
-        "title": "Alarm dan pesan di layar kunci",
-        "text": "Menakuti pencuri, atau meminta ponselmu kembali."
+        "title": "Sulit dihapus",
+        "text": "Kunci aplikasi mencegah orang lain mematikannya."
       }
     ],
     "trial": "Coba Pro gratis selama 7 hari.",
@@ -169,12 +179,36 @@
         "answer": "CrookCatcher mengambil selfie penyusup dengan kamera depan, mencatat lokasi GPS jika tersedia, lalu mengirimkan keduanya ke emailmu. Dengan Pro, aplikasi juga bisa merekam video, memakai kamera belakang, membunyikan alarm, dan menampilkan layar beranda palsu."
       },
       {
+        "question": "Apakah CrookCatcher gratis?",
+        "answer": "Ya. Versi gratis mengambil foto saat PIN, pola, atau sandi salah, mencatat lokasi GPS, dan langsung mengirim foto serta lokasinya ke emailmu. Pro menambahkan fitur seperti video dan pencadangan ke Google Drive."
+      },
+      {
+        "question": "Apakah bisa bekerja tanpa internet?",
+        "answer": "Bisa. CrookCatcher akan mengambil selfie penyusup dan menyimpannya secara lokal, lalu mengirim peringatan begitu koneksi internet tersedia kembali."
+      },
+      {
+        "question": "Apakah CrookCatcher menguras baterai?",
+        "answer": "Tidak. CrookCatcher hanya aktif saat PIN, pola, atau sandi yang salah terdeteksi, dan hampir tidak memakai baterai saat siaga."
+      },
+      {
+        "question": "Bagaimana jika aku melakukan reset pabrik pada ponselku?",
+        "answer": "CrookCatcher akan terhapus saat reset pabrik. Kami menyarankan upgrade ke Pro dan mengaktifkan cadangan Google Drive agar buktimu tetap aman di cloud."
+      },
+      {
+        "question": "Bagaimana cara melihat foto dan video yang diambil?",
+        "answer": "Semua foto dan video disimpan secara lokal di perangkatmu dan bisa dilihat di aplikasi. Semuanya juga otomatis dikirim ke emailmu. Pengguna Pro juga bisa mengunggah file ke Google Drive agar bisa diakses dari perangkat mana pun."
+      },
+      {
+        "question": "Bagaimana CrookCatcher tetap tidak mencolok?",
+        "answer": "Notifikasi disembunyikan sampai ponsel dibuka. Dengan Pro, subjek email juga bisa disesuaikan, dan aplikasi itu sendiri dikunci dengan pola, sehingga tidak ada yang bisa membuka atau mematikannya."
+      },
+      {
         "question": "Kapan CrookCatcher mulai bekerja?",
         "answer": "Kamu bisa mengatur berapa kali percobaan membuka kunci yang gagal (PIN, pola, atau sandi salah) sebelum CrookCatcher aktif. Setelah batas itu tercapai, aplikasi mengambil foto, merekam video (Pro), dan mengirim peringatan sesuai pengaturanmu."
       },
       {
-        "question": "Apakah CrookCatcher gratis?",
-        "answer": "Ya. Versi gratis mengambil foto saat PIN, pola, atau sandi salah, mencatat lokasi GPS, dan langsung mengirim foto serta lokasinya ke emailmu. Pro menambahkan fitur seperti video dan pencadangan ke Google Drive."
+        "question": "Bagaimana deteksi pembobolan bekerja? (Pro)",
+        "answer": "Jika seseorang gagal beberapa kali memasukkan PIN, pola, atau sandi tetapi akhirnya berhasil menebak dengan benar, deteksi pembobolan tetap mengambil foto dan mengirim peringatan, sehingga kamu bisa menangkap pencuri yang berhasil membuka ponsel."
       },
       {
         "question": "Fitur tambahan apa yang ditawarkan Pro?",
@@ -185,36 +219,12 @@
         "answer": "Harga CrookCatcher Pro berbeda-beda tergantung negara tempat tinggalmu. Kamu bisa melihat harga pastinya untuk wilayahmu langsung di dalam aplikasi. Paket tahunan hadir dengan uji coba gratis 7 hari."
       },
       {
-        "question": "Bagaimana cara melihat foto dan video yang diambil?",
-        "answer": "Semua foto dan video disimpan secara lokal di perangkatmu dan bisa dilihat di aplikasi. Semuanya juga otomatis dikirim ke emailmu. Pengguna Pro juga bisa mengunggah file ke Google Drive agar bisa diakses dari perangkat mana pun."
-      },
-      {
-        "question": "Apakah bisa bekerja tanpa internet?",
-        "answer": "Bisa. CrookCatcher akan mengambil selfie penyusup dan menyimpannya secara lokal, lalu mengirim peringatan begitu koneksi internet tersedia kembali."
-      },
-      {
-        "question": "Bagaimana CrookCatcher tetap tidak mencolok?",
-        "answer": "Notifikasi disembunyikan sampai ponsel dibuka. Dengan Pro, subjek email juga bisa disesuaikan, dan aplikasi itu sendiri dikunci dengan pola, sehingga tidak ada yang bisa membuka atau mematikannya."
-      },
-      {
-        "question": "Bagaimana deteksi pembobolan bekerja? (Pro)",
-        "answer": "Jika seseorang gagal beberapa kali memasukkan PIN, pola, atau sandi tetapi akhirnya berhasil menebak dengan benar, deteksi pembobolan tetap mengambil foto dan mengirim peringatan, sehingga kamu bisa menangkap pencuri yang berhasil membuka ponsel."
-      },
-      {
         "question": "Bisakah aku menyesuaikan notifikasi peringatan?",
         "answer": "Secara bawaan, notifikasi disembunyikan sampai ponsel dibuka. Pengguna Pro juga bisa menyesuaikan subjek email dan menampilkan pesan khusus di layar kunci saat peringatan dipicu."
       },
       {
-        "question": "Apakah CrookCatcher menguras baterai?",
-        "answer": "Tidak. CrookCatcher hanya aktif saat PIN, pola, atau sandi yang salah terdeteksi, dan hampir tidak memakai baterai saat siaga."
-      },
-      {
         "question": "Apakah privasiku terlindungi?",
         "answer": "CrookCatcher hanya mengambil foto dan video saat percobaan membuka kunci gagal. Peringatan dikirim dari akun Gmail milikmu sendiri, jadi kami tidak pernah melihat fotomu. Data analitik membantu meningkatkan aplikasi; lihat kebijakan privasi untuk detailnya."
-      },
-      {
-        "question": "Bagaimana jika aku melakukan reset pabrik pada ponselku?",
-        "answer": "CrookCatcher akan terhapus saat reset pabrik. Kami menyarankan upgrade ke Pro dan mengaktifkan cadangan Google Drive agar buktimu tetap aman di cloud."
       },
       {
         "question": "Bagaimana CrookCatcher menangani izin emailku?",

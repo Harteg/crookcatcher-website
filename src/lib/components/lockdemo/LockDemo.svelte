@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onDestroy, onMount } from 'svelte';
+  import { onDestroy, onMount, tick } from 'svelte';
   import { fade, fly } from 'svelte/transition';
   import { page } from '$app/stores';
   import { LOCALE_META, type Locale } from '$lib/i18n';
@@ -37,19 +37,20 @@
   const DURATION: Record<Step, number> = {
     lock: 2300,
     wrong: 500, // what the switches do shows right after the wrong PIN; the photo is taken meanwhile
-    photo: 3200,
+    photo: 2800,
     fake: 2800,
     tap: 3000,
-    message: 4600,
-    mail: 6000
+    message: 4000,
+    mail: 4500
   };
-  const PLAYS = 2; // then it rests on the email, so it doesn't keep pulling at the reader
+
+  const MORE_ICONS = ['videocam', 'lock_open', 'flip_camera_android', 'cloud_upload', 'volume_up', 'block']; // in the order of t.more
 
   let fakeHome = false;
   let showMessage = false;
 
   let step: Step = 'lock';
-  let round = 1;
+  let run = 0; // counts the plays, so the progress bar starts over with each
   let started = false;
   let still = false; // the visitor's device asks for no animations
 
@@ -78,21 +79,56 @@
   $: badge = ['fake', 'tap', 'message'].includes(step) ? 'pro' : reacting && !(fakeHome || showMessage) ? 'free' : '';
 
   // --- The animation ---
-  let timers: ReturnType<typeof setTimeout>[] = [];
-  const later = (fn: () => void, ms: number) => timers.push(setTimeout(fn, ms));
+  // Timers that can be paused: by the visitor, and while the phone is off screen
+  type Timer = { fn: () => void; left: number; since: number; id?: ReturnType<typeof setTimeout> };
+  let timers: Timer[] = [];
+  let stopped = false; // the pause button
+  let hidden = false; // off screen
+  $: paused = stopped || hidden;
 
-  function steps(): Step[] {
-    return ['lock', 'wrong', ...(fakeHome ? (['fake', 'tap'] as const) : showMessage ? (['message'] as const) : (['photo'] as const)), 'mail'];
+  function start(timer: Timer) {
+    timer.since = Date.now();
+    timer.id = setTimeout(() => {
+      timers = timers.filter((other) => other !== timer);
+      timer.fn();
+    }, timer.left);
+  }
+  function later(fn: () => void, ms: number) {
+    const timer: Timer = { fn, left: ms, since: 0 };
+    timers.push(timer);
+    if (!paused) start(timer);
+  }
+  function clear() {
+    timers.forEach((timer) => clearTimeout(timer.id));
+    timers = [];
+  }
+  function setPaused(now: boolean) {
+    for (const timer of timers) {
+      if (now) {
+        clearTimeout(timer.id);
+        timer.left = Math.max(0, timer.left - (Date.now() - timer.since));
+      } else start(timer);
+    }
+  }
+  let wasPaused = false;
+  $: if (paused !== wasPaused) {
+    wasPaused = paused;
+    setPaused(paused);
   }
 
+  $: steps = ['lock', 'wrong', ...(fakeHome ? ['fake', 'tap'] : showMessage ? ['message'] : ['photo']), 'mail'] as Step[];
+  // The progress bar has a part per step; the short 'wrong' belongs to the one after it
+  $: parts = steps.filter((s) => s !== 'wrong').map((s, i) => DURATION[s] + (i === 1 ? DURATION.wrong : 0));
+  $: part = Math.max(0, steps.indexOf(step) - (step === 'lock' || step === 'wrong' ? 0 : 1));
+
   function show(next: Step) {
-    timers.forEach(clearTimeout);
-    timers = [];
+    clear();
     step = next;
     pressed = '';
     tapped = -1;
 
     if (next === 'lock') {
+      run++;
       taps = 0;
       pin = '';
       '1254'.split('').forEach((d, i) => {
@@ -108,18 +144,15 @@
       });
     }
 
-    const list = steps();
-    const following = list[list.indexOf(next) + 1];
-    if (following) later(() => show(following), DURATION[next]);
-    else if (round < PLAYS) later(() => (round++, show('lock')), DURATION[next]);
+    later(() => show(steps[steps.indexOf(next) + 1] ?? 'lock'), DURATION[next]);
   }
 
   /** Without animations, the phone goes straight to what the switch does. */
   function restart(from: Step) {
     started = true;
-    round = 1;
+    stopped = false;
     if (still) {
-      timers.forEach(clearTimeout);
+      clear();
       step = from === 'lock' ? 'mail' : from;
     } else show(from);
   }
@@ -134,11 +167,12 @@
   }
 
   // --- The switches ---
-  function switched(name: 'fake_home' | 'message', on: boolean) {
+  async function switched(name: 'fake_home' | 'message', on: boolean) {
     // The app doesn't allow both at once either (config_message_conflict_message).
     if (on && name === 'fake_home') showMessage = false;
     if (on && name === 'message') fakeHome = false;
     if (on) trackEvent('lock_demo', name);
+    await tick(); // so `steps` has the switch in it
     restart(still && on ? (name === 'fake_home' ? 'fake' : 'message') : 'lock');
     // On phones the switches are below the phone: bring it back into view
     if (phoneEl.getBoundingClientRect().top < 64) {
@@ -157,24 +191,30 @@
     PHOTOS.forEach((src) => (new Image().src = src)); // so they are there when their card appears
     const id = setInterval(update, 5000);
 
-    // Starts once a quarter of the phone is on screen
+    // Starts once a quarter of the phone is on screen, and waits while it isn't
+    let onScreen = false;
+    const look = () => {
+      hidden = !onScreen || document.hidden;
+      if (!hidden && !started) restart('lock');
+    };
     const seen = new IntersectionObserver(
       ([e]) => {
-        if (!e.isIntersecting) return;
-        seen.disconnect();
-        if (!started) restart('lock');
+        onScreen = e.isIntersecting;
+        look();
       },
       { threshold: 0.25 }
     );
+    document.addEventListener('visibilitychange', look);
     seen.observe(phoneEl);
     return () => {
       clearInterval(id);
       seen.disconnect();
+      document.removeEventListener('visibilitychange', look);
     };
   });
 
   onDestroy(() => {
-    timers.forEach(clearTimeout);
+    clear();
     clearTimeout(shootTimer);
   });
 </script>
@@ -184,6 +224,17 @@
     <p class="caption">
       <span>{#if badge}<b class="badge" class:pro={badge === 'pro'}>{badge === 'pro' ? t.pro : t.free}</b>{/if}{caption}</span>
     </p>
+
+    {#if !still}
+      <div class="progress" class:paused>
+        {#each parts as ms, i (`${run} ${i}`)}
+          <i aria-hidden="true"><i class:done={i < part} class:now={started && i === part} style="animation-duration:{ms}ms"></i></i>
+        {/each}
+        <button type="button" aria-label={stopped ? t.play : t.pause} on:click={() => (stopped = !stopped)}>
+          <span class="material-icons" aria-hidden="true">{stopped ? 'play_arrow' : 'pause'}</span>
+        </button>
+      </div>
+    {/if}
 
     <div class="stage" bind:this={phoneEl} aria-hidden="true">
       <div class="phone">
@@ -270,12 +321,14 @@
       </label>
     </div>
 
-    <p class="more-title"><b class="badge pro">{t.pro}</b>{t.moreInPro}</p>
-    <ul class="more">
-      {#each t.more as feature}
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6" /></svg>{feature}</li>
-      {/each}
-    </ul>
+    <div class="card more">
+      <p><b class="badge pro">{t.pro}</b>{t.moreInPro}</p>
+      <ul>
+        {#each t.more as feature, i}
+          <li><span class="tile material-icons" aria-hidden="true">{MORE_ICONS[i]}</span>{feature}</li>
+        {/each}
+      </ul>
+    </div>
   </div>
 </div>
 
@@ -306,7 +359,8 @@
     color: inherit;
   }
 
-  input:focus-visible {
+  input:focus-visible,
+  button:focus-visible {
     outline: 2px solid var(--green);
     outline-offset: 2px;
   }
@@ -341,7 +395,7 @@
     align-items: flex-end;
     justify-content: center;
     min-height: 3.3rem;
-    margin-bottom: 14px;
+    margin-bottom: 4px;
     line-height: 1.4;
     text-align: center;
     text-wrap: balance;
@@ -352,7 +406,66 @@
     margin-inline-end: 8px;
   }
 
-  /* ---- Phone: its lower end is cut off, the cards lie on top ---- */
+  /* ---- Progress: one part per step, as in stories ---- */
+  .progress {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 276px;
+    max-width: 100%;
+    margin: 0 auto 8px;
+  }
+
+  .progress > i {
+    flex: 1;
+    height: 4px;
+    overflow: hidden;
+    border-radius: 2px;
+    background: #34413a;
+  }
+
+  .progress > i > i {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: 2px;
+    background: var(--green);
+  }
+
+  .progress .done {
+    width: 100%;
+  }
+
+  .progress .now {
+    animation: fill linear forwards;
+  }
+
+  .progress.paused .now {
+    animation-play-state: paused;
+  }
+
+  .progress button {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    margin-inline: 2px -8px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    cursor: pointer;
+  }
+
+  .progress button:hover {
+    color: #fff;
+  }
+
+  .progress .material-icons {
+    font-size: 20px;
+  }
+
+  /* ---- Phone: on small screens its lower end fades out, to keep the page short. The cards lie on top ---- */
   .stage {
     position: relative;
     width: min(340px, 100%);
@@ -369,6 +482,7 @@
     padding: 4px;
     border-radius: 38px;
     background: var(--frame);
+    mask-image: linear-gradient(#000 330px, transparent 418px);
   }
 
   .screen {
@@ -606,8 +720,7 @@
     font-size: 1.125rem;
   }
 
-  .shot b svg,
-  .more svg {
+  .shot b svg {
     flex: none;
     width: 18px;
     fill: none;
@@ -754,29 +867,45 @@
     background: #0e1310;
   }
 
-  .more-title {
+  .more {
+    margin-top: 12px;
+    padding: 14px;
+  }
+
+  .more p {
     display: flex;
     align-items: center;
     gap: 8px;
-    margin-top: 20px;
     font-weight: 700;
   }
 
-  .more {
+  .more ul {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px 14px;
-    margin: 12px 0 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 10px;
+    margin: 14px 0 0;
     padding: 0;
     list-style: none;
-    font-size: 0.9375rem;
-    line-height: 1.3;
-    color: #c9cfca;
   }
 
   .more li {
     display: flex;
-    gap: 8px;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.25;
+    color: #dfe5e0;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+
+  .more .tile {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    font-size: 19px;
+    overflow-wrap: normal;
   }
 
   /* ---- Wide screens: phone and switches next to each other ---- */
@@ -785,13 +914,22 @@
       display: grid;
       width: auto;
       margin: 0;
-      grid-template-columns: 340px 340px;
-      gap: 28px;
+      grid-template-columns: 316px 330px;
+      gap: 24px;
       align-items: center;
     }
 
     .stage {
-      height: 560px;
+      height: 576px;
+    }
+
+    .phone {
+      height: 576px;
+      mask-image: none;
+    }
+
+    .cards {
+      bottom: 22px;
     }
 
     .lock .clock,
@@ -804,11 +942,7 @@
     }
 
     .message {
-      height: 560px;
-    }
-
-    .message p {
-      font-size: 2.6rem;
+      height: 568px;
     }
 
     .settings {
@@ -824,6 +958,12 @@
     40%,
     80% {
       transform: translateX(8px);
+    }
+  }
+
+  @keyframes fill {
+    to {
+      width: 100%;
     }
   }
 

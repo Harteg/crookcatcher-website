@@ -46,7 +46,9 @@
         "Copia en Google Drive",
         "Alarma",
         "Sin anuncios"
-      ]
+      ],
+      "pause": "Pausar animación",
+      "play": "Reproducir animación"
     }
   },
   "timeline": {
@@ -55,16 +57,16 @@
     "alt": "Historial de CrookCatcher con desbloqueos fallidos e intrusiones, cada uno con fotos, hora y lugar",
     "points": [
       {
-        "title": "Eventos etiquetados",
-        "text": "Ve de un vistazo si fue un desbloqueo fallido o una intrusión."
+        "title": "Funciona sin internet",
+        "text": "Las fotos se guardan en el teléfono. El correo se envía cuando vuelve la conexión."
       },
       {
-        "title": "Fotos + video",
-        "text": "Fotos del intruso en cada intento, y video con sonido en Pro."
+        "title": "Tú pones el límite",
+        "text": "Elige si se activa tras 1, 2, 3, 4 o 5 intentos fallidos."
       },
       {
-        "title": "Seguro fuera del teléfono",
-        "text": "Pro guarda una copia de las pruebas en Google Drive, aunque el teléfono ya no esté."
+        "title": "Discreta",
+        "text": "Las notificaciones se ocultan hasta que desbloqueas."
       }
     ],
     "log": {
@@ -112,6 +114,14 @@
         "text": "Una alerta aunque adivinen el código."
       },
       {
+        "title": "Pantalla de inicio falsa",
+        "text": "Cree que logró entrar."
+      },
+      {
+        "title": "Mostrar un mensaje",
+        "text": "Tu texto, con tu imagen o su foto."
+      },
+      {
         "title": "Cámara trasera",
         "text": "Mira dónde está el teléfono, no solo quién lo tiene."
       },
@@ -120,12 +130,12 @@
         "text": "Las pruebas quedan a salvo aunque el teléfono ya no esté."
       },
       {
-        "title": "Difícil de quitar",
-        "text": "El bloqueo de la app impide que alguien la desactive."
+        "title": "Alarma",
+        "text": "Ahuyenta al ladrón."
       },
       {
-        "title": "Alarma y mensaje en la pantalla de bloqueo",
-        "text": "Ahuyenta al ladrón o pide que te devuelvan el teléfono."
+        "title": "Difícil de quitar",
+        "text": "El bloqueo de la app impide que alguien la desactive."
       }
     ],
     "trial": "Prueba Pro gratis durante 7 días.",
@@ -169,12 +179,36 @@
         "answer": "CrookCatcher toma una foto del intruso con la cámara frontal, registra la ubicación GPS si está disponible y te la envía por correo. Con Pro también puede grabar video, usar la cámara trasera, hacer sonar una alarma y mostrar una pantalla de inicio falsa."
       },
       {
+        "question": "¿CrookCatcher es gratis?",
+        "answer": "Sí. La versión gratuita toma la foto tras una contraseña, un PIN o un patrón incorrectos, registra la ubicación GPS y te envía enseguida la foto y la ubicación por correo. Pro agrega extras como video y copia de seguridad en Google Drive."
+      },
+      {
+        "question": "¿Funciona sin internet?",
+        "answer": "Sí. CrookCatcher toma las fotos del intruso, las guarda en el teléfono y envía las alertas cuando vuelve la conexión a internet."
+      },
+      {
+        "question": "¿CrookCatcher gasta mucha batería?",
+        "answer": "No. CrookCatcher solo se activa cuando detecta un PIN, patrón o contraseña incorrectos, y en reposo usa muy poca batería."
+      },
+      {
+        "question": "¿Qué pasa si restablezco el teléfono a los valores de fábrica?",
+        "answer": "Al restablecer el teléfono a los valores de fábrica, CrookCatcher se desinstala. Te recomendamos pasarte a Pro y activar la copia en Google Drive para que tus pruebas queden seguras en la nube."
+      },
+      {
+        "question": "¿Cómo veo las fotos y los videos capturados?",
+        "answer": "Todas las fotos y los videos se guardan en tu dispositivo y puedes verlos en la app. También se envían a tu correo automáticamente. Los usuarios Pro pueden además subirlos a Google Drive para verlos desde cualquier dispositivo."
+      },
+      {
+        "question": "¿Cómo se mantiene discreto CrookCatcher?",
+        "answer": "Las notificaciones se ocultan hasta que desbloqueas. Con Pro, además, puedes personalizar el asunto de los correos y la propia app se protege con un patrón, para que nadie pueda abrirla ni desactivarla."
+      },
+      {
         "question": "¿Cuándo se activa CrookCatcher?",
         "answer": "Puedes configurar cuántos intentos fallidos de desbloqueo (PIN, patrón o contraseña incorrectos) deben ocurrir antes de que CrookCatcher se active. Al llegar a ese número, toma fotos, graba videos (Pro) y envía alertas según tu configuración."
       },
       {
-        "question": "¿CrookCatcher es gratis?",
-        "answer": "Sí. La versión gratuita toma la foto tras una contraseña, un PIN o un patrón incorrectos, registra la ubicación GPS y te envía enseguida la foto y la ubicación por correo. Pro agrega extras como video y copia de seguridad en Google Drive."
+        "question": "¿Cómo funciona la detección de intrusión? (Pro)",
+        "answer": "Si alguien falla con el PIN, patrón o contraseña pero termina adivinándolo, la detección de intrusión igual toma fotos y envía alertas, para que atrapes a los ladrones que logran desbloquear el teléfono."
       },
       {
         "question": "¿Qué funciones adicionales ofrece Pro?",
@@ -185,36 +219,12 @@
         "answer": "El precio de CrookCatcher Pro varía según tu país de residencia. Puedes ver el precio exacto para tu región directamente en la app. El plan anual incluye una prueba gratis de 7 días."
       },
       {
-        "question": "¿Cómo veo las fotos y los videos capturados?",
-        "answer": "Todas las fotos y los videos se guardan en tu dispositivo y puedes verlos en la app. También se envían a tu correo automáticamente. Los usuarios Pro pueden además subirlos a Google Drive para verlos desde cualquier dispositivo."
-      },
-      {
-        "question": "¿Funciona sin internet?",
-        "answer": "Sí. CrookCatcher toma las fotos del intruso, las guarda en el teléfono y envía las alertas cuando vuelve la conexión a internet."
-      },
-      {
-        "question": "¿Cómo se mantiene discreto CrookCatcher?",
-        "answer": "Las notificaciones se ocultan hasta que desbloqueas. Con Pro, además, puedes personalizar el asunto de los correos y la propia app se protege con un patrón, para que nadie pueda abrirla ni desactivarla."
-      },
-      {
-        "question": "¿Cómo funciona la detección de intrusión? (Pro)",
-        "answer": "Si alguien falla con el PIN, patrón o contraseña pero termina adivinándolo, la detección de intrusión igual toma fotos y envía alertas, para que atrapes a los ladrones que logran desbloquear el teléfono."
-      },
-      {
         "question": "¿Puedo personalizar las notificaciones de alerta?",
         "answer": "De forma predeterminada, las notificaciones se ocultan hasta que se desbloquea el teléfono. Los usuarios Pro también pueden personalizar el asunto de los correos y mostrar un mensaje personalizado en la pantalla de bloqueo cuando se activa una alerta."
       },
       {
-        "question": "¿CrookCatcher gasta mucha batería?",
-        "answer": "No. CrookCatcher solo se activa cuando detecta un PIN, patrón o contraseña incorrectos, y en reposo usa muy poca batería."
-      },
-      {
         "question": "¿Está protegida mi privacidad?",
         "answer": "CrookCatcher solo captura fotos y videos durante intentos fallidos de desbloqueo. Las alertas se envían desde tu propia cuenta de Gmail: nunca vemos tus fotos. Usamos datos analíticos para mejorar la app; consulta la política de privacidad para más detalles."
-      },
-      {
-        "question": "¿Qué pasa si restablezco el teléfono a los valores de fábrica?",
-        "answer": "Al restablecer el teléfono a los valores de fábrica, CrookCatcher se desinstala. Te recomendamos pasarte a Pro y activar la copia en Google Drive para que tus pruebas queden seguras en la nube."
       },
       {
         "question": "¿Cómo maneja CrookCatcher los permisos de mi correo?",

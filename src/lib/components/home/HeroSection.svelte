@@ -241,13 +241,19 @@
       padding: 88px 0 40px;
     }
 
+    /* As wide as the header and the sections below, so their edges line up */
     .hero .hero-grid {
       width: 100%;
-      max-width: 1240px;
+      gap: 40px;
     }
 
     .hero-title {
-      font-size: clamp(2.6rem, 4.2vw, 3.75rem);
+      font-size: 3.25rem;
+    }
+
+    /* The other languages need more words */
+    :global(html:not([lang='en'])) .hero-title {
+      font-size: 2.75rem;
     }
 
   }

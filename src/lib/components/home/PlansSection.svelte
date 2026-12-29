@@ -25,7 +25,7 @@
   };
 
   // In the order of content.items
-  const ICONS = ['videocam', 'security', 'camera_rear', 'cloud_upload', 'lock', 'campaign'];
+  const ICONS = ['videocam', 'security', 'home', 'chat_bubble', 'camera_rear', 'cloud_upload', 'volume_up', 'lock'];
 
   // Prices come from /api/price after load (the page itself is prerendered and shared by all
   // countries). Until then, and for countries without a price, the fallback text shows.
