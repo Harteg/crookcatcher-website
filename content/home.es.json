@@ -33,20 +33,15 @@
       "fakeTitle": "Pantalla de inicio falsa",
       "fakeText": "Cree que logró entrar",
       "messageTitle": "Mostrar un mensaje",
-      "messageText": "Dile algo",
+      "messageText": "Tu texto, con tu imagen o su foto",
       "alarmTitle": "Alarma",
       "alarmText": "Reproduce un sonido",
-      "messageLabel": "Tu mensaje",
-      "messages": [
-        "¡Devuélveme mi teléfono!",
-        "¡Sonríe! Te han fotografiado",
-        "Buen intento"
-      ],
       "photoTaken": "Foto tomada",
       "anotherPhoto": "Otra foto tomada",
       "frontCamera": "cámara frontal",
       "toYou": "para ti",
-      "alarmFull": "Alarma a todo volumen"
+      "alarmFull": "Alarma a todo volumen",
+      "message": "¡Devuélveme mi teléfono!"
     }
   },
   "spotlight": {

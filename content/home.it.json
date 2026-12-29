@@ -33,20 +33,15 @@
       "fakeTitle": "Schermata iniziale falsa",
       "fakeText": "Crede di essere entrato",
       "messageTitle": "Mostra un messaggio",
-      "messageText": "Digli qualcosa",
+      "messageText": "Il tuo testo, sulla tua immagine o sulla sua foto",
       "alarmTitle": "Allarme",
       "alarmText": "Riproduce un suono",
-      "messageLabel": "Il tuo messaggio",
-      "messages": [
-        "Ridammi il mio telefono!",
-        "Sorridi! Sei stato fotografato",
-        "Bel tentativo"
-      ],
       "photoTaken": "Foto scattata",
       "anotherPhoto": "Altra foto scattata",
       "frontCamera": "fotocamera anteriore",
       "toYou": "a te",
-      "alarmFull": "Allarme al massimo volume"
+      "alarmFull": "Allarme al massimo volume",
+      "message": "Ridammi il mio telefono!"
     }
   },
   "spotlight": {

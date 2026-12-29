@@ -33,20 +33,15 @@
       "fakeTitle": "شاشة رئيسية مزيفة",
       "fakeText": "يظن أنه دخل",
       "messageTitle": "عرض رسالة",
-      "messageText": "قل له شيئًا",
+      "messageText": "نصك على صورتك أو على صورته",
       "alarmTitle": "الإنذار",
       "alarmText": "يشغّل صوتًا",
-      "messageLabel": "رسالتك",
-      "messages": [
-        "أعد لي هاتفي!",
-        "ابتسم! لقد تم تصويرك",
-        "محاولة جيدة"
-      ],
       "photoTaken": "تم التقاط صورة",
       "anotherPhoto": "التُقطت صورة أخرى",
       "frontCamera": "الكاميرا الأمامية",
       "toYou": "إليك",
-      "alarmFull": "إنذار بأعلى صوت"
+      "alarmFull": "إنذار بأعلى صوت",
+      "message": "أعد لي هاتفي!"
     }
   },
   "spotlight": {

@@ -41,7 +41,7 @@
     photo: 3200,
     fake: 2800,
     tap: 3000,
-    message: 3400,
+    message: 4600,
     mail: 6000
   };
   const PLAYS = 2; // then it rests on the email, so it doesn't keep pulling at the reader
@@ -49,7 +49,6 @@
   let fakeHome = false;
   let showMessage = false;
   let alarm = false;
-  let message = t.messages[0];
 
   let step: Step = 'lock';
   let round = 1;
@@ -77,7 +76,8 @@
     message: t.messageHint,
     mail: t.mail
   }[step];
-  $: badge = ['fake', 'tap', 'message'].includes(step) || (step === 'photo' && alarm) ? 'pro' : reacting ? 'free' : '';
+  // No FREE once a Pro feature is on: its photos and emails are part of Pro
+  $: badge = ['fake', 'tap', 'message'].includes(step) || (step === 'photo' && alarm) ? 'pro' : reacting && !(fakeHome || showMessage || alarm) ? 'free' : '';
 
   // --- The animation ---
   let timers: ReturnType<typeof setTimeout>[] = [];
@@ -180,13 +180,6 @@
     }
   }
 
-  /** Picking or typing a message shows it straight away. */
-  function setMessage(text: string) {
-    message = text;
-    stopSiren();
-    restart('message');
-  }
-
   const onHide = () => document.hidden && stopSiren();
 
   onMount(() => {
@@ -251,7 +244,8 @@
               </div>
             </div>
           {:else if screen === 'message'}
-            <div class="message"><p>{message || t.messages[0]}</p></div>
+            <!-- As in the app: black until the photo is saved, then their own face behind the text -->
+            <div class="message"><img src={PHOTOS[0]} alt="" width="320" height="380" /><p>{t.message}</p></div>
           {:else}
             <div class="home">
               <strong class="clock">{clock}</strong>
@@ -322,20 +316,6 @@
         <span class="text"><b>{t.messageTitle}</b><small><i class="badge pro">{t.pro}</i>{t.messageText}</small></span>
         <input type="checkbox" role="switch" bind:checked={showMessage} on:change={() => switched('message', showMessage)} />
       </label>
-      {#if showMessage}
-        <div class="message-edit">
-          <input
-            type="text"
-            maxlength="60"
-            value={message}
-            on:input={(e) => setMessage(e.currentTarget.value)}
-            aria-label={t.messageLabel}
-          />
-          <div class="presets">
-            {#each t.messages as m}<button class:on={message === m} on:click={() => setMessage(m)}>{m}</button>{/each}
-          </div>
-        </div>
-      {/if}
       <label class="row">
         <span class="tile material-icons">volume_up</span>
         <span class="text"><b>{t.alarmTitle}</b><small><i class="badge pro">{t.pro}</i>{t.alarmText}</small></span>
@@ -372,14 +352,6 @@
     color: inherit;
   }
 
-  button {
-    font: inherit;
-    color: inherit;
-    border: 0;
-    cursor: pointer;
-  }
-
-  button:focus-visible,
   input:focus-visible {
     outline: 2px solid var(--green);
     outline-offset: 2px;
@@ -598,6 +570,7 @@
   }
 
   .message {
+    position: relative;
     display: grid;
     place-items: center;
     height: 420px;
@@ -609,7 +582,19 @@
     background: #050706;
   }
 
+  .message img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
+    animation: photo 0.4s 1.1s backwards;
+  }
+
   .message p {
+    position: relative;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8);
     font-size: 2.2rem;
     font-weight: 700;
     line-height: 1.14;
@@ -780,8 +765,7 @@
     cursor: pointer;
   }
 
-  .row + .row,
-  .message-edit + .row {
+  .row + .row {
     border-top: 1.5px solid var(--line);
   }
 
@@ -845,37 +829,6 @@
     background: #0e1310;
   }
 
-  .message-edit {
-    padding: 0 0 14px;
-  }
-
-  .message-edit input {
-    width: 100%;
-    padding: 11px 14px;
-    border: 1px solid #45574d;
-    border-radius: 12px;
-    background: #18201b;
-    color: #fff;
-    font: inherit;
-    font-size: 16px;
-  }
-  .presets {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-top: 8px;
-  }
-  .presets button {
-    padding: 7px 12px;
-    border-radius: 999px;
-    background: #222d27;
-    font-size: 0.875rem;
-  }
-  .presets button.on {
-    background: #5ee08f;
-    color: #0e1310;
-  }
-
   /* ---- Wide screens: phone and switches next to each other ---- */
   @media (min-width: 1200px) {
     .demo {
@@ -930,6 +883,12 @@
     }
   }
 
+  @keyframes photo {
+    from {
+      opacity: 0;
+    }
+  }
+
   @keyframes appear {
     from {
       opacity: 0;
@@ -947,6 +906,7 @@
     .shake,
     .home,
     .message,
+    .message img,
     .wave i,
     .camera.shooting circle {
       animation: none;

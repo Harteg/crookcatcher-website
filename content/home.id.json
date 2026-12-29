@@ -33,20 +33,15 @@
       "fakeTitle": "Layar beranda palsu",
       "fakeText": "Mereka mengira berhasil masuk",
       "messageTitle": "Tampilkan pesan",
-      "messageText": "Sampaikan sesuatu",
+      "messageText": "Teksmu, dengan gambarmu atau foto mereka",
       "alarmTitle": "Alarm",
       "alarmText": "Membunyikan suara",
-      "messageLabel": "Pesanmu",
-      "messages": [
-        "Kembalikan ponselku!",
-        "Senyum! Kamu sudah difoto",
-        "Usaha yang bagus"
-      ],
       "photoTaken": "Foto diambil",
       "anotherPhoto": "Foto lain diambil",
       "frontCamera": "kamera depan",
       "toYou": "kepadamu",
-      "alarmFull": "Alarm dengan volume penuh"
+      "alarmFull": "Alarm dengan volume penuh",
+      "message": "Kembalikan ponselku!"
     }
   },
   "spotlight": {

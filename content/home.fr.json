@@ -33,20 +33,15 @@
       "fakeTitle": "Écran d'accueil factice",
       "fakeText": "La personne croit être entrée",
       "messageTitle": "Afficher le message",
-      "messageText": "Dites-lui quelque chose",
+      "messageText": "Votre texte, sur votre image ou sa photo",
       "alarmTitle": "Alarme",
       "alarmText": "Joue un son",
-      "messageLabel": "Votre message",
-      "messages": [
-        "Rends-moi mon téléphone !",
-        "Souriez ! Vous avez été photographié",
-        "Bien essayé"
-      ],
       "photoTaken": "Photo prise",
       "anotherPhoto": "Nouvelle photo prise",
       "frontCamera": "caméra avant",
       "toYou": "à vous",
-      "alarmFull": "Alarme à plein volume"
+      "alarmFull": "Alarme à plein volume",
+      "message": "Rends‑moi mon téléphone !"
     }
   },
   "spotlight": {

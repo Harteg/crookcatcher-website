@@ -33,20 +33,15 @@
       "fakeTitle": "Tela inicial falsa",
       "fakeText": "A pessoa acha que entrou",
       "messageTitle": "Mostrar uma mensagem",
-      "messageText": "Deixe um recado",
+      "messageText": "Seu texto, com sua imagem ou a foto da pessoa",
       "alarmTitle": "Alarme",
       "alarmText": "Toca um som",
-      "messageLabel": "Sua mensagem",
-      "messages": [
-        "Devolva meu telefone!",
-        "Sorria! Você foi fotografado",
-        "Boa tentativa"
-      ],
       "photoTaken": "Foto tirada",
       "anotherPhoto": "Mais uma foto tirada",
       "frontCamera": "câmera frontal",
       "toYou": "para você",
-      "alarmFull": "Alarme no volume máximo"
+      "alarmFull": "Alarme no volume máximo",
+      "message": "Devolva meu telefone!"
     }
   },
   "spotlight": {

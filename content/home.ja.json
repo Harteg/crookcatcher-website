@@ -33,20 +33,15 @@
       "fakeTitle": "フェイクホーム画面",
       "fakeText": "解除できたと思わせます",
       "messageTitle": "メッセージを表示する",
-      "messageText": "相手に伝えます",
+      "messageText": "自分の文章を、好きな画像や相手の写真に重ねて表示",
       "alarmTitle": "アラーム",
       "alarmText": "音を鳴らします",
-      "messageLabel": "メッセージ",
-      "messages": [
-        "スマホを返して！",
-        "笑って！写真を撮られました",
-        "惜しかったね"
-      ],
       "photoTaken": "写真を撮影しました",
       "anotherPhoto": "もう1枚撮影しました",
       "frontCamera": "前面カメラ",
       "toYou": "あなた宛て",
-      "alarmFull": "最大音量のアラーム"
+      "alarmFull": "最大音量のアラーム",
+      "message": "スマホを返して！"
     }
   },
   "spotlight": {

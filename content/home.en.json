@@ -33,20 +33,15 @@
       "fakeTitle": "Fake home screen",
       "fakeText": "They think they got in",
       "messageTitle": "Show message",
-      "messageText": "Tell them something",
+      "messageText": "Your own text, on your picture or theirs",
       "alarmTitle": "Alarm",
       "alarmText": "Plays a sound",
-      "messageLabel": "Your message",
-      "messages": [
-        "Give me back my phone!",
-        "Smile! You've been photographed",
-        "Nice try"
-      ],
       "photoTaken": "Photo taken",
       "anotherPhoto": "Another photo taken",
       "frontCamera": "front camera",
       "toYou": "to you",
-      "alarmFull": "Alarm at full volume"
+      "alarmFull": "Alarm at full volume",
+      "message": "Give me back my phone!"
     }
   },
   "spotlight": {

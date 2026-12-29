@@ -33,20 +33,15 @@
       "fakeTitle": "Falscher Startbildschirm",
       "fakeText": "Sieht aus wie entsperrt",
       "messageTitle": "Nachricht anzeigen",
-      "messageText": "Sag der Person etwas",
+      "messageText": "Dein Text, auf deinem Bild oder ihrem Foto",
       "alarmTitle": "Alarm",
       "alarmText": "Spielt einen Ton ab",
-      "messageLabel": "Deine Nachricht",
-      "messages": [
-        "Gib mir mein Handy zurück!",
-        "Lächeln! Du wurdest fotografiert",
-        "Netter Versuch"
-      ],
       "photoTaken": "Foto aufgenommen",
       "anotherPhoto": "Noch ein Foto",
       "frontCamera": "Frontkamera",
       "toYou": "an dich",
-      "alarmFull": "Alarm in voller Lautstärke"
+      "alarmFull": "Alarm in voller Lautstärke",
+      "message": "Gib mir mein Handy zurück!"
     }
   },
   "spotlight": {
