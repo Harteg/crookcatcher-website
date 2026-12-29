@@ -46,7 +46,7 @@
   },
   "timeline": {
     "title": "Cada intento, guardado.",
-    "text": "Cada intento queda guardado en un solo historial en tu teléfono.",
+    "text": "Cuando alguien ingresa un PIN, patrón o contraseña incorrectos, CrookCatcher toma una foto con la cámara frontal, registra la ubicación y te envía todo por correo. Cada intento queda guardado en un solo historial en tu teléfono.",
     "alt": "Historial de CrookCatcher con desbloqueos fallidos e intrusiones, cada uno con fotos, hora y lugar",
     "points": [
       {

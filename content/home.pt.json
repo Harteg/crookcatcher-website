@@ -46,7 +46,7 @@
   },
   "timeline": {
     "title": "Cada tentativa, salva.",
-    "text": "Cada tentativa fica guardada em uma linha do tempo no seu celular.",
+    "text": "Quando alguém digita um PIN, padrão ou senha incorretos, o CrookCatcher tira uma foto com a câmera frontal, registra a localização e envia tudo para o seu e-mail. Cada tentativa fica guardada em uma linha do tempo no seu celular.",
     "alt": "Linha do tempo do CrookCatcher com desbloqueios falhos e invasões, cada um com fotos, horário e local",
     "points": [
       {

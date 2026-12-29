@@ -46,7 +46,7 @@
   },
   "timeline": {
     "title": "Every attempt, saved.",
-    "text": "Each attempt is kept in one timeline on your phone.",
+    "text": "When someone enters a wrong PIN, pattern or password, CrookCatcher takes a photo with the front camera, records the location and emails both to you. Each attempt is kept in one timeline on your phone.",
     "alt": "CrookCatcher app timeline of failed unlocks and break-ins, each with photos, time and location",
     "points": [
       {

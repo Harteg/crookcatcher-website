@@ -46,7 +46,7 @@
   },
   "timeline": {
     "title": "Chaque tentative, enregistrée.",
-    "text": "Chaque tentative est conservée dans un seul historique sur votre téléphone.",
+    "text": "Quand quelqu'un saisit un mauvais code PIN, schéma ou mot de passe, CrookCatcher prend une photo avec la caméra avant, enregistre la position et vous envoie le tout par e-mail. Chaque tentative est conservée dans un seul historique sur votre téléphone.",
     "alt": "Historique CrookCatcher des déverrouillages ratés et des intrusions, chacun avec photos, heure et lieu",
     "points": [
       {

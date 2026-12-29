@@ -46,7 +46,7 @@
   },
   "timeline": {
     "title": "Setiap percobaan, tersimpan.",
-    "text": "Setiap percobaan disimpan dalam satu linimasa di ponselmu.",
+    "text": "Saat seseorang memasukkan PIN, pola, atau sandi yang salah, CrookCatcher mengambil foto dengan kamera depan, mencatat lokasi, dan mengirim keduanya ke emailmu. Setiap percobaan disimpan dalam satu linimasa di ponselmu.",
     "alt": "Linimasa aplikasi CrookCatcher berisi percobaan membuka kunci yang gagal dan pembobolan, masing-masing dengan foto, waktu, dan lokasi",
     "points": [
       {

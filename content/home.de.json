@@ -46,7 +46,7 @@
   },
   "timeline": {
     "title": "Jeder Versuch gespeichert.",
-    "text": "Alle Versuche landen in einer Zeitleiste auf deinem Handy.",
+    "text": "Wenn jemand eine falsche PIN, ein falsches Muster oder ein falsches Passwort eingibt, macht CrookCatcher ein Foto mit der Frontkamera, speichert den Standort und schickt dir beides per E-Mail. Alle Versuche landen in einer Zeitleiste auf deinem Handy.",
     "alt": "Zeitleiste der CrookCatcher-App mit fehlgeschlagenen Entsperrversuchen und Einbrüchen, jeweils mit Fotos, Uhrzeit und Standort",
     "points": [
       {
