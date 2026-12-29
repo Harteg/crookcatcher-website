@@ -117,5 +117,12 @@
       "4,6★ · 90 ribu+ rating",
       "12 juta+ unduhan"
     ]
+  },
+  "error": {
+    "notFoundTitle": "Halaman ini dicuri.",
+    "notFoundText": "Atau tautannya salah. Bagian lain situs ini masih ada.",
+    "home": "Ke beranda",
+    "otherTitle": "Terjadi kesalahan.",
+    "otherText": "Coba lagi sebentar lagi."
   }
 }

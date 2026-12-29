@@ -117,5 +117,12 @@
       "4,6★ · más de 90 mil calificaciones",
       "Más de 12 millones de descargas"
     ]
+  },
+  "error": {
+    "notFoundTitle": "Se robaron esta página.",
+    "notFoundText": "O el enlace es incorrecto. El resto del sitio sigue aquí.",
+    "home": "Ir a la página de inicio",
+    "otherTitle": "Algo salió mal.",
+    "otherText": "Inténtalo de nuevo en un momento."
   }
 }

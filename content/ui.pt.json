@@ -117,5 +117,12 @@
       "4,6★ · mais de 90 mil avaliações",
       "Mais de 12 milhões de downloads"
     ]
+  },
+  "error": {
+    "notFoundTitle": "Esta página foi roubada.",
+    "notFoundText": "Ou o link está errado. O resto do site continua aqui.",
+    "home": "Ir para a página inicial",
+    "otherTitle": "Algo deu errado.",
+    "otherText": "Tente de novo em instantes."
   }
 }

@@ -1,51 +1,73 @@
-<script>
-    import Header from '$lib/components/Header.svelte';
-    import Footer from '$lib/components/Footer.svelte';
+<script lang="ts">
+  import { page } from '$app/stores';
+  import Header from '$lib/components/Header.svelte';
+  import Footer from '$lib/components/Footer.svelte';
+  import Crook from '$lib/components/lockdemo/Crook.svelte';
+  import { localizePath } from '$lib/i18n';
+
+  $: t = $page.data.ui.error;
+  $: missing = $page.status === 404;
 </script>
 
+<svelte:head>
+  <title>{missing ? t.notFoundTitle : t.otherTitle}</title>
+  <meta name="robots" content="noindex" />
+</svelte:head>
+
 <header class="app-header">
-    <Header/>
+  <Header />
 </header>
 
-<main class="error-container">
-    <h1>404</h1>
-    <p>Page not found</p>
-    <a href="/">Go Home</a>
+<main>
+  {#if missing}<div class="photo" aria-hidden="true"><Crook pose={1} /></div>{/if}
+  <h1>{missing ? t.notFoundTitle : t.otherTitle}</h1>
+  <p>{missing ? t.notFoundText : t.otherText}</p>
+  <a href={localizePath('/', $page.data.locale)}>{t.home}</a>
 </main>
 
-<Footer/>
-
+<Footer />
 
 <style>
-    h1 {
-        font-size: 2rem;
-        margin-bottom: 1rem;
-    }
-    
-    p {
-        margin-bottom: 2rem;
-    }
-    
-    a {
-        color: var(--color-primary);
-        text-decoration: none;
-        padding: 0.5rem 1rem;
-        border: 1px solid var(--color-primary);
-        border-radius: 4px;
-        transition: all 0.2s;
-    }
-    
-    a:hover {
-        background: var(--color-primary);
-        color: var(--color-dark-bg);
-    }
-    
-    :global(.error-container) {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        min-height: 60vh;
-    }
-</style> 
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    padding: 72px 20px 56px;
+    text-align: center;
+  }
+
+  .photo {
+    width: 180px;
+    aspect-ratio: 4 / 5;
+    margin-bottom: 32px;
+    overflow: hidden;
+    border: 8px solid #fff;
+    border-bottom-width: 32px;
+    border-radius: 6px;
+    transform: rotate(-4deg);
+  }
+
+  h1 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  p {
+    margin: 0 0 28px;
+    font-size: 1.125rem;
+    color: var(--color-secondary);
+  }
+
+  a {
+    padding: 14px 26px;
+    border-radius: 999px;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-weight: 700;
+    text-decoration: none;
+  }
+</style>

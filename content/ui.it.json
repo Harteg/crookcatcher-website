@@ -117,5 +117,12 @@
       "4,6★ · oltre 90.000 valutazioni",
       "Oltre 12 milioni di download"
     ]
+  },
+  "error": {
+    "notFoundTitle": "Questa pagina è stata rubata.",
+    "notFoundText": "Oppure il link è sbagliato. Il resto del sito è ancora qui.",
+    "home": "Vai alla home",
+    "otherTitle": "Qualcosa è andato storto.",
+    "otherText": "Riprova tra un momento."
   }
 }

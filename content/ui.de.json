@@ -117,5 +117,12 @@
       "4,6★ · 90.000+ Bewertungen",
       "12 Mio.+ Downloads"
     ]
+  },
+  "error": {
+    "notFoundTitle": "Diese Seite wurde gestohlen.",
+    "notFoundText": "Oder der Link stimmt nicht. Der Rest der Website ist noch da.",
+    "home": "Zur Startseite",
+    "otherTitle": "Etwas ist schiefgelaufen.",
+    "otherText": "Bitte versuche es gleich noch einmal."
   }
 }

@@ -117,5 +117,12 @@
       "4,6★ · plus de 90 000 notes",
       "Plus de 12 millions de téléchargements"
     ]
+  },
+  "error": {
+    "notFoundTitle": "Cette page a été volée.",
+    "notFoundText": "Ou le lien est incorrect. Le reste du site est toujours là.",
+    "home": "Aller à l'accueil",
+    "otherTitle": "Une erreur est survenue.",
+    "otherText": "Réessayez dans un instant."
   }
 }

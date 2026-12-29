@@ -43,6 +43,11 @@ export function trackPlayClick(position: string, campaign: string) {
 	});
 }
 
+/** Any other Google Analytics event, e.g. trackEvent('lock_demo', 'fake_home') for the homepage demo. */
+export function trackEvent(name: string, label: string) {
+	(window as any).gtag?.('event', name, { event_label: label });
+}
+
 type PageLike ={ route: { id: string | null }; params: Record<string, string>; data: Record<string, any> };
 
 /**

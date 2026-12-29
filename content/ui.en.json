@@ -117,5 +117,12 @@
       "4.6★ · 90K+ ratings",
       "12M+ downloads"
     ]
+  },
+  "error": {
+    "notFoundTitle": "This page was stolen.",
+    "notFoundText": "Or the link is wrong. The rest of the site is still here.",
+    "home": "Go to the homepage",
+    "otherTitle": "Something went wrong.",
+    "otherText": "Please try again in a moment."
   }
 }
