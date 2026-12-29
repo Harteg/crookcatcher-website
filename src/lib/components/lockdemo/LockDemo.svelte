@@ -1,19 +1,15 @@
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte';
   import { fade, fly } from 'svelte/transition';
-  import { pushState } from '$app/navigation';
   import { page } from '$app/stores';
   import { LOCALE_META, type Locale } from '$lib/i18n';
   import { trackEvent } from '$lib/play-store';
-  import PlayStoreButton from '../PlayStoreButton.svelte';
   import Crook from './Crook.svelte';
   import Map from './Map.svelte';
 
   /**
-   * What CrookCatcher does, played on a phone: wrong PIN, photo, email. It plays by itself, so nobody
-   * has to tap anything to get it. After that, visitors can try it and switch on the Pro reactions.
-   * Wide screens show a phone next to the owner's side (inbox + settings). On phones the demo fills
-   * the screen, so the visitor's own phone plays the part, and the owner's side is a bottom sheet.
+   * What CrookCatcher does, played on a phone: wrong PIN, photo, email. The phone is only an animation.
+   * The switches change what it plays: flipping one restarts it with that feature in it.
    */
 
   /** hero.demo in content/home.*.json. Feature names and messages are the app's own translations. */
@@ -31,90 +27,108 @@
     ['settings', '#45525c']
   ];
 
-  type Screen = 'lock' | 'fake' | 'message';
+  type Step = 'lock' | 'wrong' | 'photo' | 'fake' | 'tap' | 'message' | 'alarm' | 'mail';
 
-  let screen: Screen = 'lock';
-  let pin = '';
-  let wrong = false;
-  let busy = false;
+  const DURATION: Record<Step, number> = {
+    lock: 2400,
+    wrong: 1100,
+    photo: 2300,
+    fake: 2800,
+    tap: 2600,
+    message: 3200,
+    alarm: 3000,
+    mail: 5800
+  };
+  const PLAYS = 2; // then it rests on the email, so it doesn't keep pulling at the reader
 
   let fakeHome = false;
   let showMessage = false;
   let alarm = false;
   let message = t.messages[0];
 
-  let shots: number[] = []; // which crook drawing each photo shows
-  let mail: { time: string } | null = null;
-  let siren = false;
+  let step: Step = 'lock';
+  let round = 1;
+  let started = false;
+  let still = false; // the visitor's device asks for no animations
 
+  let pin = '';
+  let pressed = ''; // the key that lights up
+  let tapped = -1; // the app that is pressed on the fake home screen
   let clock = '';
   let date = '';
-  let full = false;
-  let sheet = false;
   let demoEl: HTMLElement;
   let phoneEl: HTMLElement;
 
+  $: caption = {
+    lock: t.lock,
+    wrong: t.wrong,
+    photo: t.photo,
+    fake: t.fakeHint,
+    tap: t.tapHint,
+    message: t.messageHint,
+    alarm: t.alarmHint,
+    mail: t.mail
+  }[step];
+  // What the phone shows after the wrong PIN stays on screen until the animation starts over
+  $: reacting = !['lock', 'wrong', 'photo'].includes(step);
+  $: screen = reacting && fakeHome ? 'fake' : reacting && showMessage ? 'message' : 'lock';
+
+  // --- The animation ---
   let timers: ReturnType<typeof setTimeout>[] = [];
   const later = (fn: () => void, ms: number) => timers.push(setTimeout(fn, ms));
-  const clearTimers = () => {
+
+  function steps(): Step[] {
+    return [
+      'lock',
+      'wrong',
+      'photo',
+      ...(fakeHome ? (['fake', 'tap'] as const) : []),
+      ...(showMessage ? (['message'] as const) : []),
+      ...(alarm ? (['alarm'] as const) : []),
+      'mail'
+    ];
+  }
+
+  function show(next: Step) {
     timers.forEach(clearTimeout);
     timers = [];
-  };
-
-  // --- The part that plays by itself ---
-  type Step = 'lock' | 'wrong' | 'photo' | 'mail';
-  let auto = true;
-  let step: Step = 'lock';
-  let pressed = ''; // the key that lights up when nobody is touching the phone
-  let started = false;
-  const PLAYS = 2; // then it rests on the email, so it doesn't keep pulling at the reader
-
-  function play(round = 1) {
-    if (!auto) return;
-    step = 'lock';
-    pin = '';
-    wrong = false;
-    '1254'.split('').forEach((d, i) => later(() => ((pressed = d), (pin += d)), 900 + i * 330));
-    [0, 1, 2, 3].forEach((i) => later(() => (pressed = ''), 1080 + i * 330));
-    later(() => ((wrong = true), (step = 'wrong')), 2400);
-    later(() => ((step = 'photo'), shoot()), 3500);
-    later(() => (step = 'mail'), 5700);
-    if (round < PLAYS) later(() => play(round + 1), 11500);
-  }
-
-  /** The visitor takes over. */
-  function stopAuto() {
-    if (!auto) return;
-    clearTimers();
-    auto = false;
+    stopSiren();
+    step = next;
     pressed = '';
-    pin = '';
-    wrong = false;
+    tapped = -1;
+
+    if (next === 'lock') {
+      pin = '';
+      '1254'.split('').forEach((d, i) => {
+        later(() => ((pressed = d), (pin += d)), 700 + i * 330);
+        later(() => (pressed = ''), 880 + i * 330);
+      });
+    }
+    if (next === 'photo') shoot();
+    if (next === 'tap') {
+      [2, 0].forEach((app, i) => {
+        later(() => ((tapped = app), shoot()), 200 + i * 1200);
+        later(() => (tapped = -1), 450 + i * 1200);
+      });
+    }
+    if (next === 'alarm') startSiren();
+
+    const list = steps();
+    const following = list[list.indexOf(next) + 1];
+    if (following) later(() => show(following), DURATION[next]);
+    else if (round < PLAYS) later(() => (round++, show('lock')), DURATION[next]);
   }
 
-  /** Shows a setting straight away: a wrong PIN enters itself. */
-  function demonstrate() {
-    lockAgain();
-    '1254'.split('').forEach((d, i) => {
-      later(() => ((pressed = d), press(d)), 500 + i * 200);
-      later(() => (pressed = ''), 620 + i * 200);
-    });
+  /** Without animations, the phone goes straight to what the switch does. */
+  function restart(from: Step) {
+    started = true;
+    round = 1;
+    if (still) {
+      timers.forEach(clearTimeout);
+      stopSiren();
+      step = from === 'lock' ? 'mail' : from;
+    } else show(from);
   }
-
-  // --- What the line above the phone says ---
-  $: narrator = auto
-    ? t[step]
-    : siren
-      ? t.alarmHint
-      : screen === 'fake'
-        ? shots.length > 2
-          ? t.tapHint
-          : t.fakeHint
-        : screen === 'message'
-          ? t.messageHint
-          : mail
-            ? t.inboxKnows
-            : t.guess;
 
   /** The ring around the front camera spins while a photo is taken. */
   let shooting = false;
@@ -122,141 +136,59 @@
   function shoot() {
     clearTimeout(shootTimer);
     shooting = true;
-    shootTimer = setTimeout(() => (shooting = false), 1500);
-  }
-
-  function takePhoto() {
-    shots = [...shots, shots.length].slice(-6);
-    shoot();
+    shootTimer = setTimeout(() => (shooting = false), step === 'tap' ? 900 : 1500);
   }
 
   // --- Alarm: a quiet two-tone siren, made in the browser so there is no sound file to load ---
   let audio: AudioContext | null = null;
+  let mayPlaySound = false; // only once, right after the visitor switched the alarm on
 
   function startSiren() {
-    stopSiren();
-    siren = true;
+    if (!mayPlaySound) return;
+    mayPlaySound = false;
     try {
       audio = new AudioContext();
       const osc = audio.createOscillator();
       const gain = audio.createGain();
       osc.type = 'square';
       gain.gain.value = 0.06;
-      for (let i = 0; i < 16; i++) osc.frequency.setValueAtTime(i % 2 ? 660 : 880, audio.currentTime + i * 0.45);
+      for (let i = 0; i < 8; i++) osc.frequency.setValueAtTime(i % 2 ? 660 : 880, audio.currentTime + i * 0.45);
       osc.connect(gain).connect(audio.destination);
       osc.start();
     } catch {
       // No sound available: the pulsing edge still shows the alarm.
     }
-    later(stopSiren, 7000);
   }
 
   function stopSiren() {
-    siren = false;
     audio?.close();
     audio = null;
   }
 
-  // --- The lock screen ---
-  function tap(d: string) {
-    stopAuto();
-    press(d);
-  }
-
-  function press(d: string) {
-    if (busy || screen !== 'lock' || pin.length === 4) return;
-    wrong = false;
-    pin += d;
-    if (pin.length === 4) {
-      busy = true;
-      later(check, 220);
+  // --- The switches ---
+  function switched(name: 'fake_home' | 'message' | 'alarm', on: boolean) {
+    // The app doesn't allow both at once either (config_message_conflict_message).
+    if (on && name === 'fake_home') showMessage = false;
+    if (on && name === 'message') fakeHome = false;
+    if (on) trackEvent('lock_demo', name);
+    mayPlaySound = on && name === 'alarm';
+    restart(still && on ? ({ fake_home: 'fake', message: 'message', alarm: 'alarm' } as const)[name] : 'lock');
+    // On phones the switches are below the phone: bring it back into view
+    if (phoneEl.getBoundingClientRect().top < 64) {
+      demoEl.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
     }
   }
 
-  function check() {
-    wrong = true;
-    navigator.vibrate?.(120);
-    shots = [];
-    takePhoto();
-    later(takePhoto, 500);
-    if (alarm) startSiren();
-    later(() => {
-      pin = '';
-      busy = false;
-      if (fakeHome) screen = 'fake';
-      else if (showMessage) screen = 'message';
-    }, 650);
-    later(sendMail, 1700);
+  /** Picking or typing a message shows it straight away. */
+  function setMessage(text: string) {
+    message = text;
+    restart('message');
   }
 
-  function sendMail() {
-    mail = { time: new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }) };
-    // The first alert opens by itself; after that the visitor may be busy with the fake home screen.
-    if (full && screen === 'lock') sheet = true;
-  }
-
-  function lockAgain() {
-    auto = false;
-    pressed = '';
-    clearTimers();
-    stopSiren();
-    screen = 'lock';
-    pin = '';
-    wrong = false;
-    busy = false;
-    sheet = false;
-  }
-
-  // The app doesn't allow both at once either (config_message_conflict_message).
-  function setFake() {
-    if (fakeHome) showMessage = false;
-    settingChanged('fake_home', fakeHome);
-  }
-  function setMessage() {
-    if (showMessage) fakeHome = false;
-    settingChanged('message', showMessage);
-  }
-  function settingChanged(name: string, on: boolean) {
-    if (on) {
-      trackEvent('lock_demo', name);
-      return demonstrate();
-    }
-    const keepSheet = sheet;
-    lockAgain();
-    sheet = keepSheet;
-  }
-
-  // --- Full screen on phones; Android's back button closes it ---
-  function open() {
-    if (window.matchMedia('(min-width: 1200px)').matches) return;
-    stopAuto();
-    trackEvent('lock_demo', 'open');
-    full = true;
-    pushState('', { lockDemo: true });
-  }
-  function close() {
-    history.back();
-  }
-  function onBack() {
-    if (!full) return;
-    full = false;
-    lockAgain();
-    // Back on the page, the small phone rests on the email
-    mail = null;
-    auto = true;
-    step = 'mail';
-  }
-  $: if (typeof document !== 'undefined') document.documentElement.style.overflow = full ? 'hidden' : '';
-
-  function onKey(e: KeyboardEvent) {
-    if (full && e.key === 'Escape') return sheet ? (sheet = false) : close();
-    if (!demoEl?.contains(document.activeElement)) return;
-    if (/^\d$/.test(e.key)) tap(e.key);
-    else if (e.key === 'Backspace') pin = pin.slice(0, -1);
-  }
   const onHide = () => document.hidden && stopSiren();
 
   onMount(() => {
+    still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const update = () => {
       const now = new Date();
       clock = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
@@ -268,11 +200,9 @@
     // Starts once a quarter of the phone is on screen
     const seen = new IntersectionObserver(
       ([e]) => {
-        if (!e.isIntersecting || started) return;
-        started = true;
+        if (!e.isIntersecting) return;
         seen.disconnect();
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) step = 'mail';
-        else play();
+        if (!started) restart('lock');
       },
       { threshold: 0.25 }
     );
@@ -284,25 +214,19 @@
   });
 
   onDestroy(() => {
-    clearTimers();
+    timers.forEach(clearTimeout);
     clearTimeout(shootTimer);
-    if (typeof document === 'undefined') return;
     stopSiren();
-    document.documentElement.style.overflow = '';
   });
 </script>
 
-<svelte:window on:keydown={onKey} on:popstate={onBack} />
 <svelte:document on:visibilitychange={onHide} />
 
-<div class="demo" class:full bind:this={demoEl}>
+<div class="demo" bind:this={demoEl}>
   <div class="device">
-    <div class="bar">
-      <p class="narrator" aria-live={auto ? 'off' : 'polite'}>{narrator}</p>
-      <button class="close" on:click={close} aria-label={t.close}><span class="material-icons">close</span></button>
-    </div>
+    <p class="narrator">{caption}</p>
 
-    <div class="phone" class:siren bind:this={phoneEl}>
+    <div class="phone" class:siren={step === 'alarm'} bind:this={phoneEl} aria-hidden="true">
       <div class="screen">
         {#if screen === 'lock'}
           <div class="lock">
@@ -310,21 +234,17 @@
               <strong>{clock || '10:35'}</strong>
               <span>{date || ' '}</span>
             </div>
-            <div class="entry" class:shake={wrong}>
-              <p>{wrong ? t.wrongPin : t.enterPin}</p>
-              <div class="dots" class:wrong dir="ltr">
+            <div class="entry" class:shake={step === 'wrong'}>
+              <p>{step === 'lock' ? t.enterPin : t.wrongPin}</p>
+              <div class="dots" class:wrong={step !== 'lock'} dir="ltr">
                 {#each [0, 1, 2, 3] as i}<i class:on={i < pin.length}></i>{/each}
               </div>
             </div>
             <div class="pad" dir="ltr">
-              {#each ['1', '2', '3', '4', '5', '6', '7', '8', '9'] as d}
-                <button class:pressed={pressed === d} on:click={() => tap(d)}>{d}</button>
+              {#each ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0'] as d}
+                <span class:key={d} class:pressed={d && pressed === d}>{d}</span>
               {/each}
-              <span></span>
-              <button on:click={() => tap('0')}>0</button>
-              <button class="ghost" on:click={() => (pin = pin.slice(0, -1))} aria-label={t.delete}>
-                <span class="material-icons">backspace</span>
-              </button>
+              <span><span class="material-icons">backspace</span></span>
             </div>
           </div>
         {:else if screen === 'message'}
@@ -337,33 +257,31 @@
             <div class="when small"><strong>{clock}</strong><span>{date}</span></div>
             <div class="apps">
               {#each APPS as [icon, color], i}
-                <button on:click={() => screen === 'fake' && takePhoto()}>
+                <div class="app" class:tapped={tapped === i}>
                   <span class="app-icon" style="background:{color}"><span class="material-icons">{icon}</span></span>
                   {t.apps[i]}
-                </button>
+                </div>
               {/each}
             </div>
           </div>
         {/if}
       </div>
 
-      <div class="camera" class:shooting aria-hidden="true">
+      <div class="camera" class:shooting>
         <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" pathLength="100" /></svg>
       </div>
-
-      {#if !full}
-        <button class="start" on:click={open} aria-label={t.tryIt}></button>
-      {/if}
     </div>
 
-    {#if auto && step === 'photo'}
-      <div class="snap" in:fly={{ y: -50, duration: 400, delay: 1000 }} out:fade={{ duration: 150 }}><Crook pose={1} /></div>
+    {#if step === 'photo'}
+      <div class="snap" aria-hidden="true" in:fly={{ y: -50, duration: 400, delay: 1000 }} out:fade={{ duration: 150 }}>
+        <Crook pose={1} />
+      </div>
     {/if}
-    {#if auto && step === 'mail'}
+    {#if step === 'mail'}
       <div class="toast" in:fly={{ y: -12, duration: 400 }} out:fade={{ duration: 200 }}>
         <div class="mail-head">
           <span class="avatar"><span class="material-icons">mail</span></span>
-          <span class="from">{t.inbox}</span>
+          <span>{t.inbox}</span>
           <span class="now">{t.now}</span>
         </div>
         <p class="toast-title">{t.mailTitle}</p>
@@ -374,85 +292,44 @@
         </div>
       </div>
     {/if}
-
-    {#if !full}
-      <button class="try" on:click={open}>{t.tryIt}</button>
-    {/if}
-
-    {#if full && !sheet && (mail || screen !== 'lock')}
-      <div class="after" transition:fly={{ y: 40, duration: 220 }}>
-        <button class="again" on:click={() => lockAgain()}>{t.lockAgain}</button>
-        {#if mail}
-          <button class="open-mail" on:click={() => (sheet = true)}>
-            <span class="material-icons">mail</span> {t.seeMail}
-          </button>
-        {/if}
-      </div>
-    {/if}
   </div>
 
-  {#if full && sheet}
-    <button class="scrim" aria-label={t.back} on:click={() => (sheet = false)}></button>
-  {/if}
-
-  <aside class="panel" class:up={sheet} class:has-mail={mail} inert={full && !sheet}>
-    {#if mail}
-      {#key mail}
-        <div class="mail" in:fly={{ y: 24, duration: 320 }}>
-          <div class="mail-head">
-            <span class="avatar"><span class="material-icons">mail</span></span>
-            <span class="from">{t.inbox}</span>
-            <time>{mail.time}</time>
-          </div>
-          <h3>{t.mailTitle}</h3>
-          <div class="shots">
-            {#each shots.slice(-2) as shot}
-              <div class="shot"><Crook pose={shot} /></div>
-            {/each}
-            <div class="shot map">
-              <Map />
-            </div>
-          </div>
-          <p class="punch">{t.punch}</p>
-          <div class="sheet-cta"><PlayStoreButton position="lock_demo" compact /></div>
-        </div>
-      {/key}
-    {/if}
-
-    <div class="settings">
-      <h3>{t.moreTitle}</h3>
-      <div class="row static-row">
-        <span><b>{t.always}</b></span>
-        <span class="tag">{t.free}</span>
-      </div>
-      <label class="row">
-        <span><b>{t.fakeTitle}</b><small>{t.fakeText}</small></span>
-        <span class="tag pro">{t.pro}</span>
-        <input type="checkbox" role="switch" bind:checked={fakeHome} on:change={setFake} />
-      </label>
-      <label class="row">
-        <span><b>{t.messageTitle}</b><small>{t.messageText}</small></span>
-        <span class="tag pro">{t.pro}</span>
-        <input type="checkbox" role="switch" bind:checked={showMessage} on:change={setMessage} />
-      </label>
-      {#if showMessage}
-        <div class="message-edit">
-          <input type="text" maxlength="60" bind:value={message} aria-label={t.messageLabel} />
-          <div class="presets">
-            {#each t.messages as m}<button class:on={message === m} on:click={() => (message = m)}>{m}</button>{/each}
-          </div>
-        </div>
-      {/if}
-      <label class="row">
-        <span><b>{t.alarmTitle}</b><small>{t.alarmText}</small></span>
-        <span class="tag pro">{t.pro}</span>
-        <input type="checkbox" role="switch" bind:checked={alarm} on:change={() => settingChanged('alarm', alarm)} />
-      </label>
-
-      <button class="retry" on:click={() => lockAgain()}>{t.retry}</button>
+  <div class="settings">
+    <h3>{t.moreTitle}</h3>
+    <div class="row static-row">
+      <span><b>{t.always}</b></span>
+      <span class="tag">{t.free}</span>
     </div>
-  </aside>
-
+    <label class="row">
+      <span><b>{t.fakeTitle}</b><small>{t.fakeText}</small></span>
+      <span class="tag pro">{t.pro}</span>
+      <input type="checkbox" role="switch" bind:checked={fakeHome} on:change={() => switched('fake_home', fakeHome)} />
+    </label>
+    <label class="row">
+      <span><b>{t.messageTitle}</b><small>{t.messageText}</small></span>
+      <span class="tag pro">{t.pro}</span>
+      <input type="checkbox" role="switch" bind:checked={showMessage} on:change={() => switched('message', showMessage)} />
+    </label>
+    {#if showMessage}
+      <div class="message-edit">
+        <input
+          type="text"
+          maxlength="60"
+          value={message}
+          on:input={(e) => setMessage(e.currentTarget.value)}
+          aria-label={t.messageLabel}
+        />
+        <div class="presets">
+          {#each t.messages as m}<button class:on={message === m} on:click={() => setMessage(m)}>{m}</button>{/each}
+        </div>
+      </div>
+    {/if}
+    <label class="row">
+      <span><b>{t.alarmTitle}</b><small>{t.alarmText}</small></span>
+      <span class="tag pro">{t.pro}</span>
+      <input type="checkbox" role="switch" bind:checked={alarm} on:change={() => switched('alarm', alarm)} />
+    </label>
+  </div>
 </div>
 
 <style>
@@ -527,10 +404,6 @@
     background: radial-gradient(circle, #5b7f9c 0 10%, #17242e 34%, #020303 62%);
     box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
     pointer-events: none;
-  }
-
-  .full .camera {
-    top: 14px;
   }
 
   .camera svg {
@@ -637,25 +510,19 @@
     gap: min(1.7cqh, 14px) min(5cqw, 22px);
   }
 
-  .pad button {
+  .pad > span {
     display: flex;
     align-items: center;
     justify-content: center;
     height: var(--key);
     padding: 0;
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.13);
     font-size: min(4.6cqh, 28px);
     transition: background 0.15s, border-radius 0.15s;
   }
 
-  .pad button:active {
-    border-radius: 32%;
-    background: rgba(255, 255, 255, 0.35);
-  }
-
-  .pad .ghost {
-    background: none;
+  .pad > .key {
+    background: rgba(255, 255, 255, 0.13);
   }
 
   .pad .material-icons {
@@ -679,7 +546,7 @@
     margin-top: 9cqh;
   }
 
-  .apps button {
+  .app {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -689,8 +556,9 @@
     transition: transform 0.15s;
   }
 
-  .apps button:active {
-    transform: scale(0.88);
+  .app.tapped {
+    transform: scale(0.86);
+    filter: brightness(1.35);
   }
 
   .app-icon {
@@ -729,19 +597,11 @@
     text-shadow: 0 2px 16px #000;
   }
 
-  /* On phones the small phone only plays; one tap anywhere on it opens the real thing */
-  .start {
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    padding: 0;
-  }
-
   .device {
     position: relative;
   }
 
-  .pad button.pressed {
+  .pad > .pressed {
     border-radius: 32%;
     background: rgba(255, 255, 255, 0.5);
   }
@@ -798,178 +658,62 @@
     aspect-ratio: 1.1;
   }
 
-  .try {
-    display: block;
-    min-height: 48px;
-    margin: 16px auto 0;
-    padding: 0 24px;
-    border: 1.5px solid rgba(255, 255, 255, 0.35);
-    border-radius: 999px;
-    font-weight: 700;
+  /* Always room for two lines, so the phone doesn't jump when the text changes */
+  .narrator {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    min-height: 2.7rem;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    line-height: 1.35;
+    text-align: center;
+    text-wrap: balance;
   }
 
   /* The small phone leaves out the clock, so the PIN and the email are on screen before scrolling */
   @media (max-width: 1199px) {
-    .demo:not(.full) .phone {
+    .demo {
+      width: min(340px, 100%);
+      margin: 0 auto;
+      scroll-margin-top: 72px;
+    }
+
+    .phone {
       width: min(320px, 86vw);
       height: 400px;
       aspect-ratio: auto;
     }
 
-    .demo:not(.full) .bar {
-      display: block;
-      margin-bottom: 10px;
-      text-align: center;
-    }
-
-    .demo:not(.full) .close,
-    .demo:not(.full) .lock .when {
+    .lock .when {
       display: none;
     }
 
-    .demo:not(.full) .lock {
+    .lock {
       padding-top: 50px;
     }
 
-    .demo:not(.full) .entry {
+    .entry {
       margin-top: 0;
       font-size: 16px;
     }
 
-    .demo:not(.full) .pad {
+    .pad {
       --key: 56px;
     }
-  }
 
-  .after,
-  .panel {
-    display: none;
-  }
+    .home {
+      padding-top: 46px;
+    }
 
-  .narrator {
-    font-size: 1rem;
-    line-height: 1.35;
-    text-wrap: balance;
-  }
+    .apps {
+      gap: 14px 4px;
+      margin-top: 18px;
+    }
 
-  /* ---- Full screen on a phone ---- */
-  .full {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    background: #050706;
-  }
-
-  .full .device {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    max-width: 520px;
-    margin: 0 auto;
-  }
-
-  .full .bar {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 64px;
-    padding: 8px;
-    padding-inline-start: 20px;
-  }
-
-  .full .narrator {
-    flex: 1;
-  }
-
-  .close {
-    display: grid;
-    place-items: center;
-    width: 48px;
-    height: 48px;
-  }
-
-  .full .phone {
-    flex: 1;
-    width: 100%;
-    min-height: 0;
-    aspect-ratio: auto;
-    padding: 0;
-    border-radius: 28px 28px 0 0;
-    box-shadow: none;
-  }
-
-  .full .screen {
-    border-radius: 28px 28px 0 0;
-  }
-
-  .full .phone.siren::after {
-    inset: 0;
-    border-radius: 28px 28px 0 0;
-  }
-
-  .full .after {
-    display: flex;
-    gap: 10px;
-    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-  }
-
-  .after button {
-    flex: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    min-height: 48px;
-    border-radius: 999px;
-    font-weight: 700;
-    background: #26302b;
-  }
-
-  .after .open-mail {
-    flex: 1.5;
-    background: #5ee08f;
-    color: #0e1310;
-  }
-
-  .after .material-icons {
-    font-size: 20px;
-  }
-
-  .scrim {
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.55);
-  }
-
-  .full .panel {
-    display: block;
-    position: absolute;
-    inset-inline: 0;
-    bottom: 0;
-    max-width: 520px;
-    max-height: 90%;
-    margin: 0 auto;
-    padding: 12px 12px calc(16px + env(safe-area-inset-bottom));
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    border-radius: 28px 28px 0 0;
-    background: #0e1512;
-    transform: translateY(105%);
-    visibility: hidden;
-    transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.35s;
-  }
-
-  .full .panel.up {
-    transform: none;
-    visibility: visible;
-  }
-
-  /* ---- The owner's side: inbox and settings ---- */
-  .mail {
-    padding: 16px;
-    border-radius: 22px;
-    background: #fff;
-    color: #16201a;
+    .app-icon {
+      width: 50px;
+    }
   }
 
   .mail-head {
@@ -995,10 +739,6 @@
     font-size: 16px;
   }
 
-  .mail time {
-    margin-inline-start: auto;
-  }
-
   .shots {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -1011,17 +751,6 @@
     overflow: hidden;
     border-radius: 12px;
     background: #16262b;
-  }
-
-  .mail .punch {
-    margin-top: 14px;
-    color: #16201a;
-    font-family: Nexa, sans-serif;
-    font-size: 1.15rem;
-  }
-
-  .sheet-cta {
-    margin-top: 10px;
   }
 
   .settings {
@@ -1142,25 +871,7 @@
     color: #0e1310;
   }
 
-  .retry {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: 100%;
-    min-height: 48px;
-    margin-top: 16px;
-    border-radius: 999px;
-    font-weight: 700;
-    background: #222d27;
-  }
-
-  .retry {
-    background: #5ee08f;
-    color: #0e1310;
-  }
-
-  /* ---- Wide screens: phone and the owner's side next to each other ---- */
+  /* ---- Wide screens: phone and switches next to each other ---- */
   @media (min-width: 1200px) {
     .demo {
       display: grid;
@@ -1169,50 +880,8 @@
       align-items: start;
     }
 
-    .start,
-    .try,
-    .close,
-    .retry,
-    .sheet-cta {
-      display: none;
-    }
-
-    .bar {
-      display: block;
-      min-height: 3.4rem;
-      text-align: center;
-    }
-
-    .panel {
-      display: block;
-      padding-top: 3.4rem;
-    }
-
-    /* Make room for the email without pushing the settings off the screen */
-    .panel.has-mail {
-      padding-top: 0;
-    }
-
-    .has-mail .row {
-      min-height: 44px;
-      padding: 4px 0;
-    }
-
-    .has-mail .row small {
-      display: none;
-    }
-
-    .has-mail .settings {
-      padding-top: 14px;
-    }
-
-    .has-mail .shot {
-      aspect-ratio: 1;
-    }
-
-    .has-mail .punch {
-      font-size: 1.05rem;
-      line-height: 1.2;
+    .settings {
+      padding-top: 5.4rem;
     }
 
     .phone {
@@ -1269,9 +938,6 @@
     .camera.shooting circle,
     .phone.siren::after {
       animation: none;
-    }
-    .panel {
-      transition: none !important;
     }
   }
 </style>
