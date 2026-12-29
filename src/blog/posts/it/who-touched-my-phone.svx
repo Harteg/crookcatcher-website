@@ -88,5 +88,6 @@ R: Di solito perché il risparmio energetico del telefono ha chiuso l'app in bac
 - [Come fare una foto a chi prova a sbloccare il tuo telefono Android](/it/blog/see-who-tried-to-unlock-your-phone)
 - [Tentativi di sblocco falliti su Android: si possono vedere?](/it/blog/failed-unlock-attempts-android)
 - [Troppi tentativi di sblocco su Samsung: come scoprire chi è stato](/it/blog/samsung-who-tried-to-unlock)
+- [App che scatta foto se sbagli password: le migliori per Android (2027)](/it/blog/best-intruder-selfie-apps-android)
 
 <AppCta position="guide_end" />

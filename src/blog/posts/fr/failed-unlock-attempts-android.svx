@@ -119,5 +119,6 @@ R : CrookCatcher réagit à un mauvais code PIN, schéma ou mot de passe, pas a
 - [Comment savoir qui a essayé de déverrouiller votre téléphone (et obtenir sa photo)](/fr/blog/see-who-tried-to-unlock-your-phone)
 - [Les 5 réglages Android essentiels pour protéger votre téléphone contre le vol](/fr/blog/top_five_settings)
 - [Comment empêcher les voleurs d'éteindre votre téléphone](/fr/blog/block-power-menu)
+- [Application qui prend en photo quand on se trompe de code : les meilleures sur Android (2027)](/fr/blog/best-intruder-selfie-apps-android)
 
 <AppCta position="guide_end" />

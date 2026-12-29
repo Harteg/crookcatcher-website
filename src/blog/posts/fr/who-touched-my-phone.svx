@@ -88,5 +88,6 @@ R : Le plus souvent, l'économiseur de batterie du téléphone a arrêté l'app
 - [Comment savoir qui a essayé de déverrouiller votre téléphone (et obtenir sa photo)](/fr/blog/see-who-tried-to-unlock-your-phone)
 - [Peut-on voir les tentatives de déverrouillage ratées sur Android ?](/fr/blog/failed-unlock-attempts-android)
 - [Trop de tentatives de déverrouillage sur Samsung : qui a essayé ?](/fr/blog/samsung-who-tried-to-unlock)
+- [Application qui prend en photo quand on se trompe de code : les meilleures sur Android (2027)](/fr/blog/best-intruder-selfie-apps-android)
 
 <AppCta position="guide_end" />

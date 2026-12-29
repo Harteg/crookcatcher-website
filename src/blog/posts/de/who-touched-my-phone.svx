@@ -88,5 +88,6 @@ A: Meist hat der Energiesparmodus des Handys die App im Hintergrund beendet, ode
 - [Wer hat versucht, mein Handy zu entsperren? So findest du es heraus (mit Foto)](/de/blog/see-who-tried-to-unlock-your-phone)
 - [Kann man fehlgeschlagene Entsperrversuche unter Android sehen?](/de/blog/failed-unlock-attempts-android)
 - [Zu viele Entsperrversuche auf dem Samsung: So siehst du, wer es war](/de/blog/samsung-who-tried-to-unlock)
+- [App macht Foto bei falscher PIN: die besten Apps für Android (2027)](/de/blog/best-intruder-selfie-apps-android)
 
 <AppCta position="guide_end" />

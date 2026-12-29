@@ -121,5 +121,6 @@ R: CrookCatcher reacciona a un PIN, patrón o contraseña incorrectos, no a los 
 - [Cómo saber quién intentó desbloquear tu teléfono (y obtener su foto)](/es/blog/see-who-tried-to-unlock-your-phone)
 - [Cómo saber quién intentó desbloquear tu Samsung](/es/blog/samsung-who-tried-to-unlock)
 - [5 ajustes antirrobo de Android para activar hoy](/es/blog/top_five_settings)
+- [App que toma foto cuando la contraseña es incorrecta: las mejores para Android (2027)](/es/blog/best-intruder-selfie-apps-android)
 
 <AppCta position="guide_end" />

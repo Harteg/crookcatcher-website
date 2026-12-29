@@ -122,5 +122,6 @@ R: CrookCatcher reagisce a un PIN, una sequenza o una password sbagliati, non ai
 - [Come fare una foto a chi prova a sbloccare il tuo telefono Android](/it/blog/see-who-tried-to-unlock-your-phone)
 - [Antifurto Android: 5 impostazioni da attivare subito](/it/blog/top_five_settings)
 - [Come impedire lo spegnimento del telefono dalla schermata di blocco](/it/blog/block-power-menu)
+- [App che scatta foto se sbagli password: le migliori per Android (2027)](/it/blog/best-intruder-selfie-apps-android)
 
 <AppCta position="guide_end" />

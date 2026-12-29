@@ -1,0 +1,121 @@
+---
+title: "Application qui prend en photo quand on se trompe de code : les meilleures sur Android (2027)"
+subtitle: "Cinq applications de selfie de l'intrus comparées sur un point : ce que devient la photo"
+dateUpdated: '2026-12-28'
+datePublished: '2026-12-28'
+description: "Une application de selfie de l'intrus prend une photo quand quelqu'un saisit un mauvais code sur votre téléphone Android. CrookCatcher, Lockwatch, WTMP, Third Eye et Hidden Eye comparées : où va la photo, téléchargements et notes."
+image: '/images/blog/best-intruder-selfie-apps-android-header-fr.png'
+imageAlt: "Une photo en cas de mauvais code : les meilleures applications Android en 2027. Cinq applications comparées sur ce que devient la photo."
+published: true
+---
+
+<script>
+  import AppCta from '$lib/components/AppCta.svelte';
+</script>
+
+**Une application de selfie de l'intrus prend une photo avec la caméra frontale quand quelqu'un saisit un mauvais code PIN, schéma ou mot de passe sur votre téléphone.** La principale différence entre ces applications est ce que devient la photo. CrookCatcher vous l'envoie par e-mail avec la position du téléphone : vous l'avez même si le téléphone a disparu. Lockwatch envoie aussi un e-mail. WTMP, Third Eye et Hidden Eye enregistrent la photo sur le téléphone.
+
+Les chiffres ci-dessous viennent de la fiche Google Play de chaque application au 28 décembre 2026. Android n'a pas de fonction de ce type. Voici [ce que fait Android des tentatives de déverrouillage ratées](/fr/blog/failed-unlock-attempts-android).
+
+## Les cinq applications comparées
+
+| | CrookCatcher | Lockwatch | WTMP | Third Eye | Hidden Eye |
+| --- | --- | --- | --- | --- | --- |
+| Photo en cas de mauvais code | Oui | Oui | Oui | Oui | Oui |
+| Où va la photo | E-mail, avec GPS et adresse | E-mail, avec GPS | Rapport dans l'application | Journal photo dans l'application | Dossier du téléphone |
+| Téléchargements | plus de 10 M | plus de 5 M | plus de 10 M | plus de 5 M | plus de 5 M |
+| Note | 4,7 | 4,4 | 4,7 | 4,4 | 3,4 |
+
+Les cinq s'installent gratuitement.
+
+## Ce qui compte pour choisir
+
+- **Où va la photo.** Une photo enregistrée seulement sur le téléphone disparaît avec lui en cas de vol. Il vous faut alors une alerte qui quitte le téléphone : un e-mail avec la photo.
+- **La position.** Une photo montre qui c'était. La position montre où était le téléphone à ce moment-là, ce qui donne à la police bien plus d'éléments.
+- **Si l'application est encore mise à jour.** Android change régulièrement ses règles pour les applications en arrière-plan et la caméra. Une application sans mise à jour depuis des années peut ne plus fonctionner sur un téléphone récent.
+- **Écran de verrouillage ou verrouillage d'applications.** Certaines fonctions de ce type font partie d'un outil qui verrouille les applications et ne réagissent qu'à un mauvais mot de passe pour une application précise. Les cinq présentées ici surveillent toutes l'écran de verrouillage du téléphone.
+
+## 1. CrookCatcher
+
+CrookCatcher prend une photo quand quelqu'un saisit un mauvais code PIN, schéma ou mot de passe, et vous l'envoie par e-mail avec la position GPS et une adresse approximative. Tout cela est inclus dans la version gratuite. Si le téléphone n'a pas de connexion à ce moment-là, l'e-mail part dès qu'il se reconnecte.
+
+L'application est sur Google Play depuis 2014, a été téléchargée plus de 12 millions de fois et prend environ 1,2 million de photos d'intrus par jour.
+
+Pro ajoute la vidéo avec le son, une photo de la caméra arrière, la sauvegarde sur Google Drive, une alarme, un message sur l'écran de verrouillage, un écran d'accueil factice et un schéma de verrouillage pour CrookCatcher elle-même, afin que personne d'autre ne puisse la désactiver.
+
+- **Convient pour :** un téléphone volé comme un téléphone dans lequel quelqu'un a essayé d'entrer, car la photo et la position arrivent dans votre boîte mail et ne restent pas seulement sur le téléphone.
+
+<figure class="blog-figure" style="max-width: 540px;">
+  <img src="/images/blog/email-alert-fr.webp" width="990" height="1101" loading="lazy" alt="E-mail d'alerte CrookCatcher avec la photo de l'intrus, l'heure de la tentative et une carte avec la position" />
+  <figcaption>L'e-mail envoyé par CrookCatcher après une tentative de déverrouillage ratée.</figcaption>
+</figure>
+
+<AppCta position="guide_mid" />
+
+## 2. Lockwatch – Thief Catcher
+
+Lockwatch, éditée par BlokeTech, prend une photo avec la caméra frontale après un mauvais code PIN, schéma ou mot de passe et l'envoie par e-mail avec la position GPS. D'après sa fiche, l'alerte est annulée si le bon code est saisi dans les 10 secondes.
+
+La version gratuite garde un historique de 5 alertes. La version Premium passe à 50 et ajoute une vidéo de 20 secondes avec le son, une photo de la caméra arrière et des alertes quand la carte SIM est changée ou que le téléphone est allumé. Elle compte plus de 5 millions de téléchargements.
+
+## 3. WTMP – Who Touched My Phone?
+
+WTMP, éditée par Mindfulness Devs, enregistre un rapport dans l'application chaque fois que le téléphone est déverrouillé ou qu'une tentative échoue, avec une photo de la caméra frontale après le nombre d'échecs que vous avez choisi. Elle n'enregistre pas la position. Vous lisez les rapports dans l'application et, avec un achat unique, ils peuvent être synchronisés avec Google Drive.
+
+Comme le rapport est enregistré dans l'application, vous le lisez quand vous avez le téléphone en main. Elle compte plus de 10 millions de téléchargements. Pour en savoir plus, consultez [qui a touché à mon téléphone ?](/fr/blog/who-touched-my-phone)
+
+## 4. Third Eye – Intruder Detection
+
+Third Eye, éditée par Mirage Stacks, prend une photo après un mauvais code PIN, schéma ou mot de passe et affiche une notification sur les tentatives ratées au déverrouillage suivant. Elle indique aussi l'heure du dernier déverrouillage et garde un journal photo dans l'application.
+
+Comme avec WTMP, vous voyez les photos une fois le téléphone de nouveau en main. Elle compte plus de 5 millions de téléchargements.
+
+## 5. Hidden Eye
+
+Hidden Eye photographie la personne qui essaie de déverrouiller votre téléphone et peut jouer votre sonnerie en cas de tentative ratée. Les photos sont enregistrées dans un dossier du téléphone.
+
+Elle n'a pas été mise à jour depuis 2019, sa note est de 3,4 et sa propre fiche précise qu'elle peut ne pas fonctionner sur tous les appareils.
+
+## Laquelle choisir ?
+
+Choisissez CrookCatcher. Une photo n'est utile que si vous pouvez encore la voir une fois le téléphone disparu, et CrookCatcher vous l'envoie gratuitement par e-mail avec la position. C'est la plus téléchargée des applications qui envoient la photo par e-mail.
+
+Parmi les autres applications encore mises à jour, Lockwatch envoie aussi la photo par e-mail, tandis que WTMP et Third Eye la gardent sur le téléphone.
+
+Après l'installation, faites un test : verrouillez votre téléphone, saisissez exprès un mauvais code, déverrouillez-le et vérifiez que votre propre photo est arrivée dans votre boîte mail. Refaites le test une semaine plus tard, car certains téléphones arrêtent les applications en arrière-plan au bout de quelques jours. Pendant la configuration, CrookCatcher vous montre les réglages de batterie à modifier sur ces téléphones.
+
+## Questions fréquentes
+
+### Q : Quelle application prend une photo quand on se trompe de code ?
+R : Les cinq applications de ce comparatif. CrookCatcher et Lockwatch vous envoient aussi la photo par e-mail ; WTMP, Third Eye et Hidden Eye l'enregistrent sur le téléphone.
+
+### Q : Qu'est-ce qu'un selfie de l'intrus ?
+R : Une photo que votre téléphone prend avec la caméra frontale quand quelqu'un saisit un mauvais code PIN, schéma ou mot de passe. Elle montre qui a essayé d'entrer dans votre téléphone.
+
+### Q : Ces applications sont-elles gratuites ?
+R : Les cinq s'installent gratuitement. CrookCatcher prend la photo et vous l'envoie par e-mail avec la position, gratuitement. Pro ajoute des options comme la vidéo avec le son et la sauvegarde sur Google Drive.
+
+### Q : Android a-t-il une fonction intégrée de ce type ?
+R : Non. Android compte les erreurs pour imposer une attente, mais ne prend jamais de photo. Le verrouillage d'applications de certains fabricants propose une option similaire, limitée à des applications précises.
+
+### Q : Est-ce que ça fonctionne avec l'empreinte ou la reconnaissance faciale ?
+R : Vous pouvez continuer à utiliser les deux. Les applications réagissent à un mauvais code PIN, schéma ou mot de passe. Un échec d'empreinte ou de visage ne déclenche pas de photo.
+
+### Q : Est-il légal de photographier quelqu'un qui essaie de déverrouiller mon téléphone ?
+R : Ces applications servent à protéger votre propre téléphone, et la photo est prise sur votre propre appareil. Les lois sur la prise, l'utilisation ou le partage de ces photos varient selon les pays. Si votre téléphone est volé, remettez la photo à la police plutôt que de la publier.
+
+### Q : Pourquoi l'application n'a-t-elle pas pris de photo ?
+R : Le plus souvent, l'économiseur de batterie du téléphone a arrêté l'application en arrière-plan, ou le téléphone venait de redémarrer. Après un redémarrage, Android ne laisse les applications utiliser la caméra qu'une fois le téléphone déverrouillé une première fois.
+
+## Sources
+
+- Fiches Google Play de CrookCatcher: Anti-Theft, Lockwatch – Thief Catcher, WTMP — Who touched my phone?, Third Eye - Intruder Detection et Hidden Eye: Catch your friends, telles qu'affichées dans la boutique américaine le 28 décembre 2026 ; applications Lockwatch (9.2.0) et WTMP (6.5.3), vérifiées sur un Pixel 9a le 6 décembre 2026
+- Android Developers : [DeviceAdminReceiver](https://developer.android.com/reference/android/app/admin/DeviceAdminReceiver) (comment les applications sont informées des tentatives de déverrouillage ratées)
+
+## Guides associés
+
+- [Comment savoir qui a essayé de déverrouiller votre téléphone (et obtenir sa photo)](/fr/blog/see-who-tried-to-unlock-your-phone)
+- [Qui a touché à mon téléphone ? Comment le savoir sur Android](/fr/blog/who-touched-my-phone)
+- [Peut-on voir les tentatives de déverrouillage ratées sur Android ?](/fr/blog/failed-unlock-attempts-android)
+
+<AppCta position="guide_end" />

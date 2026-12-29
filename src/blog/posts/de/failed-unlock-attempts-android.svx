@@ -119,5 +119,6 @@ A: CrookCatcher reagiert auf eine falsche PIN, ein falsches Muster oder Passwort
 - [So siehst du, wer dein Handy entsperren wollte (und bekommst sein Foto)](/de/blog/see-who-tried-to-unlock-your-phone)
 - [So siehst du, wer dein Samsung-Handy entsperren wollte](/de/blog/samsung-who-tried-to-unlock)
 - [5 Android-Einstellungen, die dein Handy vor Diebstahl schützen](/de/blog/top_five_settings)
+- [App macht Foto bei falscher PIN: die besten Apps für Android (2027)](/de/blog/best-intruder-selfie-apps-android)
 
 <AppCta position="guide_end" />

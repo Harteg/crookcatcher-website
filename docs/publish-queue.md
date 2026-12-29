@@ -39,4 +39,6 @@ A row covers the English guide and every draft translation of it (`src/blog/post
 
 The task holds back a single translation (and says so in its report) if its header image is missing or it links to a guide that isn't published in that language. It never translates or rewrites; it only flips `published`, sets the dates, and adds a related-guides entry in the same language.
 
+**Translations of a guide that is already live:** the daily task only publishes rows whose English guide is still a draft, so it can't publish these. Ask a Claude session instead. `best-intruder-selfie-apps-android` went out this way in de, fr, it and es on 2026-12-28.
+
 `find-stolen-android-phone`, `samsung-find-stolen-phone`, `who-touched-my-phone` and `lock-apps-android` have draft translations in pt, fr, es, de, ar, id, it and ja. What to check in each language is in `docs/translation-review.md`. The earlier rows in the table have no translations and go out in English only.

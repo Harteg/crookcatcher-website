@@ -19,7 +19,7 @@ This is the current order of work. It replaces the order of the priority tables 
 
 | Order | Work | Languages | Why |
 | --- | --- | --- | --- |
-| 1 | Translate #26 Best Intruder Selfie Apps | de, fr, it, es | 5 installs from 39 visitors in English, and its readers are choosing an app. English only today. |
+| 1 | Translate #26 Best Intruder Selfie Apps (published Dec 28) | de, fr, it, es | 5 installs from 39 visitors in English, and its readers are choosing an app. Check installs in late January. |
 | 2 | New guide #35: Anti-Theft Apps for Android: What's Built In and What to Add (2026) | en first; de, fr, it, es if it brings installs | "anti theft app", "antitheft app" and "anti theft app for android" together had about 150 impressions, mostly US, UK and Canada, and no guide of their own. The homepage shows up around position 6–7. |
 | 3 | Rework #6 Signs Someone Went Through Your Phone | en, then de, fr, it, es | The most-read English guide in these countries (189 visitors), but only 8 installs. Improve the page before translating it. |
 | 4 | Separate #1, #6 and #33 | en | All three now show for "how to know if someone tried to unlock my phone", and #1 fell from about position 2 to 4. #1 keeps unlock attempts, #6 keeps signs of use, #33 keeps "who touched my phone". |
@@ -177,7 +177,7 @@ Comparison searches have the highest purchase intent. Keep them fair and factual
 
 | # | Guide title | Main search | Slug | Status |
 | --- | --- | --- | --- | --- |
-| 26 | Best Intruder Selfie Apps for Android (2026) | best intruder selfie app | best-intruder-selfie-apps-android | Published 2026-11-17 (en) |
+| 26 | Best Intruder Selfie Apps for Android (2027) | best intruder selfie app | best-intruder-selfie-apps-android | Published 2026-11-17 (en), 2026-12-28 (de, fr, it, es) |
 | 27 | CrookCatcher vs Find Hub | find my device alternative | crookcatcher-vs-find-hub | Dropped (no search volume, Nov 14, 2026) |
 | 28 | CrookCatcher vs Samsung Find | samsung find alternative | crookcatcher-vs-samsung-find | Dropped (no search volume, Nov 14, 2026) |
 | 29 | Lockwatch vs CrookCatcher: Which Thief Catcher App for Android? (2026) | lockwatch alternative | crookcatcher-vs-lockwatch | Published 2026-12-08 (en) |

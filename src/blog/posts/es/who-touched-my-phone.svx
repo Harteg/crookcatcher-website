@@ -88,5 +88,6 @@ R: Lo más común es que el ahorro de batería del teléfono haya detenido la ap
 - [App que toma foto a quien intenta desbloquear tu celular (Android)](/es/blog/see-who-tried-to-unlock-your-phone)
 - [¿Se pueden ver los intentos fallidos de desbloqueo en Android?](/es/blog/failed-unlock-attempts-android)
 - [Demasiados intentos de desbloqueo en Samsung: cómo saber quién fue](/es/blog/samsung-who-tried-to-unlock)
+- [App que toma foto cuando la contraseña es incorrecta: las mejores para Android (2027)](/es/blog/best-intruder-selfie-apps-android)
 
 <AppCta position="guide_end" />

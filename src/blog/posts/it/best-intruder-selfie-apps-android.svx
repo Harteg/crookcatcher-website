@@ -1,0 +1,121 @@
+---
+title: "App che scatta foto se sbagli password: le migliori per Android (2027)"
+subtitle: "Cinque app per il selfie dell'intruso a confronto: che fine fa la foto?"
+dateUpdated: '2026-12-28'
+datePublished: '2026-12-28'
+description: "Un'app per il selfie dell'intruso scatta una foto quando qualcuno sbaglia il PIN sul tuo telefono Android. CrookCatcher, Lockwatch, WTMP, Third Eye e Hidden Eye a confronto: dove finisce la foto, download e valutazioni."
+image: '/images/blog/best-intruder-selfie-apps-android-header-it.png'
+imageAlt: "Una foto a chi sbaglia il PIN: le migliori app per Android nel 2027. Cinque app a confronto: che fine fa la foto?"
+published: true
+---
+
+<script>
+  import AppCta from '$lib/components/AppCta.svelte';
+</script>
+
+**Un'app per il selfie dell'intruso scatta una foto con la fotocamera frontale quando qualcuno inserisce un PIN, una sequenza o una password sbagliati sul tuo telefono.** La differenza principale tra queste app è che fine fa la foto. CrookCatcher te la invia via email con la posizione del telefono, così ce l'hai anche se il telefono non c'è più. Anche Lockwatch invia un'email. WTMP, Third Eye e Hidden Eye salvano la foto sul telefono.
+
+I dati qui sotto vengono dalla scheda Google Play di ogni app al 28 dicembre 2026. Android non ha una funzione di questo tipo: ecco [cosa fa Android con i tentativi di sblocco falliti](/it/blog/failed-unlock-attempts-android).
+
+## Le cinque app a confronto
+
+| | CrookCatcher | Lockwatch | WTMP | Third Eye | Hidden Eye |
+| --- | --- | --- | --- | --- | --- |
+| Foto con PIN sbagliato | Sì | Sì | Sì | Sì | Sì |
+| Dove finisce la foto | Email, con GPS e indirizzo | Email, con GPS | Report nell'app | Registro foto nell'app | Cartella del telefono |
+| Download | oltre 10 mln | oltre 5 mln | oltre 10 mln | oltre 5 mln | oltre 5 mln |
+| Valutazione | 4,7 | 4,4 | 4,7 | 4,4 | 3,4 |
+
+Tutte e cinque si installano gratis.
+
+## Cosa conta nella scelta
+
+- **Dove finisce la foto.** Una foto salvata solo sul telefono sparisce insieme al telefono, se te lo rubano. In caso di furto serve un avviso che esca dal telefono: un'email con la foto.
+- **La posizione.** Una foto mostra chi è stato. La posizione mostra dov'era il telefono in quel momento, e alla polizia dà molti più elementi.
+- **Se l'app è ancora aggiornata.** Android cambia spesso le regole per le app in background e la fotocamera. Un'app che non riceve aggiornamenti da anni potrebbe non funzionare più su un telefono nuovo.
+- **Schermata di blocco o blocco delle app.** Alcune funzioni di questo tipo fanno parte di un blocco app e reagiscono solo alla password sbagliata di una singola app. Le cinque app qui controllano tutte la schermata di blocco del telefono.
+
+## 1. CrookCatcher
+
+CrookCatcher scatta una foto quando qualcuno inserisce un PIN, una sequenza o una password sbagliati e te la invia via email con la posizione GPS e un indirizzo approssimativo. Tutto questo è incluso nella versione gratuita. Se in quel momento il telefono non ha connessione, l'email parte appena torna online.
+
+È su Google Play dal 2014, è stata scaricata più di 12 milioni di volte e scatta circa 1,2 milioni di foto di intrusi al giorno.
+
+Pro aggiunge il video con audio, una foto dalla fotocamera posteriore, il backup su Google Drive, un allarme, un messaggio sulla schermata di blocco, una schermata Home finta e una sequenza di blocco per CrookCatcher stessa, così nessun altro può disattivarla.
+
+- **Adatta a:** un telefono rubato e uno in cui qualcuno ha provato a entrare, perché la foto e la posizione arrivano nella tua casella email e non restano solo sul telefono.
+
+<figure class="blog-figure" style="max-width: 540px;">
+  <img src="/images/blog/email-alert-it.webp" width="990" height="1024" loading="lazy" alt="Email di avviso di CrookCatcher con la foto dell'intruso, l'ora del tentativo e una mappa della posizione" />
+  <figcaption>L'email che CrookCatcher invia dopo un tentativo di sblocco fallito.</figcaption>
+</figure>
+
+<AppCta position="guide_mid" />
+
+## 2. Lockwatch – Thief Catcher
+
+Lockwatch, di BlokeTech, scatta una foto con la fotocamera frontale dopo un PIN, una sequenza o una password sbagliati e la invia via email con la posizione GPS. Secondo la sua scheda, l'avviso viene annullato se il codice corretto viene inserito entro 10 secondi.
+
+La versione gratuita conserva una cronologia di 5 avvisi. Premium la porta a 50 e aggiunge un video di 20 secondi con audio, una foto dalla fotocamera posteriore e avvisi quando viene cambiata la SIM o acceso il telefono. Ha oltre 5 milioni di download.
+
+## 3. WTMP – Who Touched My Phone?
+
+WTMP, di Mindfulness Devs, salva un report nell'app ogni volta che il telefono viene sbloccato o un tentativo fallisce, con una foto dalla fotocamera frontale dopo il numero di tentativi falliti che hai impostato. Non registra la posizione. I report si leggono nell'app e, con un acquisto una tantum, si possono sincronizzare con Google Drive.
+
+Dato che il report è salvato nell'app, lo leggi quando hai il telefono in mano. Ha oltre 10 milioni di download. Per saperne di più, leggi [chi ha toccato il mio telefono?](/it/blog/who-touched-my-phone)
+
+## 4. Third Eye – Intruder Detection
+
+Third Eye, di Mirage Stacks, scatta una foto dopo un PIN, una sequenza o una password sbagliati e allo sblocco successivo mostra una notifica sui tentativi falliti. Mostra anche l'ora dell'ultimo sblocco e tiene un registro delle foto nell'app.
+
+Come con WTMP, vedi le foto quando hai di nuovo il telefono in mano. Ha oltre 5 milioni di download.
+
+## 5. Hidden Eye
+
+Hidden Eye fotografa la persona che prova a sbloccare il telefono e può far suonare la suoneria dopo un tentativo sbagliato. Le foto vengono salvate in una cartella del telefono.
+
+Non viene aggiornata dal 2019, ha una valutazione di 3,4 e la sua stessa scheda avverte che potrebbe non funzionare su tutti i dispositivi.
+
+## Quale scegliere?
+
+Scegli CrookCatcher. Una foto serve solo se puoi ancora vederla quando il telefono non c'è più, e CrookCatcher te la invia gratis via email con la posizione. È la più scaricata tra le app che inviano la foto via email.
+
+Tra le altre app ancora aggiornate, anche Lockwatch invia la foto via email, mentre WTMP e Third Eye la tengono sul telefono.
+
+Dopo l'installazione, fai una prova: blocca il telefono, inserisci apposta un PIN sbagliato, sbloccalo e controlla che la tua foto sia arrivata nella casella email. Riprova dopo una settimana, perché alcuni telefoni chiudono le app in background dopo qualche giorno. Durante la configurazione, CrookCatcher ti mostra quali impostazioni della batteria cambiare su quei telefoni.
+
+## Domande frequenti
+
+### D: Quale app scatta una foto se si sbaglia la password?
+R: Tutte e cinque le app di questo confronto. CrookCatcher e Lockwatch ti inviano la foto anche via email; WTMP, Third Eye e Hidden Eye la salvano sul telefono.
+
+### D: Cos'è un selfie dell'intruso?
+R: È una foto che il telefono scatta con la fotocamera frontale quando qualcuno inserisce un PIN, una sequenza o una password sbagliati. Mostra chi ha provato a entrare nel tuo telefono.
+
+### D: Queste app sono gratuite?
+R: Tutte e cinque si installano gratis. CrookCatcher scatta la foto e te la invia via email con la posizione gratuitamente. Pro aggiunge extra come il video con audio e il backup su Google Drive.
+
+### D: Android ha già una funzione di questo tipo?
+R: No. Android conta gli errori per far aspettare la persona, ma non scatta mai una foto. Il blocco app di alcuni produttori ha un'opzione simile, che però vale solo per singole app.
+
+### D: Funzionano con l'impronta o il riconoscimento del volto?
+R: Puoi continuare a usarli entrambi. Le app reagiscono quando viene inserito un PIN, una sequenza o una password sbagliati. Un tentativo fallito con impronta o volto non fa scattare la foto.
+
+### D: È legale fotografare chi prova a sbloccare il mio telefono?
+R: Queste app servono a proteggere il tuo telefono, e la foto viene scattata sul tuo dispositivo. Le leggi su come scattare, usare o condividere queste foto cambiano da paese a paese. Se ti rubano il telefono, consegna la foto alla polizia invece di pubblicarla.
+
+### D: Perché l'app non ha scattato la foto?
+R: Di solito perché il risparmio energetico del telefono ha chiuso l'app in background, oppure il telefono era appena stato riavviato. Dopo un riavvio, Android permette alle app di usare la fotocamera solo dopo il primo sblocco.
+
+## Fonti
+
+- Schede Google Play di CrookCatcher: Anti-Theft, Lockwatch – Thief Catcher, WTMP — Who touched my phone?, Third Eye - Intruder Detection e Hidden Eye: Catch your friends, com'erano nello store statunitense il 28 dicembre 2026; le app Lockwatch (9.2.0) e WTMP (6.5.3), verificate su un Pixel 9a il 6 dicembre 2026
+- Android Developers: [DeviceAdminReceiver](https://developer.android.com/reference/android/app/admin/DeviceAdminReceiver) (come le app vengono informate dei tentativi di sblocco falliti)
+
+## Guide correlate
+
+- [Come fare una foto a chi prova a sbloccare il tuo telefono Android](/it/blog/see-who-tried-to-unlock-your-phone)
+- [Chi ha toccato il mio telefono? Come scoprirlo su Android](/it/blog/who-touched-my-phone)
+- [Tentativi di sblocco falliti su Android: si possono vedere?](/it/blog/failed-unlock-attempts-android)
+
+<AppCta position="guide_end" />

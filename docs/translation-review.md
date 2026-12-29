@@ -140,3 +140,12 @@ The homepage title, meta description, first FAQ, the "is it free" FAQ and the cl
 | ar (Egypt) | حماية الهاتف من السرقة; تطبيق يصور من يحاول فتح الهاتف | 40; 10 |
 
 Not checked: Spain and Saudi Arabia volumes, and what currently ranks for these searches in each country. DataForSEO's Labs endpoint returned internal errors for Brazil, Mexico and Japan on Nov 15, so those three (and Egypt) come from its Google Ads volume endpoint with ten phrasings each. No native speaker has read the new lines.
+
+## Best intruder selfie apps in de, fr, it and es (2026-12-28)
+
+`best-intruder-selfie-apps-android` was translated into German, French, Italian and Spanish. They were published the same day at Jakob's request and haven't been read by a native speaker.
+
+- **Titles** follow Google autocomplete, because hardly anyone types "intruder selfie" in these languages: "app foto bei falscher pin" (de), "application qui prend en photo quand on se trompe de code" (fr), "app che scatta foto se sbagli password" (it), "app que toma foto cuando la contraseña es incorrecta" (es).
+- **Possible overlap:** the Spanish and Italian `see-who-tried-to-unlock-your-phone` guides target close searches ("app que toma foto a quien intenta desbloquear", "foto a chi prova a sbloccare"). Check in Search Console four weeks after publishing that they don't lose clicks.
+- **Different from English:** one FAQ is added at the top (which app takes a photo on a wrong PIN). Links to guides that don't exist in the language (lock screen message, fake home screen, Lockwatch comparison, signs) are left out.
+- **Facts** (downloads, ratings, features) are the English guide's. Ratings, downloads and listing claims were rechecked on Google Play on December 28, 2026, when the title year changed to 2027 in all five languages.
