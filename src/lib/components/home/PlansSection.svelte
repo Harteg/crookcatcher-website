@@ -291,6 +291,8 @@
   }
 
   .features h3 {
+    overflow-wrap: anywhere;
+    hyphens: auto;
     margin: 2px 0 4px;
     font-size: 1.15rem;
     line-height: 1.3;
