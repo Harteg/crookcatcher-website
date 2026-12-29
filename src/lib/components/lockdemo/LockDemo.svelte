@@ -77,7 +77,7 @@
     '1254'.split('').forEach((d, i) => later(() => ((pressed = d), (pin += d)), 900 + i * 330));
     [0, 1, 2, 3].forEach((i) => later(() => (pressed = ''), 1080 + i * 330));
     later(() => ((wrong = true), (step = 'wrong')), 2400);
-    later(() => (step = 'photo'), 3500);
+    later(() => ((step = 'photo'), shoot()), 3500);
     later(() => (step = 'mail'), 5700);
     if (round < PLAYS) later(() => play(round + 1), 11500);
   }
@@ -116,7 +116,19 @@
             ? t.inboxKnows
             : t.guess;
 
-  const takePhoto = () => (shots = [...shots, shots.length].slice(-6));
+  /** The ring around the front camera spins while a photo is taken. */
+  let shooting = false;
+  let shootTimer: ReturnType<typeof setTimeout>;
+  function shoot() {
+    clearTimeout(shootTimer);
+    shooting = true;
+    shootTimer = setTimeout(() => (shooting = false), 1500);
+  }
+
+  function takePhoto() {
+    shots = [...shots, shots.length].slice(-6);
+    shoot();
+  }
 
   // --- Alarm: a quiet two-tone siren, made in the browser so there is no sound file to load ---
   let audio: AudioContext | null = null;
@@ -273,6 +285,7 @@
 
   onDestroy(() => {
     clearTimers();
+    clearTimeout(shootTimer);
     if (typeof document === 'undefined') return;
     stopSiren();
     document.documentElement.style.overflow = '';
@@ -290,7 +303,7 @@
     </div>
 
     <div class="phone" class:siren bind:this={phoneEl}>
-      <div class="screen {screen}">
+      <div class="screen">
         {#if screen === 'lock'}
           <div class="lock">
             <div class="when">
@@ -334,13 +347,17 @@
         {/if}
       </div>
 
+      <div class="camera" class:shooting aria-hidden="true">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" pathLength="100" /></svg>
+      </div>
+
       {#if !full}
         <button class="start" on:click={open} aria-label={t.tryIt}></button>
       {/if}
     </div>
 
     {#if auto && step === 'photo'}
-      <div class="snap" in:fly={{ y: 30, duration: 300 }} out:fade={{ duration: 150 }}><Crook pose={1} /></div>
+      <div class="snap" in:fly={{ y: -50, duration: 400, delay: 1000 }} out:fade={{ duration: 150 }}><Crook pose={1} /></div>
     {/if}
     {#if auto && step === 'mail'}
       <div class="toast" in:fly={{ y: -30, duration: 400 }} out:fade={{ duration: 200 }}>
@@ -495,6 +512,54 @@
       radial-gradient(circle at 10% 95%, rgba(38, 110, 120, 0.7), transparent 55%),
       #10211c;
     user-select: none;
+  }
+
+  /* Front camera, with a ring that spins while it takes a photo */
+  .camera {
+    position: absolute;
+    top: 18px;
+    inset-inline: 0;
+    z-index: 1;
+    width: 16px;
+    height: 16px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: radial-gradient(circle at 38% 35%, #5b7f9c 0 10%, #17242e 32%, #020303 62%);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
+    pointer-events: none;
+  }
+
+  .full .camera {
+    top: 14px;
+  }
+
+  .camera svg {
+    position: absolute;
+    inset: -10px;
+    width: 36px;
+    height: 36px;
+    max-width: none;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: opacity 0.25s, transform 0.25s;
+  }
+
+  .camera.shooting svg {
+    opacity: 1;
+    transform: none;
+  }
+
+  .camera circle {
+    fill: none;
+    stroke: #5ee08f;
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-dasharray: 68 32;
+    transform-origin: center;
+  }
+
+  .camera.shooting circle {
+    animation: spin 0.7s linear infinite;
   }
 
   .phone.siren::after {
@@ -763,7 +828,7 @@
     }
 
     .demo:not(.full) .lock {
-      padding-top: 26px;
+      padding-top: 50px;
     }
 
     .demo:not(.full) .entry {
@@ -1185,6 +1250,12 @@
     }
   }
 
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
   @keyframes pulse {
     from {
       opacity: 0.35;
@@ -1195,6 +1266,7 @@
     .shake,
     .home,
     .message,
+    .camera.shooting circle,
     .phone.siren::after {
       animation: none;
     }
