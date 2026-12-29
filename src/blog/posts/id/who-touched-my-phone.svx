@@ -46,7 +46,7 @@ CrookCatcher ada di Google Play sejak 2014, sudah diunduh lebih dari 12 juta kal
 
 Aplikasi foto menangkap orang yang harus menebak. Orang yang sudah tahu PIN-mu tidak perlu menebak. Jadi:
 
-- **Ganti PIN, pola, atau sandimu.** Di Pixel, buka `Setelan > Keamanan & privasi > Buka kunci perangkat > Kunci layar` (Settings > Security & privacy > Device unlock > Screen lock); di ponsel lain, cari "Kunci layar" di Setelan. Pilih yang bukan tanggal lahirmu atau pola yang mudah.
+- **Ganti PIN, pola, atau sandimu.** Di Pixel, buka `Setelan > Keamanan & privasi > Buka kunci perangkat > Kunci layar` (`Settings > Security & privacy > Device unlock > Screen lock`); di ponsel lain, cari "Kunci layar" di Setelan. Pilih yang bukan tanggal lahirmu atau pola yang mudah.
 - **Periksa sidik jari dan wajah yang terdaftar.** Di setelan yang sama, pastikan hanya sidik jari dan wajahmu sendiri yang terdaftar.
 - **Biarkan CrookCatcher tetap berjalan.** Begitu PIN lama tidak berlaku lagi, siapa pun yang mencobanya akan terpotret. Dengan deteksi pembobolan, kamu juga mendapat foto kalau orang itu lalu berhasil menebak PIN yang baru.
 

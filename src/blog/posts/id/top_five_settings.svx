@@ -116,10 +116,10 @@ Aplikasi ini sudah diunduh lebih dari 12 juta kali sejak 2014 dan mengambil seki
 A: Kunci layar yang kuat. PIN 6 digit atau sandi melindungi semua hal lain; jika pencuri bisa menebak kunci layarmu, mereka bisa mematikan sisanya.
 
 ### Q: Apakah Android punya perlindungan pencurian bawaan?
-A: Ya. Perlindungan dari pencurian mencakup Kunci Deteksi Pencurian, Kunci Perangkat Offline, dan Kunci Autentikasi Gagal, dan kamu bisa menambahkan Kunci Jarak Jauh dan Cek Identitas. Temukan di Setelan > Google > Semua layanan > Perlindungan dari pencurian.
+A: Ya. Perlindungan dari pencurian mencakup Kunci Deteksi Pencurian, Kunci Perangkat Offline, dan Kunci Autentikasi Gagal, dan kamu bisa menambahkan Kunci Jarak Jauh dan Cek Identitas. Temukan di `Setelan > Google > Semua layanan > Perlindungan dari pencurian`.
 
 ### Q: Apakah pengaturan ini bekerja di ponsel Samsung?
-A: Perlindungan dari pencurian milik Google bekerja di sebagian besar ponsel Android, termasuk Samsung. Ponsel Samsung Galaxy juga punya menu perlindungan pencurian sendiri di Setelan > Keamanan dan privasi > Perlindungan perangkat hilang.
+A: Perlindungan dari pencurian milik Google bekerja di sebagian besar ponsel Android, termasuk Samsung. Ponsel Samsung Galaxy juga punya menu perlindungan pencurian sendiri di `Setelan > Keamanan dan privasi > Perlindungan perangkat hilang`.
 
 ### Q: Bisakah pencuri tetap mematikan ponselku?
 A: Terkadang, dari layar kunci. Beberapa ponsel, termasuk banyak model Samsung, bisa mewajibkan PIN untuk mematikannya. Baca [cara mencegah pencuri mematikan ponselmu](/id/blog/block-power-menu).

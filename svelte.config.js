@@ -17,6 +17,42 @@ function rehypeTableScroll() {
 	return wrap;
 }
 
+// Turns settings paths written as `Settings > Apps > CrookCatcher` (`←` in Arabic) into
+// <span class="settings-path"> with one <bdi> per step. A path on its own line under a bold label
+// ("**Go to:**") also gets class="path-block" on its paragraph, which is styled as a card.
+function rehypeSettingsPath() {
+	const separator = /\s+(?:>|&gt;|←)\s+/;
+	const element = (tagName, className, children) => ({
+		type: 'element',
+		tagName,
+		properties: className ? { className: [className] } : {},
+		children
+	});
+	const text = (value) => ({ type: 'text', value });
+	const isPath = (node) => node.properties?.className?.[0] === 'settings-path';
+	const isBlank = (node) => node.type === 'text' && !node.value.trim();
+
+	const convert = (node) => {
+		node.children = node.children?.map((child) => {
+			convert(child);
+			const only = child.children?.length === 1 && child.children[0];
+			if (!['code', 'em', 'strong'].includes(child.tagName) || !only?.value || !separator.test(only.value)) return child;
+			const steps = only.value.split(separator);
+			// The mirrored character "›" points the right way in both text directions.
+			return element('span', 'settings-path', steps.flatMap((step, i) => {
+				const bdi = element('bdi', null, [text(step)]);
+				return i === 0 ? [bdi] : [text('\u00a0'), element('span', 'settings-path-sep', [text('›')]), text(' '), bdi];
+			}));
+		});
+		if (node.tagName !== 'p') return;
+		const [label, gap, path] = node.children;
+		if (label?.tagName === 'strong' && gap && isBlank(gap) && gap.value.includes('\n') && path && isPath(path)) {
+			node.properties = { ...node.properties, className: ['path-block'] };
+		}
+	};
+	return convert;
+}
+
 /** @type {import('@sveltejs/kit').Config} */
 const config = {
 	extensions: ['.svelte', '.md', '.svx'],
@@ -26,7 +62,7 @@ const config = {
 		mdsvex({
 			extensions: ['.md', '.svx'],
 			remarkPlugins: [remarkGfm],
-			rehypePlugins: [rehypeSlug, rehypeAutolinkHeadings, rehypeTableScroll],
+			rehypePlugins: [rehypeSlug, rehypeAutolinkHeadings, rehypeTableScroll, rehypeSettingsPath],
 			layout: {
 				_: 'src/routes/[[lang=locale]]/blog/_post.svelte'
 			}

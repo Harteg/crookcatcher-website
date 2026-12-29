@@ -121,10 +121,10 @@ It has been downloaded more than 12 million times since 2014 and takes around 1.
 A: A strong screen lock. A 6-digit PIN or a password protects everything else; if a thief can guess your lock, they can turn off the rest.
 
 ### Q: Does Android have built-in theft protection?
-A: Yes. Theft protection includes Theft Detection Lock, Offline Device Lock and Failed Authentication Lock, and you can add Remote Lock and Identity Check. Find them under Settings > Google > All services > Theft protection.
+A: Yes. Theft protection includes Theft Detection Lock, Offline Device Lock and Failed Authentication Lock, and you can add Remote Lock and Identity Check. Find them under `Settings > Google > All services > Theft protection`.
 
 ### Q: Do these settings work on Samsung phones?
-A: Google's Theft protection works on most Android phones, including Samsung. Samsung Galaxy phones also have their own Theft protection menu under Settings > Security and privacy > Lost device protection.
+A: Google's Theft protection works on most Android phones, including Samsung. Samsung Galaxy phones also have their own Theft protection menu under `Settings > Security and privacy > Lost device protection`.
 
 ### Q: Can a thief still turn off my phone?
 A: Sometimes, from the lock screen. Some phones, including many Samsung models, can require your PIN to turn off. Read [how to stop thieves from turning off your phone](/blog/block-power-menu).

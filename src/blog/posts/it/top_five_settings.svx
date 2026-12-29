@@ -119,10 +119,10 @@ CrookCatcher colma questa lacuna. Quando qualcuno inserisce un PIN, una sequenza
 R: Un blocco schermo sicuro. Un PIN di 6 cifre o una password proteggono tutto il resto; se un ladro indovina il blocco, può disattivare tutto il resto.
 
 ### D: Android ha una protezione dai furti integrata?
-R: Sì. La Protezione dai furti comprende il Blocco per furto, il Blocco dispositivo offline e il Blocco per autenticazione fallita, e puoi aggiungere il Blocco remoto e la Verifica dell'identità. Li trovi in Impostazioni > Google > Tutti i servizi > Protezione dai furti.
+R: Sì. La Protezione dai furti comprende il Blocco per furto, il Blocco dispositivo offline e il Blocco per autenticazione fallita, e puoi aggiungere il Blocco remoto e la Verifica dell'identità. Li trovi in `Impostazioni > Google > Tutti i servizi > Protezione dai furti`.
 
 ### D: Queste impostazioni funzionano sui telefoni Samsung?
-R: La Protezione dai furti di Google funziona sulla maggior parte dei telefoni Android, Samsung compresi. I Samsung Galaxy hanno anche un proprio menu Protezione dai furti in Impostazioni > Sicurezza e privacy > Protezione dispositivo smarrito.
+R: La Protezione dai furti di Google funziona sulla maggior parte dei telefoni Android, Samsung compresi. I Samsung Galaxy hanno anche un proprio menu Protezione dai furti in `Impostazioni > Sicurezza e privacy > Protezione dispositivo smarrito`.
 
 ### D: Un ladro può comunque spegnere il mio telefono?
 R: A volte, dalla schermata di blocco. Alcuni telefoni, tra cui molti modelli Samsung, possono chiedere il PIN per spegnersi. Leggi [come impedire ai ladri di spegnere il tuo telefono](/it/blog/block-power-menu).

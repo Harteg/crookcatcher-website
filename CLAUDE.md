@@ -29,6 +29,8 @@ Grow app installs through SEO: publish genuinely useful guides on the blog that 
 8. Related guides: 2 to 3 internal links.
 9. `<AppCta position="guide_end" />` as the last element. Together with the mid card and the always-visible header button, that's the guide's calls to action; don't add more. Don't use a bare `<PlayStoreButton />` in guides.
 
+Write every settings path in backticks with ` > ` between steps (`←` in Arabic): `` `Settings > Apps > CrookCatcher` ``. The build turns it into the styled path (`rehypeSettingsPath` in `svelte.config.js`). A path on its own line directly under a bold label (`**Go to:**`) becomes a card.
+
 Look at the existing guides (for example `src/blog/posts/see-who-tried-to-unlock-your-phone.svx`) and match their layout, components and front matter. A guide goes live when its front matter has `published: true`; the blog index, homepage "Recent posts" and `sitemap.xml` pick it up automatically.
 
 ## Tracking

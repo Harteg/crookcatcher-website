@@ -221,8 +221,38 @@
     margin: 24px 0;
   }
 
-  .post-content :global(code) {
-    font-family: monospace;
+  /* Setting names and settings paths. Paths are built from `A > B > C` in svelte.config.js. */
+  .post-content :global(code),
+  .post-content :global(.settings-path) {
+    font-family: inherit;
+    font-weight: 600;
+    color: var(--color-body);
+  }
+
+  .post-content :global(.settings-path-sep) {
+    color: var(--color-primary);
+  }
+
+  /* A path on its own line, under a label such as "Go to:" */
+  .post-content :global(.path-block) {
+    padding: 14px 18px 16px;
+    border: 1px solid var(--color-card-border);
+    border-radius: 12px;
+    background: var(--color-surface-tint);
+  }
+
+  .post-content :global(.path-block > strong:first-child) {
+    display: block;
+    margin-bottom: 4px;
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--color-secondary);
+  }
+
+  /* Break between steps, not inside a step's name */
+  .post-content :global(.path-block bdi) {
+    display: inline-block;
   }
 
   .post-content :global(a) {

@@ -119,10 +119,10 @@ Die App wurde seit 2014 mehr als 12 Millionen Mal heruntergeladen und macht rund
 A: Eine starke Displaysperre. Eine 6-stellige PIN oder ein Passwort schützt alles andere. Wenn ein Dieb deine Sperre erraten kann, kann er den Rest ausschalten.
 
 ### Q: Hat Android einen eingebauten Diebstahlschutz?
-A: Ja. Der Diebstahlschutz umfasst die Diebstahl-Displaysperre, die Offline-Gerätesperre und die Displaysperre bei fehlgeschlagener Authentifizierung. Dazu kannst du „Sperren per Fernzugriff“ und die Identitätsüberprüfung aktivieren. Du findest sie unter Einstellungen > Google > Alle Dienste > Diebstahlschutz.
+A: Ja. Der Diebstahlschutz umfasst die Diebstahl-Displaysperre, die Offline-Gerätesperre und die Displaysperre bei fehlgeschlagener Authentifizierung. Dazu kannst du „Sperren per Fernzugriff“ und die Identitätsüberprüfung aktivieren. Du findest sie unter `Einstellungen > Google > Alle Dienste > Diebstahlschutz`.
 
 ### Q: Funktionieren diese Einstellungen auf Samsung-Handys?
-A: Googles Diebstahlschutz funktioniert auf den meisten Android-Handys, auch auf Samsung. Samsung-Galaxy-Handys haben außerdem ein eigenes Menü für den Diebstahlschutz unter Einstellungen > Sicherheit und Datenschutz > Schutz für verlorene Geräte.
+A: Googles Diebstahlschutz funktioniert auf den meisten Android-Handys, auch auf Samsung. Samsung-Galaxy-Handys haben außerdem ein eigenes Menü für den Diebstahlschutz unter `Einstellungen > Sicherheit und Datenschutz > Schutz für verlorene Geräte`.
 
 ### Q: Kann ein Dieb mein Handy trotzdem ausschalten?
 A: Manchmal, vom Sperrbildschirm aus. Einige Handys, darunter viele Samsung-Modelle, können verlangen, dass du die PIN eingibst, um sie auszuschalten. Lies [So hinderst du Diebe daran, dein Handy auszuschalten](/de/blog/block-power-menu).

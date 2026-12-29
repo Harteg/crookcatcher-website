@@ -123,10 +123,10 @@ Se ha descargado más de 12 millones de veces desde 2014 y toma alrededor de 1,2
 R: Un bloqueo de pantalla seguro. Un PIN de 6 dígitos o una contraseña protegen todo lo demás; si un ladrón puede adivinar tu bloqueo, puede desactivar el resto.
 
 ### P: ¿Android tiene protección antirrobo integrada?
-R: Sí. La protección ante robo incluye el Bloqueo por detección de robo, el Bloqueo de dispositivo sin conexión y el Bloqueo por autenticación fallida, y puedes agregar el Bloqueo remoto y la Verificación de identidad. Están en Configuración > Google > Todos los servicios > Protección ante robo.
+R: Sí. La protección ante robo incluye el Bloqueo por detección de robo, el Bloqueo de dispositivo sin conexión y el Bloqueo por autenticación fallida, y puedes agregar el Bloqueo remoto y la Verificación de identidad. Están en `Configuración > Google > Todos los servicios > Protección ante robo`.
 
 ### P: ¿Estos ajustes funcionan en los teléfonos Samsung?
-R: La protección ante robo de Google funciona en la mayoría de los teléfonos Android, incluidos los Samsung. Los Samsung Galaxy también tienen su propio menú de Protección contra robos en Ajustes > Seguridad y privacidad > Protección del dispositivo perdido.
+R: La protección ante robo de Google funciona en la mayoría de los teléfonos Android, incluidos los Samsung. Los Samsung Galaxy también tienen su propio menú de Protección contra robos en `Ajustes > Seguridad y privacidad > Protección del dispositivo perdido`.
 
 ### P: ¿Un ladrón todavía puede apagar mi teléfono?
 R: A veces, desde la pantalla de bloqueo. Algunos teléfonos, incluidos muchos modelos de Samsung, pueden pedir tu PIN para apagarse. Lee [cómo impedir que los ladrones apaguen tu teléfono](/es/blog/block-power-menu).
