@@ -44,42 +44,6 @@
       "message": "Devolva meu telefone!"
     }
   },
-  "spotlight": {
-    "title": "Cada tentativa errada deixa rastro.",
-    "subtitle": "Uma foto, o local e o horário, enviados para o seu e-mail.",
-    "log": {
-      "heading": "Tentativa de desbloqueio",
-      "meta": "Hoje"
-    },
-    "events": [
-      {
-        "time": "10:35:02",
-        "label": "PIN incorreto digitado",
-        "detail": "Na tela de bloqueio"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Foto tirada",
-        "detail": "Câmera frontal"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Vídeo com som",
-        "detail": "Gravação iniciada"
-      },
-      {
-        "time": "10:35:04",
-        "label": "Localização registrada",
-        "detail": "Posição GPS e endereço aproximado"
-      },
-      {
-        "time": "10:35:09",
-        "label": "E-mail enviado para você",
-        "detail": "Fotos e mapa anexados"
-      }
-    ],
-    "pro": "Pro"
-  },
   "timeline": {
     "title": "Cada tentativa, salva.",
     "text": "Cada tentativa fica guardada em uma linha do tempo no seu celular.",

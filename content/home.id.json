@@ -44,42 +44,6 @@
       "message": "Kembalikan ponselku!"
     }
   },
-  "spotlight": {
-    "title": "Setiap tebakan yang salah meninggalkan jejak.",
-    "subtitle": "Foto, tempat, dan waktu, dikirim ke kotak masukmu.",
-    "log": {
-      "heading": "Percobaan membuka kunci",
-      "meta": "Hari ini"
-    },
-    "events": [
-      {
-        "time": "10:35:02",
-        "label": "PIN salah dimasukkan",
-        "detail": "Di layar kunci"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Foto diambil",
-        "detail": "Kamera depan"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Video dengan suara",
-        "detail": "Perekaman dimulai"
-      },
-      {
-        "time": "10:35:04",
-        "label": "Lokasi tercatat",
-        "detail": "Posisi GPS dan perkiraan alamat"
-      },
-      {
-        "time": "10:35:09",
-        "label": "Email terkirim ke kamu",
-        "detail": "Foto dan peta terlampir"
-      }
-    ],
-    "pro": "Pro"
-  },
   "timeline": {
     "title": "Setiap percobaan, tersimpan.",
     "text": "Setiap percobaan disimpan dalam satu linimasa di ponselmu.",

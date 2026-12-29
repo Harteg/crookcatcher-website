@@ -44,42 +44,6 @@
       "message": "Gib mir mein Handy zurück!"
     }
   },
-  "spotlight": {
-    "title": "Jeder falsche Versuch hinterlässt eine Spur.",
-    "subtitle": "Ein Foto, der Ort und die Uhrzeit, direkt in dein Postfach.",
-    "log": {
-      "heading": "Entsperrversuch",
-      "meta": "Heute"
-    },
-    "events": [
-      {
-        "time": "10:35:02",
-        "label": "Falsche PIN eingegeben",
-        "detail": "Auf dem Sperrbildschirm"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Foto aufgenommen",
-        "detail": "Frontkamera"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Video mit Ton",
-        "detail": "Aufnahme gestartet"
-      },
-      {
-        "time": "10:35:04",
-        "label": "Standort erfasst",
-        "detail": "GPS-Position und geschätzte Adresse"
-      },
-      {
-        "time": "10:35:09",
-        "label": "E-Mail an dich gesendet",
-        "detail": "Fotos und Karte angehängt"
-      }
-    ],
-    "pro": "Pro"
-  },
   "timeline": {
     "title": "Jeder Versuch gespeichert.",
     "text": "Alle Versuche landen in einer Zeitleiste auf deinem Handy.",

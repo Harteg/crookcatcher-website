@@ -3,7 +3,6 @@
   import Footer from '$lib/components/Footer.svelte';
   import RecentPosts from '$lib/components/RecentPosts.svelte';
   import HeroSection from '$lib/components/home/HeroSection.svelte';
-  import SpotlightSection from '$lib/components/home/SpotlightSection.svelte';
   import TimelineBand from '$lib/components/home/TimelineBand.svelte';
   import PrivacySection from '$lib/components/home/PrivacySection.svelte';
   import PlansSection from '$lib/components/home/PlansSection.svelte';
@@ -78,7 +77,6 @@
 
 <main class="home">
   <HeroSection content={home.hero} qr={data.qr.hero} />
-  <SpotlightSection content={home.spotlight} />
   <TimelineBand content={home.timeline} />
   <PrivacySection content={home.privacy} />
   <PlansSection content={home.plans} />

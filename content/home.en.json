@@ -44,42 +44,6 @@
       "message": "Give me back my phone!"
     }
   },
-  "spotlight": {
-    "title": "Every wrong guess leaves a trace.",
-    "subtitle": "A photo, the place and the time, sent to your inbox.",
-    "log": {
-      "heading": "Unlock attempt",
-      "meta": "Today"
-    },
-    "events": [
-      {
-        "time": "10:35:02",
-        "label": "Wrong PIN entered",
-        "detail": "On the lock screen"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Photo taken",
-        "detail": "Front camera"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Video with sound",
-        "detail": "Recording started"
-      },
-      {
-        "time": "10:35:04",
-        "label": "Location recorded",
-        "detail": "GPS position and estimated address"
-      },
-      {
-        "time": "10:35:09",
-        "label": "Email sent to you",
-        "detail": "Photos and map attached"
-      }
-    ],
-    "pro": "Pro"
-  },
   "timeline": {
     "title": "Every attempt, saved.",
     "text": "Each attempt is kept in one timeline on your phone.",

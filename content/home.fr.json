@@ -44,42 +44,6 @@
       "message": "Rends‑moi mon téléphone !"
     }
   },
-  "spotlight": {
-    "title": "Chaque mauvais code laisse une trace.",
-    "subtitle": "Une photo, le lieu et l'heure, envoyés dans votre boîte mail.",
-    "log": {
-      "heading": "Tentative de déverrouillage",
-      "meta": "Aujourd'hui"
-    },
-    "events": [
-      {
-        "time": "10:35:02",
-        "label": "Code PIN incorrect saisi",
-        "detail": "Sur l'écran de verrouillage"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Photo prise",
-        "detail": "Caméra frontale"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Vidéo avec le son",
-        "detail": "Enregistrement lancé"
-      },
-      {
-        "time": "10:35:04",
-        "label": "Position enregistrée",
-        "detail": "Position GPS et adresse estimée"
-      },
-      {
-        "time": "10:35:09",
-        "label": "E-mail envoyé",
-        "detail": "Photos et carte en pièce jointe"
-      }
-    ],
-    "pro": "Pro"
-  },
   "timeline": {
     "title": "Chaque tentative, enregistrée.",
     "text": "Chaque tentative est conservée dans un seul historique sur votre téléphone.",

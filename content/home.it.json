@@ -44,42 +44,6 @@
       "message": "Ridammi il mio telefono!"
     }
   },
-  "spotlight": {
-    "title": "Ogni tentativo sbagliato lascia una traccia.",
-    "subtitle": "Una foto, il luogo e l'ora, direttamente nella tua casella di posta.",
-    "log": {
-      "heading": "Tentativo di sblocco",
-      "meta": "Oggi"
-    },
-    "events": [
-      {
-        "time": "10:35:02",
-        "label": "PIN sbagliato",
-        "detail": "Sulla schermata di blocco"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Foto scattata",
-        "detail": "Fotocamera anteriore"
-      },
-      {
-        "time": "10:35:03",
-        "label": "Video con audio",
-        "detail": "Registrazione avviata"
-      },
-      {
-        "time": "10:35:04",
-        "label": "Posizione registrata",
-        "detail": "Posizione GPS e indirizzo stimato"
-      },
-      {
-        "time": "10:35:09",
-        "label": "Email inviata a te",
-        "detail": "Foto e mappa allegate"
-      }
-    ],
-    "pro": "Pro"
-  },
   "timeline": {
     "title": "Ogni tentativo, salvato.",
     "text": "Tutti i tentativi restano in un'unica cronologia sul tuo telefono.",
