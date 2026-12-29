@@ -59,10 +59,6 @@
         "text": "Lihat sekilas apakah itu percobaan gagal atau pembobolan."
       },
       {
-        "title": "Waktu + lokasi",
-        "text": "Setiap peristiwa dicap dengan kapan dan di mana kejadiannya."
-      },
-      {
         "title": "Foto + video",
         "text": "Selfie penyusup pada setiap percobaan, plus video dengan suara di Pro."
       },
@@ -70,7 +66,14 @@
         "title": "Aman di luar perangkat",
         "text": "Pro mencadangkan bukti ke Google Drive, bahkan jika ponselnya hilang."
       }
-    ]
+    ],
+    "log": {
+      "breakIn": "Pembobolan",
+      "failed": "Pembukaan gagal",
+      "today": "Hari ini, ",
+      "place": "Kopenhagen",
+      "pro": "Pro"
+    }
   },
   "privacy": {
     "eyebrow": "Privasi",

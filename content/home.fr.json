@@ -59,10 +59,6 @@
         "text": "Voyez d'un coup d'œil s'il s'agit d'un déverrouillage raté ou d'une intrusion."
       },
       {
-        "title": "Heure + position",
-        "text": "Chaque événement indique quand et où il a eu lieu."
-      },
-      {
         "title": "Photos + vidéo",
         "text": "Un selfie de l'intrus à chaque tentative, et une vidéo avec le son avec Pro."
       },
@@ -70,7 +66,14 @@
         "title": "En sécurité hors de l'appareil",
         "text": "Pro sauvegarde les preuves sur Google Drive, même si le téléphone a disparu."
       }
-    ]
+    ],
+    "log": {
+      "breakIn": "Effraction",
+      "failed": "Échec du déverrouillage",
+      "today": "Aujourd'hui, ",
+      "place": "Copenhague",
+      "pro": "Pro"
+    }
   },
   "privacy": {
     "eyebrow": "Confidentialité",

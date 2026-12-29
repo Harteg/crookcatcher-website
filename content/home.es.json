@@ -59,10 +59,6 @@
         "text": "Ve de un vistazo si fue un desbloqueo fallido o una intrusión."
       },
       {
-        "title": "Hora + ubicación",
-        "text": "Cada evento queda registrado con cuándo y dónde ocurrió."
-      },
-      {
         "title": "Fotos + video",
         "text": "Fotos del intruso en cada intento, y video con sonido en Pro."
       },
@@ -70,7 +66,14 @@
         "title": "Seguro fuera del teléfono",
         "text": "Pro guarda una copia de las pruebas en Google Drive, aunque el teléfono ya no esté."
       }
-    ]
+    ],
+    "log": {
+      "breakIn": "Intrusión",
+      "failed": "Desbloqueo fallido",
+      "today": "Hoy, ",
+      "place": "Copenhague",
+      "pro": "Pro"
+    }
   },
   "privacy": {
     "eyebrow": "Privacidad",

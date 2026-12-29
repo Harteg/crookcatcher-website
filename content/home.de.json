@@ -59,10 +59,6 @@
         "text": "Auf einen Blick sehen, ob es ein fehlgeschlagener Entsperrversuch oder ein Einbruch war."
       },
       {
-        "title": "Zeit + Standort",
-        "text": "Jedes Ereignis zeigt, wann und wo es passiert ist."
-      },
-      {
         "title": "Fotos + Video",
         "text": "Einbrecher-Selfies bei jedem Versuch, mit Pro zusätzlich Video mit Ton."
       },
@@ -70,7 +66,14 @@
         "title": "Sicher außerhalb des Geräts",
         "text": "Pro sichert die Beweise in Google Drive, auch wenn das Handy weg ist."
       }
-    ]
+    ],
+    "log": {
+      "breakIn": "Einbruch",
+      "failed": "Entsperren gescheitert",
+      "today": "Heute, ",
+      "place": "Kopenhagen",
+      "pro": "Pro"
+    }
   },
   "privacy": {
     "eyebrow": "Datenschutz",

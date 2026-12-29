@@ -1,215 +1,294 @@
 <script lang="ts">
-  export let content: {
-    title: string;
-    text: string;
-    alt: string;
-    points: { title: string; text: string }[];
-  };
+  /** The app's timeline, drawn in the style of the Play Store screenshots. Labels are the app's own translations. */
+  export let content: (typeof import('$content/home.en.json'))['timeline'];
 
-  // In the order of content.points: two beside the phone on the left, two on the right.
-  const ICONS = ['label', 'place', 'photo_library', 'cloud_upload'];
+  const ICONS = ['label', 'photo_library', 'cloud_upload']; // in the order of content.points
+  const PHOTOS = ['/images/demo-intruder-1.webp', '/images/demo-intruder-2.webp'];
 
-  $: left = content.points.slice(0, 2);
-  $: right = content.points.slice(2, 4);
+  $: log = content.log;
 </script>
 
 <section class="timeline-band" aria-labelledby="timeline-title">
-  <div class="container">
-    <header class="band-header">
+  <div class="container layout">
+    <header>
       <h2 id="timeline-title">{content.title}</h2>
       <p>{content.text}</p>
     </header>
 
-    <div class="stage">
-      <ul class="points left">
-        {#each left as point, i}
-          <li>
-            <span class="chip" aria-hidden="true"><span class="material-icons">{ICONS[i]}</span></span>
-            <h3>{point.title}</h3>
-            <p>{point.text}</p>
-          </li>
-        {/each}
-      </ul>
-
-      <!-- The app's timeline in a phone that rises out of the bottom of the band -->
-      <div class="phone">
-        <div class="screen">
-          <img src="/images/app-gallery.png" alt={content.alt} width="456" height="1024" loading="lazy" />
-          <!-- Soften the pixelated thumbnail rows into a blur, so it reads like a real screen -->
-          <span class="soften" style="top: 18.8%"></span>
-          <span class="soften" style="top: 36.8%"></span>
-          <span class="soften" style="top: 54.8%"></span>
-          <span class="soften" style="top: 72.8%"></span>
+    <div class="log" role="img" aria-label={content.alt}>
+      <div class="event">
+        <span class="tile alert material-icons">lock_open</span>
+        <div class="what">
+          <b>{log.breakIn}<i>{log.pro}</i></b>
+          <small>{log.today}22:36 · <span>{log.place}</span></small>
+        </div>
+        <div class="photos">
+          <img src={PHOTOS[0]} alt="" width="320" height="380" loading="lazy" />
+          <span class="video">
+            <img src={PHOTOS[1]} alt="" width="320" height="380" loading="lazy" />
+            <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></span>
+            <span class="length" dir="ltr">0:10</span>
+          </span>
         </div>
       </div>
+      {#each ['22:35', '22:34'] as time, i}
+        <div class="event">
+          <span class="tile material-icons">lock</span>
+          <div class="what">
+            <b>{log.failed}</b>
+            <small>{log.today}{time} · <span>{log.place}</span></small>
+          </div>
+          <img class="thumb" src={PHOTOS[i]} alt="" width="320" height="380" loading="lazy" />
+        </div>
+      {/each}
+    </div>
 
-      <ul class="points right">
-        {#each right as point, i}
-          <li>
-            <span class="chip" aria-hidden="true"><span class="material-icons">{ICONS[i + 2]}</span></span>
+    <ul>
+      {#each content.points as point, i}
+        <li>
+          <span class="material-icons" aria-hidden="true">{ICONS[i]}</span>
+          <div>
             <h3>{point.title}</h3>
             <p>{point.text}</p>
-          </li>
-        {/each}
-      </ul>
-    </div>
+          </div>
+        </li>
+      {/each}
+    </ul>
   </div>
 </section>
 
 <style>
   .timeline-band {
-    overflow: hidden;
-    padding-top: 80px;
-    /* A lighter glow behind the phone gives the flat mint some depth */
-    background:
-      radial-gradient(ellipse 50% 60% at 50% 100%, rgba(255, 255, 255, 0.35), transparent 70%),
-      linear-gradient(#5ee08f, #56d685);
+    padding: 64px 0;
+    background: #5ee08f;
     color: #0e1310;
   }
 
-  .band-header {
-    max-width: 1000px;
-    margin: 0 auto;
-    text-align: center;
+  .layout {
+    display: grid;
+    gap: 32px;
   }
 
   h2 {
     margin: 0;
-    font-size: clamp(2.4rem, 6.4vw, 5.25rem);
-    line-height: 1.02;
-    letter-spacing: -0.035em;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.04;
+    letter-spacing: -0.03em;
     color: #0e1310;
     text-wrap: balance;
   }
 
-  .band-header p {
-    max-width: 30em;
-    margin: 20px auto 0;
-    font-size: 1.15rem;
+  header p {
+    max-width: 34em;
+    margin: 16px 0 0;
+    font-size: 1.1rem;
     line-height: 1.55;
-    color: rgba(14, 19, 16, 0.75);
+    color: rgba(14, 19, 16, 0.8);
+    text-wrap: pretty;
   }
 
-  .stage {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 32px 20px;
-    margin-top: 48px;
-  }
-
-  .points {
-    display: contents;
-  }
-
-  .points li {
-    margin: 0;
-  }
-
-  .chip {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 44px;
-    height: 44px;
-    margin-bottom: 14px;
-    border-radius: 12px;
+  /* ---- The timeline card ---- */
+  .log {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 27rem;
+    min-width: 0;
+    padding: 20px 16px;
+    border-radius: 24px;
     background: #0e1310;
-    color: #5ee08f;
+    color: #fff;
+    box-shadow: 0 24px 48px -20px rgba(14, 19, 16, 0.5);
   }
 
-  .chip .material-icons {
-    font-size: 22px;
+  .event {
+    position: relative;
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px 12px;
   }
 
-  .points h3 {
-    margin: 0 0 6px;
-    font-size: 1.15rem;
-    line-height: 1.25;
+  .event + .event {
+    margin-top: 22px;
+  }
+
+  /* The line from one event to the next */
+  .event:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    inset-block: 48px -18px;
+    inset-inline-start: 19px;
+    width: 2px;
+    background: #2a342d;
+  }
+
+  .tile {
+    align-self: start;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #1f2923;
+    color: #b9c1bb;
+    font-size: 20px;
+  }
+
+  .tile.alert {
+    background: #ffb4a9;
     color: #0e1310;
   }
 
-  .points p {
-    margin: 0;
-    font-size: 0.9875rem;
-    line-height: 1.5;
-    color: rgba(14, 19, 16, 0.75);
+  .what b {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 8px;
+    font-size: 1.0625rem;
+    line-height: 1.3;
   }
 
-  .phone {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    justify-self: center;
-    width: 260px;
-    height: 360px;
-    margin-top: 16px;
+  .what i {
+    padding: 1px 6px;
+    border-radius: 5px;
+    background: #5ee08f;
+    color: #0e1310;
+    font-size: 0.6875rem;
+    font-style: normal;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .what small {
+    display: block;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: #9aa39c;
+  }
+
+  .what span {
+    white-space: nowrap;
+  }
+
+  .log img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .photos {
+    grid-column: 2 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .photos > * {
+    aspect-ratio: 1 / 1.1;
+    border-radius: 12px;
     overflow: hidden;
-    border: 9px solid #0e1310;
-    border-bottom: none;
-    border-radius: 40px 40px 0 0;
-    background: #0e1310;
-    box-shadow: 0 -24px 60px -24px rgba(14, 19, 16, 0.45);
   }
 
-  .screen {
+  .video {
     position: relative;
   }
 
-  .screen img {
-    display: block;
-    width: 100%;
-    height: auto;
+  .play {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
   }
 
-  .soften {
+  .play svg {
+    box-sizing: border-box;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border-radius: 50%;
+    background: #fff;
+    fill: #0e1310;
+  }
+
+  .length {
     position: absolute;
-    left: 2.6%;
-    width: 94.8%;
-    height: 12%;
-    border-radius: 4px;
-    backdrop-filter: blur(3px);
-    -webkit-backdrop-filter: blur(3px);
+    inset-block-end: 8px;
+    inset-inline-end: 8px;
+    padding: 1px 7px;
+    border-radius: 6px;
+    background: rgba(14, 19, 16, 0.8);
+    font-size: 0.75rem;
+  }
+
+  .log .thumb {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+  }
+
+  /* ---- The points ---- */
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    gap: 14px;
+    margin: 0;
+    padding: 16px 0;
+    border-top: 1px solid rgba(14, 19, 16, 0.18);
+  }
+
+  li:last-child {
+    padding-bottom: 0;
+  }
+
+  li .material-icons {
+    font-size: 24px;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.35;
+    color: #0e1310;
+  }
+
+  li p {
+    margin: 2px 0 0;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: rgba(14, 19, 16, 0.8);
   }
 
   @media (min-width: 900px) {
     .timeline-band {
-      padding-top: 112px;
+      padding: 104px 0;
     }
 
-    .stage {
-      grid-template-columns: minmax(0, 1fr) 340px minmax(0, 1fr);
-      align-items: center;
-      gap: 56px;
-      margin-top: 72px;
+    .layout {
+      grid-template-columns: minmax(0, 27rem) minmax(0, 1fr);
+      grid-template-rows: auto 1fr;
+      gap: 36px clamp(48px, 7vw, 104px);
     }
 
-    .points {
-      display: flex;
-      flex-direction: column;
-      gap: 48px;
-      margin: 0;
-      padding: 0 0 80px;
-      list-style: none;
+    .log {
+      grid-row: 1 / 3;
+      grid-column: 1;
+      align-self: center;
+      padding: 28px 24px;
+      border-radius: 28px;
     }
 
-    .points.left {
-      align-items: flex-end;
-      text-align: end;
-    }
-
-    .points.left .chip {
-      margin-inline-start: auto;
-    }
-
-    .points li {
-      max-width: 17em;
-    }
-
-    .phone {
+    header,
+    ul {
       grid-column: 2;
-      grid-row: 1;
-      width: 340px;
-      height: 500px;
-      margin-top: 0;
+    }
+
+    header {
       align-self: end;
     }
   }

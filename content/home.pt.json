@@ -59,10 +59,6 @@
         "text": "Veja num piscar de olhos se foi um desbloqueio com falha ou uma invasão."
       },
       {
-        "title": "Horário + localização",
-        "text": "Cada evento registra quando e onde aconteceu."
-      },
-      {
         "title": "Fotos + vídeo",
         "text": "Selfies do intruso em cada tentativa, e vídeo com som no Pro."
       },
@@ -70,7 +66,14 @@
         "title": "Seguro fora do aparelho",
         "text": "O Pro faz backup das provas no Google Drive, mesmo se o celular sumir."
       }
-    ]
+    ],
+    "log": {
+      "breakIn": "Intrusão",
+      "failed": "Desbloqueio falhou",
+      "today": "Hoje, ",
+      "place": "Copenhague",
+      "pro": "Pro"
+    }
   },
   "privacy": {
     "eyebrow": "Privacidade",

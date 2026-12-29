@@ -59,10 +59,6 @@
         "text": "See at a glance whether it was a failed unlock or a break-in."
       },
       {
-        "title": "Time + location",
-        "text": "Each event is stamped with when and where it happened."
-      },
-      {
         "title": "Photos + video",
         "text": "Intruder selfies on every attempt, plus video with sound on Pro."
       },
@@ -70,7 +66,14 @@
         "title": "Safe off-device",
         "text": "Pro backs up evidence to Google Drive, even if the phone is gone."
       }
-    ]
+    ],
+    "log": {
+      "breakIn": "Break in",
+      "failed": "Unlock failed",
+      "today": "Today, ",
+      "place": "Copenhagen",
+      "pro": "Pro"
+    }
   },
   "privacy": {
     "eyebrow": "Privacy",

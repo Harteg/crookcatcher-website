@@ -59,10 +59,6 @@
         "text": "Vedi subito se si tratta di uno sblocco fallito o di un'effrazione."
       },
       {
-        "title": "Ora + posizione",
-        "text": "Ogni evento riporta quando e dove è successo."
-      },
-      {
         "title": "Foto + video",
         "text": "Un selfie dell'intruso a ogni tentativo, più il video con audio nella versione Pro."
       },
@@ -70,7 +66,14 @@
         "title": "Al sicuro fuori dal telefono",
         "text": "Pro salva le prove su Google Drive, anche se il telefono non c'è più."
       }
-    ]
+    ],
+    "log": {
+      "breakIn": "Intrusione",
+      "failed": "Sblocco fallito",
+      "today": "Oggi, ",
+      "place": "Copenaghen",
+      "pro": "Pro"
+    }
   },
   "privacy": {
     "eyebrow": "Privacy",
