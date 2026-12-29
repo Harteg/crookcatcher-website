@@ -8,6 +8,7 @@
   },
   "hero": {
     "headline": "Voyez qui a essayé de déverrouiller votre téléphone.",
+    "headlineAccent": "votre téléphone.",
     "subline": "CrookCatcher prend en photo toute personne qui saisit un mauvais code PIN, schéma ou mot de passe, et vous l'envoie par e-mail avec sa position.",
     "playNote": "Gratuit sur Android · Sans inscription",
     "ratingValue": "4,6",
@@ -16,21 +17,17 @@
     "qrLabel": "Sur ordinateur ? Scannez pour l'installer sur votre téléphone.",
     "privacy": "Vos photos vont dans votre boîte mail, pas chez nous.",
     "demo": {
-      "now": "maintenant",
       "lock": "Quelqu'un essaie votre code PIN.",
-      "wrong": "Le code est faux.",
       "photo": "CrookCatcher prend sa photo.",
       "mail": "Et vous l'envoie par e-mail.",
       "enterPin": "Saisissez le code PIN",
-      "wrongPin": "Code PIN incorrect. Réessayez.",
-      "inbox": "Votre boîte mail",
+      "wrongPin": "Code PIN incorrect",
       "mailTitle": "CrookCatcher a pris des photos de votre téléphone",
       "fakeHint": "Il semble déverrouillé, mais c'est un écran d'accueil factice.",
-      "tapHint": "Chaque appui prend une nouvelle photo.",
+      "tapHint": "Une nouvelle photo peut être prise à chaque appli touchée.",
       "messageHint": "Voici ce que voit la personne qui tient votre téléphone.",
       "alarmHint": "L'alarme sonne jusqu'au déverrouillage du téléphone.",
       "moreTitle": "Voyez ce qu'il fait d'autre",
-      "always": "Photo et e-mail",
       "free": "Gratuit",
       "pro": "Pro",
       "fakeTitle": "Écran d'accueil factice",
@@ -45,17 +42,11 @@
         "Souriez ! Vous avez été photographié",
         "Bien essayé"
       ],
-      "apps": [
-        "Photos",
-        "E-mail",
-        "Banque",
-        "Messages",
-        "Cartes",
-        "Agenda",
-        "Fichiers",
-        "Musique",
-        "Paramètres"
-      ]
+      "photoTaken": "Photo prise",
+      "anotherPhoto": "Nouvelle photo prise",
+      "frontCamera": "caméra avant",
+      "toYou": "à vous",
+      "alarmFull": "Alarme à plein volume"
     }
   },
   "spotlight": {

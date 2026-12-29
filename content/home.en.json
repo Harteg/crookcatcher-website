@@ -8,6 +8,7 @@
   },
   "hero": {
     "headline": "See who tried to unlock your phone.",
+    "headlineAccent": "your phone.",
     "subline": "CrookCatcher takes a picture of anyone who enters a wrong password, PIN or pattern, and emails it to you with their location.",
     "playNote": "Free on Android · No registration",
     "ratingValue": "4.6",
@@ -16,21 +17,17 @@
     "qrLabel": "On a computer? Scan to install it on your phone.",
     "privacy": "Your photos go to your inbox, not to us.",
     "demo": {
-      "now": "now",
       "lock": "Someone tries your PIN.",
-      "wrong": "It's wrong.",
       "photo": "CrookCatcher takes their photo.",
       "mail": "And emails it to you.",
       "enterPin": "Enter PIN",
-      "wrongPin": "Wrong PIN. Try again.",
-      "inbox": "Your inbox",
+      "wrongPin": "Wrong PIN",
       "mailTitle": "CrookCatcher took pictures from your phone",
       "fakeHint": "Looks unlocked, but it's a fake home screen.",
-      "tapHint": "Every tap takes another photo.",
+      "tapHint": "It can take another photo when they tap an app.",
       "messageHint": "This is what the person holding your phone sees.",
       "alarmHint": "The alarm plays until the phone is unlocked.",
       "moreTitle": "See what else it can do",
-      "always": "Photo and email",
       "free": "Free",
       "pro": "Pro",
       "fakeTitle": "Fake home screen",
@@ -45,17 +42,11 @@
         "Smile! You've been photographed",
         "Nice try"
       ],
-      "apps": [
-        "Photos",
-        "Mail",
-        "Bank",
-        "Messages",
-        "Maps",
-        "Calendar",
-        "Files",
-        "Music",
-        "Settings"
-      ]
+      "photoTaken": "Photo taken",
+      "anotherPhoto": "Another photo taken",
+      "frontCamera": "front camera",
+      "toYou": "to you",
+      "alarmFull": "Alarm at full volume"
     }
   },
   "spotlight": {

@@ -1,11 +1,12 @@
-<!-- A made-up street map with a pin -->
-<svg viewBox="0 0 120 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-  <rect width="120" height="150" fill="#1d2723" />
-  <path d="M-5 40 125 18M-5 96l130-22M-5 140l130-20M28-5l16 160M84-5l14 160" stroke="#34443c" stroke-width="7" />
-  <path d="M-5 70 125 48" stroke="#4b6156" stroke-width="10" />
-  <circle cx="62" cy="62" r="26" fill="#5ee08f" opacity=".18" />
-  <path d="M62 80c-10-13-14-18-14-25a14 14 0 0 1 28 0c0 7-4 12-14 25z" fill="#5ee08f" />
-  <circle cx="62" cy="55" r="5" fill="#1d2723" />
+<!-- A made-up street map with a pin, in the style of the Play Store screenshots -->
+<svg viewBox="0 0 340 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <rect width="340" height="170" fill="#1f2120" />
+  <path d="M-10 60 60-10H-10z" fill="#0c0e0d" />
+  <path d="M120-10 170 180M180-10 250 180M262-10 300 180M-10 120 350 40M-10 170 350 95M60 180 40 60" stroke="#303332" stroke-width="5" fill="none" />
+  <path d="M90 180 270-10M-10 84 200 180" stroke="#414544" stroke-width="10" fill="none" />
+  <circle cx="225" cy="82" r="38" fill="#5ee08f" fill-opacity=".2" stroke="#5ee08f" stroke-opacity=".6" stroke-width="1.5" />
+  <path d="M225 82c-10-14-15-20-15-28a15 15 0 0 1 30 0c0 8-5 14-15 28z" fill="#5ee08f" />
+  <circle cx="225" cy="54" r="5.5" fill="#1f2120" />
 </svg>
 
 <style>

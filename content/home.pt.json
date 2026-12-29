@@ -8,6 +8,7 @@
   },
   "hero": {
     "headline": "Veja quem tentou desbloquear seu celular.",
+    "headlineAccent": "seu celular.",
     "subline": "O CrookCatcher tira uma foto de quem erra o PIN, o padrão ou a senha e envia para o seu e-mail com a localização.",
     "playNote": "Grátis no Android · Sem cadastro",
     "ratingValue": "4,6",
@@ -16,21 +17,17 @@
     "qrLabel": "No computador? Escaneie para instalar no celular.",
     "privacy": "Suas fotos vão para o seu e-mail, não para nós.",
     "demo": {
-      "now": "agora",
       "lock": "Alguém tenta o seu PIN.",
-      "wrong": "O PIN está errado.",
       "photo": "O CrookCatcher tira uma foto da pessoa.",
       "mail": "E envia para o seu e-mail.",
       "enterPin": "Digite o PIN",
-      "wrongPin": "PIN incorreto. Tente de novo.",
-      "inbox": "Seu e-mail",
+      "wrongPin": "PIN incorreto",
       "mailTitle": "O CrookCatcher tirou fotos do seu celular",
       "fakeHint": "Parece desbloqueado, mas é uma tela inicial falsa.",
-      "tapHint": "Cada toque tira mais uma foto.",
+      "tapHint": "Pode tirar mais uma foto quando a pessoa toca em um app.",
       "messageHint": "É isto que a pessoa com o seu celular vê.",
       "alarmHint": "O alarme toca até o celular ser desbloqueado.",
       "moreTitle": "Veja o que mais ele faz",
-      "always": "Foto e e-mail",
       "free": "Grátis",
       "pro": "Pro",
       "fakeTitle": "Tela inicial falsa",
@@ -45,17 +42,11 @@
         "Sorria! Você foi fotografado",
         "Boa tentativa"
       ],
-      "apps": [
-        "Fotos",
-        "E-mail",
-        "Banco",
-        "Mensagens",
-        "Mapas",
-        "Agenda",
-        "Arquivos",
-        "Música",
-        "Configurações"
-      ]
+      "photoTaken": "Foto tirada",
+      "anotherPhoto": "Mais uma foto tirada",
+      "frontCamera": "câmera frontal",
+      "toYou": "para você",
+      "alarmFull": "Alarme no volume máximo"
     }
   },
   "spotlight": {

@@ -6,6 +6,8 @@
 
   export let content: {
     headline: string;
+    /** The part of the headline shown in green, as on the Play Store screenshots. */
+    headlineAccent: string;
     subline: string;
     playNote: string;
     ratingValue: string;
@@ -17,12 +19,14 @@
   };
   /** Play Store QR code (inline SVG, built at prerender) for desktop visitors. */
   export let qr: string;
+
+  $: [before, after] = content.headline.split(content.headlineAccent);
 </script>
 
 <section class="hero theme-dark" id="section_CC">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <h1 class="hero-title">{content.headline}</h1>
+      <h1 class="hero-title">{before}<span class="accent">{content.headlineAccent}</span>{after}</h1>
       <p class="hero-subline">{content.subline}</p>
 
       <div class="hero-cta">
@@ -53,9 +57,7 @@
     margin-top: -64px;
     padding: 112px 0 72px;
     overflow: hidden;
-    background:
-      radial-gradient(ellipse 50% 60% at 85% 40%, rgba(94, 224, 143, 0.14), transparent 70%),
-      #0b100d;
+    background: #0e1310;
   }
 
   .hero-grid {
@@ -137,6 +139,10 @@
     overflow: hidden;
     clip: rect(0 0 0 0);
     white-space: nowrap;
+  }
+
+  .accent {
+    color: #5ee08f;
   }
 
   .hero-privacy {

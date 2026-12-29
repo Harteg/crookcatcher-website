@@ -8,6 +8,7 @@
   },
   "hero": {
     "headline": "Scopri chi ha provato a sbloccare il tuo telefono.",
+    "headlineAccent": "il tuo telefono.",
     "subline": "CrookCatcher scatta una foto a chiunque inserisca un PIN, una sequenza o una password sbagliati, e te la invia via email con la sua posizione.",
     "playNote": "Gratis su Android · Nessuna registrazione",
     "ratingValue": "4,6",
@@ -16,21 +17,17 @@
     "qrLabel": "Sei al computer? Scansiona il codice per installarla sul telefono.",
     "privacy": "Le tue foto arrivano nella tua casella di posta, non a noi.",
     "demo": {
-      "now": "ora",
       "lock": "Qualcuno prova il tuo PIN.",
-      "wrong": "Il PIN è sbagliato.",
       "photo": "CrookCatcher gli scatta una foto.",
       "mail": "E te la invia via email.",
       "enterPin": "Inserisci il PIN",
-      "wrongPin": "PIN errato. Riprova.",
-      "inbox": "La tua posta",
+      "wrongPin": "PIN errato",
       "mailTitle": "CrookCatcher ha scattato foto dal tuo telefono",
       "fakeHint": "Sembra sbloccato, ma è una schermata iniziale falsa.",
-      "tapHint": "Ogni tocco scatta un'altra foto.",
+      "tapHint": "Può scattare un'altra foto quando viene toccata un'app.",
       "messageHint": "Ecco cosa vede chi ha in mano il tuo telefono.",
       "alarmHint": "L'allarme suona finché il telefono non viene sbloccato.",
       "moreTitle": "Scopri cos'altro può fare",
-      "always": "Foto ed email",
       "free": "Gratis",
       "pro": "Pro",
       "fakeTitle": "Schermata iniziale falsa",
@@ -45,17 +42,11 @@
         "Sorridi! Sei stato fotografato",
         "Bel tentativo"
       ],
-      "apps": [
-        "Foto",
-        "Email",
-        "Banca",
-        "Messaggi",
-        "Mappe",
-        "Calendario",
-        "File",
-        "Musica",
-        "Impostazioni"
-      ]
+      "photoTaken": "Foto scattata",
+      "anotherPhoto": "Altra foto scattata",
+      "frontCamera": "fotocamera anteriore",
+      "toYou": "a te",
+      "alarmFull": "Allarme al massimo volume"
     }
   },
   "spotlight": {

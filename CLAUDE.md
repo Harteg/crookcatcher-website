@@ -46,7 +46,7 @@ so Play Console shows installs per guide. The referrer value must stay URL-encod
 
 ## Homepage demo
 
-The hero plays what the app does (wrong PIN, photo, email). The phone is only an animation; the switches for fake home screen, message and alarm restart it with that feature included. Its texts are in `hero.demo` in `content/home.*.json`; feature names and messages match the app's own translations. It must stay light (no images, video or 3D library), never ask for the visitor's camera, and keep the Play button above it on phones, because nearly all clicks come from the first screen.
+The hero plays what the app does (wrong PIN, photo, email). The phone is only an animation; the switches for fake home screen, message and alarm restart it with that feature included. Its texts are in `hero.demo` in `content/home.*.json`; feature names and messages match the app's own translations. Its look follows the Play Store screenshots (`cc-screenshots` in crookcatcher-tools: colors, badges, cards, card texts), and what a switch does shows right after the wrong PIN. It must stay light (two small photos, no video or 3D library), never ask for the visitor's camera, and keep the Play button above it on phones, because nearly all clicks come from the first screen.
 
 ## Pro prices
 

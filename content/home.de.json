@@ -8,6 +8,7 @@
   },
   "hero": {
     "headline": "Sieh, wer dein Handy entsperren wollte.",
+    "headlineAccent": "entsperren wollte.",
     "subline": "CrookCatcher fotografiert jeden, der eine falsche PIN, ein falsches Muster oder Passwort eingibt, und schickt dir das Foto mit dem Standort per E-Mail.",
     "playNote": "Kostenlos für Android · Ohne Registrierung",
     "ratingValue": "4,6",
@@ -16,21 +17,17 @@
     "qrLabel": "Am Computer? Scanne den Code, um die App auf deinem Handy zu installieren.",
     "privacy": "Deine Fotos gehen in dein Postfach, nicht zu uns.",
     "demo": {
-      "now": "jetzt",
       "lock": "Jemand probiert deine PIN.",
-      "wrong": "Die PIN ist falsch.",
       "photo": "CrookCatcher macht ein Foto.",
       "mail": "Und schickt es dir per E-Mail.",
       "enterPin": "PIN eingeben",
-      "wrongPin": "Falsche PIN. Versuche es noch einmal.",
-      "inbox": "Dein Postfach",
+      "wrongPin": "Falsche PIN",
       "mailTitle": "CrookCatcher hat Bilder von deinem Handy gemacht",
       "fakeHint": "Sieht entsperrt aus, ist aber ein falscher Startbildschirm.",
-      "tapHint": "Jedes Tippen macht ein weiteres Foto.",
+      "tapHint": "Beim Tippen auf eine App kann ein weiteres Foto entstehen.",
       "messageHint": "Das sieht die Person, die dein Handy in der Hand hat.",
       "alarmHint": "Der Alarm läuft, bis das Handy entsperrt wird.",
       "moreTitle": "Was die App noch kann",
-      "always": "Foto und E-Mail",
       "free": "Gratis",
       "pro": "Pro",
       "fakeTitle": "Falscher Startbildschirm",
@@ -45,17 +42,11 @@
         "Lächeln! Du wurdest fotografiert",
         "Netter Versuch"
       ],
-      "apps": [
-        "Fotos",
-        "E-Mail",
-        "Bank",
-        "Nachrichten",
-        "Karten",
-        "Kalender",
-        "Dateien",
-        "Musik",
-        "Einstellungen"
-      ]
+      "photoTaken": "Foto aufgenommen",
+      "anotherPhoto": "Noch ein Foto",
+      "frontCamera": "Frontkamera",
+      "toYou": "an dich",
+      "alarmFull": "Alarm in voller Lautstärke"
     }
   },
   "spotlight": {
