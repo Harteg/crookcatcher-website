@@ -5,7 +5,7 @@ dateUpdated: '2026-12-04'
 datePublished: '2026-12-04'
 description: "Untuk melacak HP Android yang hilang atau dicuri, masuk ke Hub Pencari (Find Hub, dulu Temukan Perangkat Saya atau Find My Device) di google.com/android/find dengan akun Google di ponsel itu. Berikut langkahnya, setelan untuk melacak HP dalam keadaan mati atau offline, dan yang tidak ditunjukkan Hub Pencari: siapa yang memegang ponselmu."
 image: '/images/blog/find-stolen-android-phone-header-id.png'
-imageAlt: 'Cara melacak HP Android yang dicuri. Hub Pencari menampilkannya di peta, memutar suara, mengunci, dan menghapusnya. Tidak menunjukkan siapa yang memegangnya dan tidak memberi tahu soal PIN yang salah.'
+imageAlt: "Lacak HP yang dicuri dengan Hub Pencari. Temukan, kunci, atau hapus. Siapa yang memegangnya? Hub Pencari tidak tahu."
 published: true
 ---
 

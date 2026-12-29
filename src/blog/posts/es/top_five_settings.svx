@@ -4,8 +4,8 @@ subtitle: Los ajustes integrados que hacen que un Android robado no le sirva al 
 dateUpdated: '2026-10-23'
 datePublished: '2025-08-24'
 description: "Los cinco ajustes de Android que más te protegen si te roban el teléfono: un bloqueo de pantalla seguro, la protección ante robo, el Bloqueo remoto, el Localizador y la Verificación de identidad. Dónde encontrar cada uno y lo que todavía no pueden decirte."
-image: '/images/blog/theft_settings_header-es.png'
-imageAlt: "5 ajustes antirrobo para activar hoy: PIN de 6 dígitos o contraseña, protección ante robo, Bloqueo remoto, Localizador y Verificación de identidad."
+image: '/images/blog/top_five_settings-header-es.png'
+imageAlt: "5 ajustes antirrobo para activar hoy. Para que un celular robado no sirva. Gratis e integrados. Casi todos, en un minuto."
 published: true
 ---
 

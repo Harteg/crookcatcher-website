@@ -5,7 +5,7 @@ dateUpdated: '2026-10-22'
 datePublished: '2026-10-22'
 description: "Os celulares Samsung Galaxy não mostram quem tentou desbloqueá-los nem guardam uma lista das tentativas com PIN errado. Veja o que o One UI faz com as tentativas com falha, as configurações da Samsung que valem a pena ativar e como receber uma foto da pessoa por e-mail."
 image: '/images/blog/samsung-who-tried-to-unlock-header-pt.png'
-imageAlt: 'Como descobrir quem tentou desbloquear seu Samsung: os celulares Galaxy contam os erros, mas nunca mostram quem os cometeu. O CrookCatcher tira a foto da pessoa.'
+imageAlt: "Quem tentou desbloquear seu Samsung? O que ele registra e o que não. Padrão incorreto. Seu Galaxy não diz quem foi."
 published: true
 ---
 

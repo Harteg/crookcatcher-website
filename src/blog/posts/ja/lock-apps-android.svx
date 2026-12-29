@@ -5,7 +5,7 @@ dateUpdated: '2026-12-07'
 datePublished: '2026-12-07'
 description: "Android でアプリにロックをかける方法: Galaxy のセキュリティフォルダ、Android 15 以降のプライベート スペース、Xiaomi のアプリロック、どのスマホでも使えるアプリ固定、LINE や WhatsApp などアプリ自体のロック。そして、アプリロックではわからないこと（誰が開こうとしたか）を説明します。"
 image: '/images/blog/lock-apps-android-header-ja.png'
-imageAlt: 'Android でアプリにロックをかける方法。Galaxy: セキュリティフォルダ。Android 15 以降: プライベート スペース。Xiaomi: アプリロック。どのスマホでも: アプリ固定。誰が開こうとしたかはどれもわかりません。'
+imageAlt: "Android のアプリにロックをかける。Galaxy、Pixel、Xiaomi など。誰が開こうとした？アプリロックではわかりません。"
 published: true
 ---
 

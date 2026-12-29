@@ -4,8 +4,8 @@ subtitle: Die Einstellungen, mit denen dein Handy ortbar bleibt, und wie du den 
 dateUpdated: '2026-09-28'
 datePublished: '2025-01-19'
 description: "Ein gestohlenes und ausgeschaltetes Handy lässt sich nicht mehr orten. So machst du das auf Samsung und anderen Android-Handys schwerer und bekommst das Foto des Diebes, bevor es ihm gelingt."
-image: /images/blog/Digital_Solitude_Urban_Shadows.jpeg
-imageAlt: Mann im Schatten mit einem Handy
+image: '/images/blog/block-power-menu-header-de.png'
+imageAlt: "Kann ein Dieb dein Handy ausschalten? So machst du es ihm schwerer. Zuerst PIN eingeben. Einstellung auf vielen Samsungs."
 published: true
 ---
 

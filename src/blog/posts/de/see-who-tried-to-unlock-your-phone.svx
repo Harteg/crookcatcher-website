@@ -4,8 +4,8 @@ subtitle: Mach ein Einbrecher-Selfie, wenn jemand die falsche PIN, das falsche M
 dateUpdated: '2026-10-23'
 datePublished: '2026-09-28'
 description: "Android zeigt nicht, wer dein Handy entsperren wollte. So machst du automatisch ein Foto von jedem, der die falsche PIN, das falsche Muster oder Passwort eingibt, und bekommst es per E-Mail mit dem Standort."
-image: '/images/blog/who-tried-to-unlock-header-de.png'
-imageAlt: 'Handy mit einem falschen Entsperrmuster neben einer CrookCatcher-Warn-E-Mail mit Fotos des Eindringlings und dem Standort'
+image: '/images/blog/see-who-tried-to-unlock-your-phone-header-de.png'
+imageAlt: "Sieh, wer dein Handy entsperren wollte. Mit Foto per E-Mail. Foto und Standort. Per E-Mail an dich."
 published: true
 ---
 

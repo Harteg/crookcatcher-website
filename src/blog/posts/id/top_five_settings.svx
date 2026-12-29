@@ -4,8 +4,8 @@ subtitle: Pengaturan bawaan yang membuat ponsel Android curian tidak berguna bag
 dateUpdated: '2026-10-23'
 datePublished: '2025-08-24'
 description: "Lima pengaturan Android yang paling melindungimu jika ponsel dicuri: kunci layar yang kuat, Perlindungan dari pencurian, Kunci Jarak Jauh, Hub Pencari, dan Cek Identitas. Berikut letak masing-masing, dan apa yang tetap tidak bisa diberitahukannya."
-image: '/images/blog/theft_settings_header-id.png'
-imageAlt: "5 pengaturan anti-pencurian yang perlu diaktifkan: PIN 6 digit atau sandi, Perlindungan dari pencurian, Kunci Jarak Jauh, Hub Pencari, dan Cek Identitas."
+image: '/images/blog/top_five_settings-header-id.png'
+imageAlt: "5 pengaturan anti-pencurian yang perlu aktif. Buat HP curian tidak berguna. Gratis dan bawaan. Kebanyakan kurang dari semenit."
 published: true
 ---
 

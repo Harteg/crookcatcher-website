@@ -4,8 +4,8 @@ subtitle: "Scopri chi ha usato il tuo cellulare: un selfie dell'intruso ogni vol
 dateUpdated: '2026-10-23'
 datePublished: '2026-09-28'
 description: "Android non mostra chi ha provato a sbloccare il tuo telefono. Ecco l'app che fotografa chi prova a sbloccare il telefono con il PIN, la sequenza o la password sbagliati, e ti invia la foto via email con la posizione."
-image: '/images/blog/who-tried-to-unlock-header-it.png'
-imageAlt: "Telefono con un tentativo di sblocco con sequenza sbagliata accanto a un'email di avviso di CrookCatcher con le foto dell'intruso e la posizione"
+image: '/images/blog/see-who-tried-to-unlock-your-phone-header-it.png'
+imageAlt: "Scopri chi voleva sbloccare il tuo telefono. Ricevi la sua foto via email. Foto e posizione. Direttamente via email."
 published: true
 ---
 

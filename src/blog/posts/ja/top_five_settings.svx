@@ -4,8 +4,8 @@ subtitle: 盗まれた Android スマホを泥棒にとって役に立たなく�
 dateUpdated: '2026-10-23'
 datePublished: '2025-08-24'
 description: "Android のスマホ盗難対策でいちばん役立つ設定 5 つ: 強力な画面ロック、盗難保護、リモートロック、Find Hub、ID チェック。それぞれの場所と、それでもわからないことを説明します。"
-image: '/images/blog/theft_settings_header-ja.png'
-imageAlt: '今すぐオンにしたい盗難防止設定 5 選: 6 桁の PIN かパスワード、盗難保護、リモートロック、Find Hub、ID チェック。'
+image: '/images/blog/top_five_settings-header-ja.png'
+imageAlt: "今すぐオンにしたい盗難対策 5 選。盗まれたスマホを使えなくする設定。無料の標準機能。ほとんどは 1 分以内。"
 published: true
 ---
 

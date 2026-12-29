@@ -5,7 +5,7 @@ dateUpdated: '2026-11-13'
 datePublished: '2026-11-13'
 description: "Ponsel Google Pixel tidak menunjukkan siapa yang mencoba membukanya dan tidak menyimpan catatan percobaan PIN yang salah. Berikut yang dilakukan Pixel-mu setelah percobaan gagal, pengaturan perlindungan pencurian yang perlu diaktifkan, dan cara mendapatkan foto orangnya lewat email."
 image: '/images/blog/pixel-who-tried-to-unlock-header-id.png'
-imageAlt: 'Cara melihat siapa yang mencoba membuka Pixel-mu: ponsel Pixel menghitung tebakan salah tetapi tidak pernah menunjukkan pelakunya. CrookCatcher memotret orangnya.'
+imageAlt: "Siapa yang coba membuka Pixel-mu? Yang dicatat dan yang tidak. PIN salah. Pixel tidak menunjukkan siapa."
 published: true
 ---
 

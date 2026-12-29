@@ -4,8 +4,8 @@ subtitle: Les réglages intégrés qui rendent un téléphone Android volé inut
 dateUpdated: '2026-10-23'
 datePublished: '2025-08-24'
 description: "Les cinq réglages Android qui vous protègent le plus en cas de vol : un verrouillage d'écran solide, la Protection contre le vol, le Verrouillage à distance, Find Hub et la Vérification de l'identité. Voici où trouver chacun d'eux, et ce qu'ils ne peuvent toujours pas vous dire."
-image: '/images/blog/theft_settings_header-fr.png'
-imageAlt: "5 réglages antivol à activer aujourd'hui : code à 6 chiffres ou mot de passe, Protection contre le vol, Verrouillage à distance, Find Hub et Vérification de l'identité."
+image: '/images/blog/top_five_settings-header-fr.png'
+imageAlt: "5 réglages antivol à activer aujourd’hui. Pour rendre un téléphone volé inutile. Gratuits et intégrés. Souvent moins d’une minute."
 published: true
 ---
 

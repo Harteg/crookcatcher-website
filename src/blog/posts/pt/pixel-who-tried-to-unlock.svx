@@ -5,7 +5,7 @@ dateUpdated: '2026-11-13'
 datePublished: '2026-11-13'
 description: "Os celulares Google Pixel não mostram quem tentou desbloqueá-los nem guardam um registro das tentativas com PIN errado. Veja o que seu Pixel faz depois de desbloqueios com falha, as configurações de proteção contra roubo que valem a pena ativar e como receber uma foto da pessoa por e-mail."
 image: '/images/blog/pixel-who-tried-to-unlock-header-pt.png'
-imageAlt: 'Como descobrir quem tentou desbloquear seu Pixel: os celulares Pixel contam os erros, mas nunca mostram quem os cometeu. O CrookCatcher tira a foto da pessoa.'
+imageAlt: "Quem tentou desbloquear seu Pixel? O que ele registra e o que não. PIN incorreto. Seu Pixel não diz quem foi."
 published: true
 ---
 

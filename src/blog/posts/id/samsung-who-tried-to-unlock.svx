@@ -5,7 +5,7 @@ dateUpdated: '2026-10-22'
 datePublished: '2026-10-22'
 description: "Ponsel Samsung Galaxy tidak menunjukkan siapa yang mencoba membukanya dan tidak menyimpan daftar percobaan PIN yang salah. Berikut yang dilakukan One UI terhadap percobaan gagal, pengaturan Samsung yang layak diaktifkan, dan cara mendapatkan foto orangnya lewat email."
 image: '/images/blog/samsung-who-tried-to-unlock-header-id.png'
-imageAlt: 'Cara melihat siapa yang mencoba membuka ponsel Samsung-mu: ponsel Galaxy menghitung tebakan salah tetapi tidak pernah menunjukkan pelakunya. CrookCatcher memotret orangnya.'
+imageAlt: "Siapa yang coba membuka Samsung-mu? Yang dicatat dan yang tidak. Pola salah. Galaxy tidak menunjukkan siapa."
 published: true
 ---
 

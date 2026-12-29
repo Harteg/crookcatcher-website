@@ -5,7 +5,7 @@ dateUpdated: '2026-12-07'
 datePublished: '2026-12-07'
 description: "Cómo poner contraseña a las aplicaciones en Android: Carpeta segura en Samsung Galaxy, Espacio privado en Android 15 o posterior, bloqueo de aplicaciones en Xiaomi, fijación de apps en cualquier teléfono y el bloqueo que traen apps como WhatsApp. Y lo que un bloqueo de aplicaciones no hace: mostrarte quién intentó entrar."
 image: '/images/blog/lock-apps-android-header-es.png'
-imageAlt: 'Cómo poner contraseña a las aplicaciones en Android. Samsung: Carpeta segura. Android 15+: Espacio privado. Xiaomi: bloqueo de aplicaciones. Cualquier teléfono: fijación de apps. Ninguno muestra quién intentó entrar.'
+imageAlt: "Pon contraseña a tus apps en Android. Samsung, Pixel, Xiaomi y otros. ¿Quién intentó entrar? El bloqueo de apps no lo dice."
 published: true
 ---
 

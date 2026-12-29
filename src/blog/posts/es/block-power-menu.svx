@@ -4,8 +4,8 @@ subtitle: Los ajustes que mantienen tu teléfono localizable, y cómo captar al 
 dateUpdated: '2026-09-28'
 datePublished: '2025-01-19'
 description: "Un celular robado y apagado no se puede rastrear. Así puedes ponérselo más difícil en Samsung y otros teléfonos Android, y obtener la foto del ladrón antes de que lo consiga."
-image: /images/blog/Digital_Solitude_Urban_Shadows.jpeg
-imageAlt: Hombre en la sombra con un teléfono
+image: '/images/blog/block-power-menu-header-es.png'
+imageAlt: "¿Puede un ladrón apagar tu celular? Cómo ponérselo más difícil. Primero, ingresa tu PIN. Un ajuste de muchos Samsung."
 published: true
 ---
 

@@ -5,7 +5,7 @@ dateUpdated: '2026-12-06'
 datePublished: '2026-12-06'
 description: "O Android não mostra quem mexeu no seu celular. Ele não guarda registro de quem tentou desbloquear e nunca tira foto. Para descobrir, instale um aplicativo que fotografe quem erra o PIN e envie a foto por e-mail com a localização. Veja o que o Android mostra e como configurar."
 image: '/images/blog/who-touched-my-phone-header-pt.png'
-imageAlt: 'Quem mexeu no meu celular? O Android não guarda registro nem tira foto. O CrookCatcher fotografa quem erra o PIN e envia a foto por e-mail com a localização.'
+imageAlt: "Quem mexeu no meu celular? Como descobrir no Android. Sem lista, sem foto. O Android não mostra."
 published: true
 ---
 

@@ -5,7 +5,7 @@ dateUpdated: '2026-10-23'
 datePublished: '2026-10-23'
 description: "Android führt keine Liste der fehlgeschlagenen Entsperrversuche und zeigt nicht, wer sie gemacht hat. Es zählt falsche Eingaben nur, um das Handy immer länger zu sperren. Hier steht genau, was Android tut und wie du stattdessen ein Foto der Person bekommst."
 image: '/images/blog/failed-unlock-attempts-android-header-de.png'
-imageAlt: 'Kann man fehlgeschlagene Entsperrversuche unter Android sehen? Android zählt nur die Fehlversuche. CrookCatcher zeigt dir, wer sie gemacht hat.'
+imageAlt: "Fehlgeschlagene Entsperrversuche sehen? Was Android bei falscher PIN macht. Liste der Versuche. Android führt keine."
 published: true
 ---
 

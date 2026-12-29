@@ -4,8 +4,8 @@ subtitle: Le impostazioni integrate che rendono inutile a un ladro un telefono A
 dateUpdated: '2026-10-23'
 datePublished: '2025-08-24'
 description: "Le cinque impostazioni antifurto Android che ti proteggono di più se ti rubano il telefono: un blocco schermo sicuro, la Protezione dai furti, il Blocco remoto, Find Hub e la Verifica dell'identità. Ecco dove trovarle, e cosa non possono ancora dirti."
-image: '/images/blog/theft_settings_header-it.png'
-imageAlt: "5 impostazioni antifurto da attivare oggi: PIN di 6 cifre o password, Protezione dai furti, Blocco remoto, Find Hub e Verifica dell'identità."
+image: '/images/blog/top_five_settings-header-it.png'
+imageAlt: "5 impostazioni antifurto da attivare oggi. Un telefono rubato diventa inutile. Gratis e integrate. Quasi tutte in un minuto."
 published: true
 ---
 

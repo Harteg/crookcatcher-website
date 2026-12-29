@@ -4,8 +4,8 @@ subtitle: "Saiba se alguém mexeu no seu celular: uma selfie do intruso sempre q
 dateUpdated: '2026-10-23'
 datePublished: '2026-09-28'
 description: "O Android não mostra quem tentou desbloquear seu celular. Veja como tirar automaticamente uma foto de quem errar o PIN, o padrão ou a senha, e receber por e-mail junto com a localização."
-image: '/images/blog/who-tried-to-unlock-header-pt.png'
-imageAlt: 'Celular mostrando uma tentativa de desbloqueio com padrão errado ao lado de um alerta do CrookCatcher por e-mail com fotos do intruso e localização'
+image: '/images/blog/see-who-tried-to-unlock-your-phone-header-pt.png'
+imageAlt: "Veja quem tentou desbloquear seu celular. Receba a foto por e-mail. Foto e localização. Direto no seu e-mail."
 published: true
 ---
 

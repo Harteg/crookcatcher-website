@@ -4,8 +4,8 @@ subtitle: スマホを追跡できる状態に保つ設定と、泥棒の姿を�
 dateUpdated: '2026-09-28'
 datePublished: '2025-01-19'
 description: "スマホを盗まれて電源を切られると、位置情報で探せなくなります。Galaxy やほかの Android スマホで電源を切れないようにする設定、機内モード対策、泥棒が成功する前にその写真を手に入れる方法を紹介します。"
-image: /images/blog/Digital_Solitude_Urban_Shadows.jpeg
-imageAlt: スマホを持つ影の中の男
+image: '/images/blog/block-power-menu-header-ja.png'
+imageAlt: "泥棒はスマホの電源を切れる？切られにくくする設定。先に PIN を入力。Galaxy の多くの機種にある設定。"
 published: true
 ---
 

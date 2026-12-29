@@ -5,7 +5,7 @@ dateUpdated: '2026-11-13'
 datePublished: '2026-11-13'
 description: "Google-Pixel-Handys zeigen nicht, wer sie entsperren wollte, und führen kein Protokoll falscher PIN-Eingaben. Hier steht, was dein Pixel nach Fehlversuchen tut, welche Einstellungen des Diebstahlschutzes du aktivieren solltest und wie du per E-Mail ein Foto der Person bekommst."
 image: '/images/blog/pixel-who-tried-to-unlock-header-de.png'
-imageAlt: 'So siehst du, wer dein Pixel entsperren wollte: Pixel-Handys zählen falsche Eingaben, zeigen aber nie, wer sie gemacht hat. CrookCatcher macht ein Foto der Person.'
+imageAlt: "Wer wollte dein Pixel entsperren? Was es aufzeichnet und was nicht. Falsche PIN. Dein Pixel sagt nicht, wer."
 published: true
 ---
 

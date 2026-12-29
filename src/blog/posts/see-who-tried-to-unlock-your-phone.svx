@@ -4,7 +4,7 @@ subtitle: Take an intruder selfie when someone enters the wrong PIN, pattern or 
 dateUpdated: '2026-11-13'
 datePublished: '2026-09-28'
 description: "Android doesn't show who tried to unlock your phone. Here's how to automatically take a photo of anyone who enters the wrong PIN, pattern or password, and get it by email with their location."
-image: '/images/blog/see-who-tried-to-unlock-your-phone-header.png'
+image: '/images/blog/see-who-tried-to-unlock-your-phone-header-2.png'
 imageAlt: 'See who tried to unlock your phone. A phone shows a CrookCatcher email with a photo of the person. A card says the photo and location are emailed to you.'
 published: true
 ---

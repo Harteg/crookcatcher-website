@@ -4,8 +4,8 @@ subtitle: "Sabe si alguien usó tu celular: una foto del intruso cada vez que al
 dateUpdated: '2026-10-23'
 datePublished: '2026-09-28'
 description: "Android no muestra quién intentó desbloquear tu teléfono. Así puedes tomar automáticamente una foto de quien ingrese un PIN, patrón o contraseña incorrectos, y recibirla por correo con su ubicación."
-image: '/images/blog/who-tried-to-unlock-header-es.png'
-imageAlt: 'Teléfono con un intento de desbloqueo con patrón incorrecto junto a una alerta de CrookCatcher por correo con fotos del intruso y la ubicación'
+image: '/images/blog/see-who-tried-to-unlock-your-phone-header-es.png'
+imageAlt: "Descubre quién intentó desbloquear tu celular. Recibe su foto por correo. Foto y ubicación. Directo a tu correo."
 published: true
 ---
 

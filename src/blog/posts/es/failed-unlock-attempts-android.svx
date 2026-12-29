@@ -5,7 +5,7 @@ dateUpdated: '2026-10-23'
 datePublished: '2026-10-23'
 description: "Android no guarda una lista de los intentos fallidos de desbloqueo ni muestra quién los hizo. Solo cuenta los intentos para bloquear el teléfono cada vez más tiempo. Esto es exactamente lo que hace Android, y cómo obtener una foto de la persona."
 image: '/images/blog/failed-unlock-attempts-android-header-es.png'
-imageAlt: '¿Se pueden ver los intentos fallidos de desbloqueo en Android? Android solo cuenta los errores. CrookCatcher te muestra quién los cometió.'
+imageAlt: "¿Se pueden ver los intentos fallidos? Qué hace Android con un PIN incorrecto. Lista de intentos. Android no la guarda."
 published: true
 ---
 

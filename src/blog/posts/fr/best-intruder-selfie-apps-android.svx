@@ -5,7 +5,7 @@ dateUpdated: '2026-12-28'
 datePublished: '2026-12-28'
 description: "Une application de selfie de l'intrus prend une photo quand quelqu'un saisit un mauvais code sur votre téléphone Android. CrookCatcher, Lockwatch, WTMP, Third Eye et Hidden Eye comparées : où va la photo, téléchargements et notes."
 image: '/images/blog/best-intruder-selfie-apps-android-header-fr.png'
-imageAlt: "Une photo en cas de mauvais code : les meilleures applications Android en 2027. Cinq applications comparées sur ce que devient la photo."
+imageAlt: "Mauvais code, photo prise : les meilleures applis. Cinq applications Android comparées. Si le téléphone a disparu. L’e-mail vous parvient quand même."
 published: true
 ---
 

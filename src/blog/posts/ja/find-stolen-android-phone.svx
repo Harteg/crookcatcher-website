@@ -5,7 +5,7 @@ dateUpdated: '2026-12-04'
 datePublished: '2026-12-04'
 description: "紛失した、または盗まれた Android のスマホを探すには、スマホに登録した Google アカウントで Find Hub（旧「デバイスを探す」、google.com/android/find）にログインします。地図で位置を確認し、音を鳴らす、紛失としてマークする、消去することができます。手順と、オフラインや電源オフのスマホを探すための設定、そして Find Hub ではわからないこと（誰が持っているか）を説明します。"
 image: '/images/blog/find-stolen-android-phone-header-ja.png'
-imageAlt: '盗まれた Android のスマホを探す方法: Find Hub は地図に表示し、音を鳴らし、ロックと消去ができます。誰が持っているかはわからず、間違った PIN の通知もありません。'
+imageAlt: "盗まれたスマホをFind Hubで探す。位置の確認、ロック、消去。誰が持っている？Find Hub ではわかりません。"
 published: true
 ---
 
