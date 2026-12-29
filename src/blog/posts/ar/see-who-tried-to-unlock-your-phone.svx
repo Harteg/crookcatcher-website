@@ -4,8 +4,8 @@ subtitle: التقط صورة سيلفي للمتسلل عندما يُدخل أ
 dateUpdated: '2026-10-23'
 datePublished: '2026-09-28'
 description: "لا يُظهر Android من حاول فتح هاتفك. إليك كيف تلتقط تلقائيًا صورة لكل من يُدخل PIN أو نمطًا أو كلمة مرور خاطئة، وتستلمها بالبريد الإلكتروني مع موقعه."
-image: '/images/blog/who-tried-to-unlock-header-ar.png'
-imageAlt: 'هاتف يعرض محاولة نمط قفل خاطئة بجانب بريد تنبيه من CrookCatcher مع صور المتسلل والموقع'
+image: '/images/blog/see-who-tried-to-unlock-your-phone-header-ar.png'
+imageAlt: "اعرف من حاول فتح قفل هاتفك. تصلك صورته بالبريد الإلكتروني. الصورة والموقع. يصلانك بالبريد الإلكتروني."
 published: true
 ---
 

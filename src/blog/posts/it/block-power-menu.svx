@@ -4,8 +4,8 @@ subtitle: Le impostazioni che mantengono il telefono rintracciabile, e come foto
 dateUpdated: '2026-09-28'
 datePublished: '2025-01-19'
 description: "Un telefono rubato e spento non si può rintracciare. Ecco come impedire lo spegnimento dalla schermata di blocco su Samsung e sugli altri telefoni Android, come bloccare la modalità aereo e come ottenere la foto del ladro prima che ci riesca."
-image: /images/blog/Digital_Solitude_Urban_Shadows.jpeg
-imageAlt: Uomo nell'ombra con un telefono
+image: '/images/blog/block-power-menu-header-it.png'
+imageAlt: "Un ladro può spegnere il tuo telefono? Come renderglielo più difficile. Prima inserisci il PIN. Un’impostazione di molti Samsung."
 published: true
 ---
 

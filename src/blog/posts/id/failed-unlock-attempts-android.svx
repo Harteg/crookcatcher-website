@@ -5,7 +5,7 @@ dateUpdated: '2026-10-23'
 datePublished: '2026-10-23'
 description: "Android tidak menyimpan daftar percobaan buka kunci yang gagal dan tidak menunjukkan siapa pelakunya. Android hanya menghitung tebakan yang salah untuk mengunci ponsel makin lama. Berikut yang persisnya dilakukan Android, dan cara mendapatkan foto orangnya."
 image: '/images/blog/failed-unlock-attempts-android-header-id.png'
-imageAlt: 'Bisakah melihat percobaan buka kunci yang gagal di Android? Android hanya menghitung kesalahan. CrookCatcher menunjukkan siapa pelakunya.'
+imageAlt: "Bisakah melihat percobaan yang gagal? Yang dilakukan Android saat PIN salah. Daftar percobaan. Android tidak menyimpannya."
 published: true
 ---
 

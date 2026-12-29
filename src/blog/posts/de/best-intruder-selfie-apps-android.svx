@@ -5,7 +5,7 @@ dateUpdated: '2026-12-28'
 datePublished: '2026-12-28'
 description: "Eine Einbrecher-Selfie-App macht ein Foto, wenn jemand auf deinem Android-Handy eine falsche PIN eingibt. CrookCatcher, Lockwatch, WTMP, Third Eye und Hidden Eye im Vergleich: wo das Foto landet, Downloads und Bewertungen."
 image: '/images/blog/best-intruder-selfie-apps-android-header-de.png'
-imageAlt: 'Foto bei falscher PIN: die besten Apps für Android 2027. Fünf Apps im Vergleich: Was passiert mit dem Foto?'
+imageAlt: "Foto bei falscher PIN: die besten Apps. Fünf Android-Apps im Vergleich. Wenn das Handy weg ist. Die E-Mail kommt trotzdem an."
 published: true
 ---
 

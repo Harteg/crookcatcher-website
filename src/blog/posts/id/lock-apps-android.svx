@@ -5,7 +5,7 @@ dateUpdated: '2026-12-07'
 datePublished: '2026-12-07'
 description: "Cara mengunci aplikasi di HP Android: Folder Aman di Samsung Galaxy, Ruang privasi di Android 15 dan yang lebih baru, kunci aplikasi di Xiaomi, pasang pin aplikasi di ponsel mana pun, dan kunci bawaan di aplikasi seperti WhatsApp. Plus yang tidak bisa dilakukan kunci aplikasi: menunjukkan siapa yang mencoba masuk."
 image: '/images/blog/lock-apps-android-header-id.png'
-imageAlt: 'Cara mengunci aplikasi di HP Android. Samsung: Folder Aman. Android 15+: Ruang privasi. Xiaomi: kunci aplikasi. Ponsel mana pun: pasang pin aplikasi. Tidak ada yang menunjukkan siapa yang mencoba masuk.'
+imageAlt: "Cara mengunci aplikasi di Android. Samsung, Pixel, Xiaomi, dan lainnya. Siapa yang mencoba masuk? Kunci aplikasi tidak memberi tahu."
 published: true
 ---
 

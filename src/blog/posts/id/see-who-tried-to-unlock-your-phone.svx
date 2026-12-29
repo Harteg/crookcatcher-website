@@ -4,8 +4,8 @@ subtitle: Ambil selfie penyusup saat seseorang memasukkan PIN, pola, atau sandi 
 dateUpdated: '2026-10-23'
 datePublished: '2026-09-28'
 description: "Android tidak menunjukkan siapa yang mencoba membuka ponselmu. Berikut cara otomatis memotret siapa pun yang memasukkan PIN, pola, atau sandi yang salah, dan menerimanya lewat email beserta lokasinya."
-image: '/images/blog/who-tried-to-unlock-header-id.png'
-imageAlt: 'Ponsel yang menampilkan percobaan pola kunci yang salah di samping email peringatan CrookCatcher dengan foto penyusup dan lokasi'
+image: '/images/blog/see-who-tried-to-unlock-your-phone-header-id.png'
+imageAlt: "Lihat siapa yang coba membuka HP-mu. Terima fotonya lewat email. Foto dan lokasi. Dikirim ke emailmu."
 published: true
 ---
 

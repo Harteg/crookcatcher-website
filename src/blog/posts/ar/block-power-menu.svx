@@ -4,8 +4,8 @@ subtitle: الإعدادات التي تُبقي هاتفك قابلًا للت�
 dateUpdated: '2026-09-28'
 datePublished: '2025-01-19'
 description: "الهاتف المسروق المُطفأ لا يمكن تتبعه. إليك كيف تُصعّب ذلك على هواتف Samsung وغيرها من هواتف Android، وكيف تحصل على صورة اللص قبل أن ينجح."
-image: /images/blog/Digital_Solitude_Urban_Shadows.jpeg
-imageAlt: رجل في الظل يحمل هاتفًا
+image: '/images/blog/block-power-menu-header-ar.png'
+imageAlt: "هل يمكن للسارق إطفاء هاتفك؟ كيف تجعل ذلك أصعب. أدخل رمز PIN أولًا. إعداد في كثير من هواتف Samsung."
 published: true
 ---
 

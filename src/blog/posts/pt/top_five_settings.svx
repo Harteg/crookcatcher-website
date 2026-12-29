@@ -4,8 +4,8 @@ subtitle: As configurações nativas que deixam um celular Android roubado inút
 dateUpdated: '2026-10-23'
 datePublished: '2025-08-24'
 description: "As cinco configurações do Android que mais protegem você se o celular for roubado: um bloqueio de tela forte, a Proteção contra roubo, o Bloqueio Remoto, o Find Hub e a Confirmação de Identidade. Veja onde encontrar cada uma, e o que elas ainda não conseguem dizer."
-image: '/images/blog/theft_settings_header-pt.png'
-imageAlt: "5 configurações antirroubo para ativar hoje: PIN de 6 dígitos ou senha, Proteção contra roubo, Bloqueio Remoto, Find Hub e Confirmação de Identidade."
+image: '/images/blog/top_five_settings-header-pt.png'
+imageAlt: "5 configurações antirroubo para ativar hoje. Deixe um celular roubado inútil. Grátis e nativas. A maioria em até um minuto."
 published: true
 ---
 

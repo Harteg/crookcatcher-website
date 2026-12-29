@@ -5,7 +5,7 @@ dateUpdated: '2026-10-22'
 datePublished: '2026-10-22'
 description: "لا تُظهر هواتف Samsung Galaxy من حاول فتحها ولا تحتفظ بقائمة بمحاولات PIN الخاطئة. إليك ما تفعله One UI مع المحاولات الفاشلة، وإعدادات Samsung التي يستحق تفعيلها، وكيف تحصل على صورة الشخص بالبريد الإلكتروني."
 image: '/images/blog/samsung-who-tried-to-unlock-header-ar.png'
-imageAlt: 'كيف تعرف من حاول فتح هاتف Samsung الخاص بك: تعدّ هواتف Galaxy التخمينات الخاطئة لكنها لا تُظهر من قام بها أبدًا. يلتقط CrookCatcher صورته.'
+imageAlt: "من حاول فتح هاتف Samsung الخاص بك؟ ما الذي يسجّله وما الذي لا يسجّله. نمط خاطئ. لا يخبرك Galaxy من كان."
 published: true
 ---
 

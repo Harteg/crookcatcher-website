@@ -42,6 +42,10 @@ Each header is one `page(...)` call in `scripts/guide-headers/make.py`. Add one 
 bash scripts/guide-headers/render.sh <slug>
 ```
 
+Translations: put the guide's texts for every language, English included, in `scripts/guide-headers/text.py` and loop over them with `langs(slug)` in `make.py`, as the other translated guides do. Then render `<slug>.<lang>`; the image is `<slug>-header-<lang>.png`. Use the setting names from that language's guide. Text that is too wide is shrunk, and `render.sh` prints `TEXT TOO LONG` if it still doesn't fit. Arabic is mirrored automatically.
+
+**Publishing a new file name:** push the images first, wait until they load on the live site, then push the guide that uses them. During a deploy some Cloudflare servers still run the old version, and a "not found" answer is stored for four hours. That's why three English headers are called `<slug>-header-2.png`.
+
 Look at the PNG at full size and at about 340 px wide (the blog list) before using it.
 
 ## Other graphics with text (Claude Code)

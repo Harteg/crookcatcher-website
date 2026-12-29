@@ -5,7 +5,7 @@ dateUpdated: '2026-12-05'
 datePublished: '2026-12-05'
 description: "Para rastrear um celular Samsung perdido ou roubado, entre no Samsung Find com a sua conta Samsung. Dá para ver o celular no mapa, fazer tocar, bloquear, acompanhar a localização e apagar os dados. Veja o passo a passo, o que ativar antes e o que o Samsung Find não mostra: quem está com o aparelho."
 image: '/images/blog/samsung-find-stolen-phone-header-pt.png'
-imageAlt: 'Samsung Find: como rastrear um Galaxy perdido ou roubado. Mostra o celular no mapa, faz tocar, bloqueia e apaga os dados. Não mostra quem está com ele nem avisa sobre PINs errados.'
+imageAlt: "Rastreie um Galaxy perdido com Samsung Find. Localize, bloqueie ou apague. Está desligado? Você vê a última localização."
 published: true
 ---
 

@@ -5,7 +5,7 @@ dateUpdated: '2026-10-23'
 datePublished: '2026-10-23'
 description: "لا يحتفظ Android بقائمة بمحاولات فتح القفل الفاشلة ولا يُظهر من قام بها. هو يعدّ التخمينات الخاطئة فقط ليقفل الهاتف لفترات أطول فأطول. إليك ما يفعله Android بالضبط، وكيف تحصل على صورة الشخص بدلًا من ذلك."
 image: '/images/blog/failed-unlock-attempts-android-header-ar.png'
-imageAlt: 'هل يمكنك رؤية محاولات فتح القفل الفاشلة على Android؟ يعدّ Android الأخطاء فقط. أما CrookCatcher فيُظهر لك من ارتكبها.'
+imageAlt: "هل يمكنك رؤية محاولات الفتح الفاشلة؟ ماذا يفعل Android عند إدخال PIN خاطئ. قائمة المحاولات. لا يحتفظ بها Android."
 published: true
 ---
 

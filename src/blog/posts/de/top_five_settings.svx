@@ -4,8 +4,8 @@ subtitle: Die eingebauten Einstellungen, die ein gestohlenes Android-Handy für 
 dateUpdated: '2026-10-23'
 datePublished: '2025-08-24'
 description: "Die fünf Android-Einstellungen, die dich bei einem Diebstahl am besten schützen: eine starke Displaysperre, Diebstahlschutz, Sperren per Fernzugriff, Find Hub und Identitätsüberprüfung. Hier steht, wo du sie findest und was sie trotzdem nicht verraten."
-image: '/images/blog/theft_settings_header-de.png'
-imageAlt: "5 Einstellungen gegen Diebstahl: 6-stellige PIN oder Passwort, Diebstahlschutz, Sperren per Fernzugriff, Find Hub und Identitätsüberprüfung."
+image: '/images/blog/top_five_settings-header-de.png'
+imageAlt: "5 Einstellungen gegen Diebstahl. So wird ein gestohlenes Handy nutzlos. Kostenlos und eingebaut. Meist in unter einer Minute."
 published: true
 ---
 

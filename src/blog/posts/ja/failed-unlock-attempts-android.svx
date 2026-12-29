@@ -5,7 +5,7 @@ dateUpdated: '2026-10-23'
 datePublished: '2026-10-23'
 description: "Android にロック解除の履歴は残らず、誰が試したかも表示されません。何回まで失敗できるか、間違えた回数を Android がどう使っているか、代わりに相手の写真を手に入れる方法を説明します。"
 image: '/images/blog/failed-unlock-attempts-android-header-ja.png'
-imageAlt: "Android でロック解除の失敗は見られる？Android は間違えた回数を数えるだけ。誰だったかを知る方法を紹介します。"
+imageAlt: "ロック解除の失敗履歴は見られる？PIN を間違えると Android はどうなる？失敗の一覧。Android には残りません。"
 published: true
 ---
 

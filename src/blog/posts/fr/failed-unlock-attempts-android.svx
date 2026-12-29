@@ -5,7 +5,7 @@ dateUpdated: '2026-10-23'
 datePublished: '2026-10-23'
 description: "Android ne garde aucune liste des tentatives de déverrouillage ratées et ne montre jamais qui les a faites. Il compte seulement les erreurs pour bloquer le téléphone de plus en plus longtemps. Voici exactement ce que fait Android, et comment obtenir une photo de la personne."
 image: '/images/blog/failed-unlock-attempts-android-header-fr.png'
-imageAlt: "Peut-on voir les tentatives de déverrouillage ratées sur Android ? Android ne fait que les compter. CrookCatcher vous montre qui les a faites."
+imageAlt: "Peut-on voir les tentatives ratées ? Ce que fait Android après un mauvais code. Liste des tentatives. Android n’en garde aucune."
 published: true
 ---
 
