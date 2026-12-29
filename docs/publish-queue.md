@@ -22,7 +22,7 @@ How to use it:
 | who-touched-my-phone | yes | Published 2026-12-06 | signs-someone-went-through-your-phone, best-intruder-selfie-apps-android | That WTMP is described fairly; its listing details against Google Play |
 | lock-apps-android | yes | Published 2026-12-07 | fake-home-screen-android, signs-someone-went-through-your-phone | Whether Android 17's App lock has reached regular Pixels yet; the app pinning path; whether this topic is close enough to the app |
 | crookcatcher-vs-lockwatch | yes | Published 2026-12-08 | best-intruder-selfie-apps-android | Lockwatch facts checked against its Play listing and the app on a Pixel 9a (Dec 6, 2026) |
-| anti-theft-apps-android | yes | Draft | — | The Theft protection and Find Hub menu paths on a real phone; the three Lost device protection switches on a Galaxy |
+| anti-theft-apps-android | yes | Published 2026-12-29 | — | The Theft protection and Find Hub menu paths on a real phone; the three Lost device protection switches on a Galaxy |
 
 ## Links to add once a guide is published
 

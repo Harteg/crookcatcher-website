@@ -130,7 +130,7 @@ A: Google's Theft protection works on most Android phones, including Samsung. Sa
 A: Sometimes, from the lock screen. Some phones, including many Samsung models, can require your PIN to turn off. Read [how to stop thieves from turning off your phone](/blog/block-power-menu).
 
 ### Q: Do I need an anti-theft app if I use these settings?
-A: The settings protect your data and help you locate the phone. They can't show you who tried to unlock it. An app like CrookCatcher adds a photo, the location and an email alert at the moment someone tries.
+A: The settings protect your data and help you locate the phone. They can't show you who tried to unlock it. An app like CrookCatcher adds a photo, the location and an email alert at the moment someone tries. See [what's built in and what an anti-theft app adds](/blog/anti-theft-apps-android).
 
 ## Sources
 

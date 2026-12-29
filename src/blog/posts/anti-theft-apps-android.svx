@@ -1,12 +1,12 @@
 ---
 title: "Anti-Theft Apps for Android: What's Built In and What to Add (2027)"
 subtitle: What Google and Samsung already give you for free, and the one job you still need an app for
-dateUpdated: '2026-12-28'
-datePublished: '2026-12-28'
+dateUpdated: '2026-12-29'
+datePublished: '2026-12-29'
 description: "Android's free anti-theft tools can lock, find or erase a stolen phone. See what to turn on first, and what an anti-theft app adds."
 image: '/images/blog/anti-theft-apps-android-header.png'
 imageAlt: 'Anti-theft apps for Android: lock, find and erase are built in; a photo of the person needs an app.'
-published: false
+published: true
 ---
 
 <script>
