@@ -116,10 +116,10 @@ Ele já foi baixado mais de 12 milhões de vezes desde 2014 e tira cerca de 1,2 
 R: Um bloqueio de tela forte. Um PIN de 6 dígitos ou uma senha protegem todo o resto; se o ladrão conseguir adivinhar seu bloqueio, ele pode desativar as outras configurações.
 
 ### P: O Android tem proteção contra roubo nativa?
-R: Sim. A Proteção contra roubo inclui o Bloqueio por Detecção de Roubo, o Bloqueio de Dispositivo Off-line e o Bloqueio por Falha na Autenticação, e você pode adicionar o Bloqueio Remoto e a Confirmação de Identidade. Elas ficam em Configurações > Google > Todos os serviços > Proteção contra roubo.
+R: Sim. A Proteção contra roubo inclui o Bloqueio por Detecção de Roubo, o Bloqueio de Dispositivo Off-line e o Bloqueio por Falha na Autenticação, e você pode adicionar o Bloqueio Remoto e a Confirmação de Identidade. Elas ficam em `Configurações > Google > Todos os serviços > Proteção contra roubo`.
 
 ### P: Essas configurações funcionam em celulares Samsung?
-R: A Proteção contra roubo do Google funciona na maioria dos celulares Android, incluindo os Samsung. Os celulares Samsung Galaxy também têm seu próprio menu de Proteção contra roubo, em Configurações > Segurança e privacidade > Proteção do aparelho perdido.
+R: A Proteção contra roubo do Google funciona na maioria dos celulares Android, incluindo os Samsung. Os celulares Samsung Galaxy também têm seu próprio menu de Proteção contra roubo, em `Configurações > Segurança e privacidade > Proteção do aparelho perdido`.
 
 ### P: O ladrão ainda consegue desligar meu celular?
 R: Às vezes, pela tela de bloqueio. Alguns celulares, incluindo muitos modelos Samsung, podem exigir seu PIN para desligar. Leia [como impedir que ladrões desliguem seu celular](/pt/blog/block-power-menu).

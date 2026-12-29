@@ -116,10 +116,10 @@ L'app a été téléchargée plus de 12 millions de fois depuis 2014 et prend en
 R : Un verrouillage d'écran solide. Un code PIN à 6 chiffres ou un mot de passe protège tout le reste ; si un voleur peut deviner votre verrouillage, il peut désactiver les autres réglages.
 
 ### Q : Android a-t-il une protection contre le vol intégrée ?
-R : Oui. La Protection contre le vol comprend le Verrouillage en cas de détection de vol, le Verrouillage de l'appareil hors connexion et le Verrouillage en cas d'échec de l'authentification, et vous pouvez y ajouter le Verrouillage à distance et la Vérification de l'identité. Ils se trouvent dans Paramètres > Google > Tous les services > Protection contre le vol.
+R : Oui. La Protection contre le vol comprend le Verrouillage en cas de détection de vol, le Verrouillage de l'appareil hors connexion et le Verrouillage en cas d'échec de l'authentification, et vous pouvez y ajouter le Verrouillage à distance et la Vérification de l'identité. Ils se trouvent dans `Paramètres > Google > Tous les services > Protection contre le vol`.
 
 ### Q : Ces réglages fonctionnent-ils sur les téléphones Samsung ?
-R : La Protection contre le vol de Google fonctionne sur la plupart des téléphones Android, y compris Samsung. Les téléphones Samsung Galaxy ont aussi leur propre menu Protection contre le vol, dans Paramètres > Sécurité et confidentialité > Protection de l'appareil perdu.
+R : La Protection contre le vol de Google fonctionne sur la plupart des téléphones Android, y compris Samsung. Les téléphones Samsung Galaxy ont aussi leur propre menu Protection contre le vol, dans `Paramètres > Sécurité et confidentialité > Protection de l'appareil perdu`.
 
 ### Q : Un voleur peut-il encore éteindre mon téléphone ?
 R : Parfois, depuis l'écran de verrouillage. Certains téléphones, dont de nombreux modèles Samsung, peuvent exiger votre code PIN pour s'éteindre. Lisez [comment empêcher les voleurs d'éteindre votre téléphone](/fr/blog/block-power-menu).
